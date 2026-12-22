@@ -1,0 +1,213 @@
+# pop | Population genetics | Populations | Hardy–Weinberg, drift and small populations
+## pop-pool | The gene pool
+> A bag of marbles
+Put all the alleles of a population into one bag: red marbles for one allele, white for the other. Each child draws two.
+As long as nobody adds, removes or prefers marbles, the mix in the bag stays the same.
+= Words to know
+**Population**: members of one species in the same place at the same time that can breed together.
+**Gene pool**: all the alleles in a population.
+**Allele frequency**: the share of one allele among all copies of that gene, for example 0.35.
+**Evolution**: a change in allele frequencies over generations.
+= The Hardy–Weinberg principle
+Allele frequencies stay **constant** from generation to generation if five conditions hold:
+1. The population is **large**
+2. Mating is **random**
+3. No **mutation**
+4. No **migration**
+5. No **natural selection**
+= What it is for
+Real populations rarely meet all five. That is the point: the principle describes a population that is **not** evolving.
+If the frequencies change, at least one condition is broken and something is acting on the population.
+* Worked example
+Over 50 years an allele falls from 0.30 to 0.12 in a large, isolated population. What can you conclude? (2)
+1. The allele frequency changed, so the population is **not** in Hardy–Weinberg equilibrium. It is evolving.
+2. It is large (little chance effect) and isolated (no migration), so **selection** against the allele is likely.
+! “Individuals evolve”
+Individuals live and die with the alleles they have. **Populations** evolve.
+? Which is a condition for Hardy–Weinberg equilibrium?
+- A small population :: Chance has strong effects in small populations.
++ Random mating :: Choosing partners by phenotype would change genotype frequencies.
+- Strong natural selection :: Selection changes allele frequencies.
+? What is a gene pool?
+- All the genes of one individual :: That is a genome.
++ All the alleles in a population :: Every copy of every gene in all its members.
+- The place where a species lives :: That is a habitat.
+? Birds from the mainland join an island population. Which condition is broken?
+- No mutation :: New birds are not new mutations.
++ No migration :: They bring alleles in. This is gene flow.
+- Large population :: The size is not the main issue here.
+
+## pop-equations | The two equations
+> Two coins
+Toss two coins that land on heads 80 % of the time. Two heads is common, two tails is rare, and one of each can happen in **two** ways.
+Drawing two alleles from the gene pool works in the same way.
+= Alleles
+$p$ is the frequency of the dominant allele, $q$ of the recessive one. There are only two, so:
+$ p + q = 1
+= Genotypes
+$ p^2 + 2pq + q^2 = 1
+| Symbol | Means
+| $p^2$ | Homozygous dominant, AA
+| $2pq$ | Heterozygous, Aa: carriers
+| $q^2$ | Homozygous recessive, aa
+The 2 is there because A can come from the mother and a from the father, or the other way round.
+= The picture
+@ hw | Carriers are most common when both alleles are equally common.
+When a recessive allele is rare, almost all its copies are hidden in **carriers**.
+* Worked example
+In a population $p = 0.7$. Find all genotype frequencies.
+$ q = 1 − 0.7 = 0.3
+$ p^2 = 0.7^2 = 0.49
+$ 2pq = 2 × 0.7 × 0.3 = 0.42
+$ q^2 = 0.3^2 = 0.09
+Check: 0.49 + 0.42 + 0.09 = 1.
+! Mixing the two levels
+$q$ is about **alleles**. $q^2$ is about **people** with aa. “9 % are affected” gives $q^2 = 0.09$, not $q$.
+? The frequency of the dominant allele is 0.6. What is the frequency of heterozygotes?
+# 0.48 ±0.001 :: q = 0.4, so 2 × 0.6 × 0.4 = 0.48.
+? What does $p^2 + 2pq$ stand for?
+- All carriers :: Carriers are only 2pq.
++ Everyone with the dominant phenotype :: AA and Aa look the same when A is dominant.
+- All homozygotes :: Those are p² and q².
+? $q = 0.1$. What percentage of people are homozygous recessive?
+# 1 ±0 % :: q² = 0.01, which is 1 %.
+? At which value of $p$ are heterozygotes most common?
+# 0.5 ±0 :: Then 2pq = 2 × 0.5 × 0.5 = 0.5, its highest value.
+
+## pop-solve | Solving a problem
+> Start from what you can see
+In a dark room you find the lamp first. In these problems the lamp is the **recessive** phenotype. It is the only one whose genotype you know for certain.
+= The method
+1. Define $p$ and $q$.
+2. Find $q^2$: the share with the recessive phenotype.
+3. Take the **square root** to get $q$.
+4. $p = 1 − q$.
+5. Work out what is asked: $p^2$, $2pq$ or $q^2$.
+Keep three or four figures until the last line.
+= If you are given the dominant phenotype
+“75 of 100 mice are brown (dominant).” Do not take the square root of 0.75.
+First find the recessive share:
+$ q^2 = 1 − 0.75 = 0.25
+* Worked example: carriers
+A recessive condition affects 1 in 1600 babies. What percentage are carriers?
+$ q^2 = frac{1}{1600} = 0.000625
+$ q = sqrt{0.000625} = 0.025
+$ p = 1 − 0.025 = 0.975
+$ 2pq = 2 × 0.975 × 0.025 = 0.0488
+Answer: about 4.9 % are carriers, 78 times more than are affected.
+! Forgetting the square root
+If 16 % show the recessive phenotype, then $q^2 = 0.16$ and $q = 0.4$. Using $q = 0.16$ spoils every line after it.
+? 4 % of a population shows a recessive trait. What is $q$?
+# 0.2 ±0.001 :: The square root of 0.04 is 0.2.
+? In the same population, what percentage are carriers?
+# 32 ±0.1 % :: p = 0.8, so 2 × 0.8 × 0.2 = 0.32, which is 32 %.
+? 64 % of flowers show the dominant colour. What is the frequency of the recessive allele?
+# 0.6 ±0.001 :: The recessive share is 0.36. Its square root is 0.6.
+? Why do we start from the recessive phenotype?
++ Only there is the genotype certain: aa :: The dominant phenotype can be AA or Aa.
+- Recessive alleles are always rarer :: They can be the more common allele.
+- The formula has no symbol for dominant :: p and p² are the dominant symbols.
+
+## pop-test | Is the population evolving?
+> Expected and real
+A shop expects to sell 100 loaves and sells 40. Something happened. The expected number is useful because it can be **wrong**.
+Hardy–Weinberg gives the expected numbers.
+= Counting alleles
+When all three genotypes can be told apart, count alleles directly:
+$ p = frac{2 × "AA" + "Aa"}{2 × "total individuals"}
+Each person has two alleles, so divide by twice the number of people.
+= The test
+1. Count alleles to get $p$ and $q$.
+2. Expected numbers: $p^2$, $2pq$ and $q^2$, each times the total.
+3. Compare with the real numbers.
+Close: no sign of evolution. Far apart: at least one condition is broken.
+* Worked example
+100 flowers: 50 red (RR), 20 pink (Rr), 30 white (rr).
+$ p = frac{2 × 50 + 20}{200} = 0.6
+$ q = 0.4
+Expected: RR 36, Rr 48, rr 16.
+Real: RR 50, Rr 20, rr 30.
+There are far fewer heterozygotes than expected. The population is **not** in equilibrium. Mating may not be random, or heterozygotes may survive less well.
+! Using $q^2$ too early
+Do not find $q$ from the square root here. That assumes equilibrium, which is what you want to test. **Count the alleles.**
+? 50 animals: 20 AA, 20 Aa, 10 aa. What is $p$?
+# 0.6 ±0.001 :: (2 × 20 + 20) ÷ 100 = 0.6.
+? In a sample of 200 with $p = 0.5$, how many heterozygotes are expected?
+# 100 ±0 :: 2pq = 0.5, and 0.5 × 200 = 100.
+? Real and expected numbers are almost equal. What can you say?
++ There is no evidence that this gene is evolving :: The data fit the equilibrium.
+- The species has stopped evolving :: Only this one gene was tested.
+- All individuals are identical :: Three genotypes are still present.
+
+## pop-drift | Genetic drift
+> Ten coin tosses
+Toss a coin 1000 times and you get close to half heads. Toss it 10 times and you may well get 8 heads, by pure luck.
+In a **small** population luck can change allele frequencies a lot. This is **genetic drift**.
+= What drift does
+By chance some individuals leave more offspring than others. Alleles can be **lost** or become the only one left, **fixed**, whether or not they are useful.
+In large populations chance evens out.
+@ drift | Simulated populations, no selection. The small ones wander, the large one hardly moves.
+= Founder effect
+A **few** individuals start a new population. By chance their alleles do not represent the old gene pool. A rare allele can become common.
+Example: a rare form of dwarfism among the Amish of Pennsylvania, whose community began with about 200 people.
+= Bottleneck
+A disaster kills most of a population **at random**. The survivors carry only some of the alleles, and diversity stays low long after numbers recover.
+Example: northern elephant seals, hunted down to about 20 to 30 animals.
+* Worked example
+On a small island an allele with no effect on survival disappears in 40 years. On the mainland its frequency does not change. Explain. (3)
+1. It does not affect survival, so selection is unlikely.
+2. The island population is small, so chance has a strong effect: **genetic drift**.
+3. The mainland population is large, so chance effects even out.
+! “The fittest survived the bottleneck”
+In a bottleneck survival is a matter of **luck**. If an allele helps its owner survive, it is selection, not drift.
+? In which population is drift strongest?
++ 20 birds on an islet :: Each bird is a large part of the gene pool.
+- 20 000 birds on the mainland :: Chance effects even out.
+- It is equal in both :: Size makes the difference.
+? Twelve lizards float to an empty island and start a population. What is this?
+- A bottleneck :: That is when an existing population crashes.
++ The founder effect :: A few individuals start a new population.
+- Directional selection :: No advantage is involved in who arrives.
+? What is the difference between drift and selection?
+- Drift needs mutations and selection does not :: Both act on alleles that already exist.
++ Drift is random, selection is not :: In selection the better adapted leave more offspring.
+- Drift only happens in plants :: It happens in every finite population.
+
+## pop-small | Small populations and conservation
+> A shrinking toolbox
+With a full toolbox you can fix almost anything. Lose tools one by one and a day comes when the one you need is gone.
+Alleles are a population's tools for the future.
+= The extinction vortex
+1. The population is small.
+2. Drift removes alleles and relatives mate: **inbreeding**.
+3. More individuals are homozygous for harmful recessive alleles.
+4. Fewer survive and breed.
+5. The population gets smaller still.
+= What helps
+• **Corridors** between habitats bring back gene flow
+• **New animals** from another population add alleles
+• **Breeding plans** pair unrelated animals
+• **Seed and sperm banks** store alleles
+In 1995 eight pumas from Texas were brought to Florida. The inbred local pumas became healthier and more numerous.
+= Two models worth knowing
+**Sex ratio**: if one sex becomes rare, its members have more offspring on average. Parents who produce that sex do better, so the ratio returns to about 1 : 1.
+**Helping sisters**: male bees have only one set of chromosomes, so sisters share on average $frac{3}{4}$ of their alleles. A worker passes on more of her alleles by raising sisters than daughters.
+* Worked example
+Cheetahs have very low genetic diversity. Why does this make a new disease more dangerous for them? (3)
+1. Most cheetahs have the same alleles, including immune genes.
+2. So there is little chance that some carry an allele for resistance.
+3. One disease could kill a large part of the population.
+! Counting animals only
+A population can grow back in number and still have **low diversity**. New alleles come only from mutation, which is slow, or from migration.
+? Why is inbreeding harmful?
+- It creates new harmful alleles :: Only mutation creates new alleles.
++ It makes harmful recessive alleles more often homozygous :: Relatives are more likely to carry the same hidden allele.
+- It makes the population grow too fast :: It usually does the opposite.
+? How does a wildlife corridor help two small populations?
++ It restores gene flow between them :: Animals move, breed and share alleles.
+- It keeps them apart :: A corridor connects them.
+- It raises the mutation rate :: Mutation does not depend on corridors.
+? Males become rare in a population. What happens to a gene that makes parents have more sons?
++ It becomes more common :: Each son has more offspring on average, so the allele spreads until the ratio is about equal.
+- It disappears :: It gives an advantage while males are rare.
+- Nothing, sex ratio cannot evolve :: It can be selected like any other trait.

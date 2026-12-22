@@ -1,0 +1,279 @@
+# pro | Protein synthesis and mutations | Proteins | From gene to protein, and what goes wrong
+## pro-dna | DNA, genes and RNA
+> A library that never lends the original
+DNA is like a rare book kept safe in a library. Nobody may take it out. You make a photocopy of the one page you need and take that away.
+The library is the **nucleus**. The photocopy is **mRNA**.
+= DNA in brief
+Two strands run in opposite directions: one **5' to 3'**, the other **3' to 5'**.
+Bases pair by hydrogen bonds: **A with T** (2 bonds), **C with G** (3 bonds).
+A **gene** is a sequence of bases that codes for a polypeptide or a functional RNA. Different forms of one gene are **alleles**.
+= RNA is different
+| | DNA | RNA
+| Strands | Two | One
+| Sugar | Deoxyribose | Ribose
+| Bases | A, T, C, G | A, **U**, C, G
+| Lifetime | Permanent | Short
+= Three kinds of RNA
+• **mRNA** carries the message to the ribosome.
+• **tRNA** brings one specific amino acid.
+• **rRNA** builds the ribosome and joins the amino acids.
+* Worked example
+Why does the cell work from mRNA copies instead of the DNA itself? (2)
+1. DNA stays protected in the nucleus.
+2. One gene can give many mRNA copies, so many ribosomes work at once and protein is made fast.
+! Forgetting the other half
+“DNA has thymine” is half a comparison. Write both sides: “DNA has thymine, **whereas** RNA has uracil.”
+? A nucleic acid contains 20 % A, 30 % U, 28 % C and 22 % G. What is it?
+- Double-stranded DNA :: DNA has T, not U.
++ Single-stranded RNA :: It has U, and A does not equal U, so the bases are not paired.
+- Single-stranded DNA :: DNA would contain T.
+? What is an allele?
+- The position of a gene on a chromosome :: That is the locus.
++ A different form of the same gene :: It has a slightly different base sequence.
+- All the genes of an organism :: That is the genome.
+? Which RNA carries amino acids?
+- mRNA :: It carries the code.
++ tRNA :: Each one carries a single specific amino acid.
+- rRNA :: It is part of the ribosome.
+
+## pro-code | The genetic code
+> Three-letter words
+Imagine a language with four letters in which every word has three letters. You could write 64 different words.
+Cells use this language. Letters are bases, words are **codons**, and each word means one amino acid.
+= Why three letters?
+There are 20 amino acids to name.
+$ 4^1 = 4
+$ 4^2 = 16
+$ 4^3 = 64
+Two bases give only 16 words: too few. Three give 64: more than enough.
+= Four words to learn
+• **Triplet**: three bases code for one amino acid.
+• **Degenerate**: most amino acids have several codons.
+• **Non-overlapping**: each base is read once.
+• **Universal**: nearly all living things use the same code.
+**AUG** means start (methionine). **UAA, UAG, UGA** mean stop.
+= Reading the table
+First base on the left, second across the top, third inside the box. Always use the **mRNA** codon.
+@ codons | You can always find this table under Look up.
+* Worked example
+Translate the mRNA 5' AUG GCU UUC UAA 3'.
+1. AUG is Met, the start.
+2. GCU is Ala.
+3. UUC is Phe.
+4. UAA is stop, with no amino acid.
+Answer: Met – Ala – Phe.
+! An amino acid for a stop codon
+A stop codon codes for **no** amino acid. No tRNA matches it. Leave it out of the chain and out of the count.
+? A human gene put into bacteria gives the human protein. Which property of the code explains it?
+- It is degenerate :: That explains why some mutations have no effect.
++ It is universal :: Bacterial ribosomes read the codons in the same way as ours.
+- It is non-overlapping :: True, but it does not explain why two species agree.
+? How many different codons would exist if a codon had two bases?
+# 16 ±0 :: 4 × 4 = 16, which is too few for 20 amino acids.
+? What does “degenerate” mean?
+- One codon codes for several amino acids :: That would make the message unclear. Each codon has one meaning.
++ One amino acid can have several codons :: Leucine, for example, has six.
+- The code breaks down over time :: In this context the word does not mean decay.
+? An mRNA has 120 bases from the start codon to the stop codon, both included. How many amino acids are in the polypeptide?
+# 39 ±0 :: 120 ÷ 3 = 40 codons. The stop codon adds nothing, so 39.
+
+## pro-transcription | Transcription and splicing
+> Copy, then edit
+A film crew records everything, then an editor cuts out the parts that do not belong and joins the rest.
+The cell first copies the whole gene, then cuts out the pieces that do not code.
+= Transcription
+Happens in the **nucleus**. The enzyme is **RNA polymerase**.
+1. It binds the **promoter** and separates the two DNA strands.
+2. It reads the **transcribed strand** 3' to 5'.
+3. Free RNA nucleotides pair with it: A–U, T–A, C–G, G–C.
+4. They are joined, so RNA grows **5' to 3'**.
+5. At the terminator the **pre-mRNA** is released.
+@ transcription | The mRNA has the same sequence as the coding strand, with U in place of T.
+= Splicing
+Genes of animals and plants contain **exons**, which code, and **introns**, which do not.
+In the nucleus the introns are cut out and the exons are joined. The result is **mature mRNA**, which leaves through a nuclear pore.
+= One gene, several proteins
+**Alternative splicing** keeps different sets of exons. So about 20 000 human genes can give about 90 000 proteins.
+* Worked example
+Transcribed strand: 3' TAC GGA CTT 5'. Give the mRNA.
+1. It pairs with the transcribed strand: T gives A, A gives **U**, C gives G, G gives C.
+2. It runs the opposite way, so it is written 5' to 3'.
+Answer: 5' AUG CCU GAA 3'.
+! Losing easy marks on labels
+Label both ends, **5'** and **3'**, on every strand. Never write **T** in RNA.
+? The transcribed strand reads 3' TAC AAA 5'. What is the mRNA?
+- 5' ATG TTT 3' :: This is the coding strand of DNA. RNA has U, not T.
++ 5' AUG UUU 3' :: Complementary, antiparallel and with U.
+- 5' UAC AAA 3' :: This copies the strand instead of pairing with it.
+? Where does RNA polymerase bind to begin?
+- To the start codon :: The start codon matters for translation.
++ To the promoter :: This DNA sequence lies just before the gene.
+- To the ribosome :: Ribosomes are used later, in the cytoplasm.
+? What happens during splicing?
+- Exons are removed :: Exons are the coding parts and are kept.
++ Introns are removed and exons are joined :: This gives mature mRNA, still in the nucleus.
+- mRNA is turned into protein :: That is translation.
+? A gene is 900 bases long but its protein has only 100 amino acids. What best explains this?
++ Much of the gene is introns :: 100 amino acids need about 300 bases. The rest does not code.
+- Each amino acid needs nine bases :: Each needs three.
+- Transcription copied the gene three times :: The number of copies does not change the length of the protein.
+
+## pro-translation | Translation
+> Reading a recipe aloud
+One person reads a recipe three letters at a time. Helpers run to the shelf and each brings the one ingredient on their label. The cook adds each to the chain.
+The recipe is **mRNA**, the helpers are **tRNA**, and the cook is the **ribosome**.
+= Codon meets anticodon
+Each tRNA has an **anticodon** of three bases at one end and its amino acid at the other.
+The anticodon pairs with the matching **codon** on the mRNA. That is how the order of bases becomes the order of amino acids.
+@ ribosome | The ribosome moves along the mRNA one codon at a time, 5' to 3'.
+= Three stages
+**Initiation**: the small subunit binds the mRNA and finds **AUG**. The tRNA with anticodon UAC brings methionine. The large subunit joins.
+**Elongation**: the next tRNA pairs with its codon. A **peptide bond** forms. The ribosome moves on one codon.
+**Termination**: at a **stop codon** a release factor binds and the polypeptide is set free.
+= Speed
+Many ribosomes can read one mRNA at the same time. This group is a **polysome**. It makes many copies of the protein quickly.
+* Worked example
+The transcribed DNA triplet is CTT. Give the codon, the anticodon and the amino acid.
+1. mRNA codon: complementary to CTT, so **GAA**.
+2. tRNA anticodon: complementary to GAA, so **CUU**.
+3. Amino acid from the table: GAA is **Glu**.
+Check: the anticodon matches the DNA triplet, with U for T.
+! “tRNA makes amino acids”
+tRNA **carries** amino acids. And you look up the **codon** in the table, never the anticodon.
+? Put the stages of translation in order.
+~ The small subunit binds the mRNA and finds AUG
+~ A tRNA brings methionine and the large subunit joins
+~ A peptide bond forms between amino acids
+~ The ribosome moves on one codon
+~ A stop codon is reached and the polypeptide is released
+:: The two middle steps repeat for every codon.
+? A codon reads GCA. What is the matching anticodon?
+- GCA :: That is the codon itself. Pairing needs complementary bases.
++ CGU :: G pairs with C, C with G, A with U.
+- CGT :: Right pairing, but tRNA contains U, not T.
+? What joins two amino acids in the ribosome?
++ A peptide bond :: It forms by condensation, releasing water.
+- A hydrogen bond :: Hydrogen bonds hold the codon and anticodon together.
+- A phosphodiester bond :: That joins nucleotides in DNA and RNA.
+? What happens at a stop codon?
+- A special tRNA brings the last amino acid :: No tRNA matches a stop codon.
++ A release factor binds and the chain is freed :: The ribosome subunits then separate.
+- The ribosome goes back to AUG :: The finished polypeptide is released first.
+
+## pro-export | The route out of the cell
+> A parcel through the post
+A parcel is packed, sent to a sorting centre, labelled, and put in a van to the door. Proteins for export travel the same way.
+= The route
+1. **Nucleus**: the gene is transcribed.
+2. **Rough ER**: ribosomes make the protein and thread it inside, where it folds.
+3. **Vesicle** to the Golgi.
+4. **Golgi apparatus**: the protein is modified, sorted and packed.
+5. **Secretory vesicle** to the cell membrane.
+6. **Exocytosis**: the vesicle fuses with the membrane and releases the protein.
+= How we know: pulse-chase
+Cells get radioactive amino acids for a few minutes, then normal ones. The radioactivity shows where the new protein is at each moment.
+@ pulse | Simulated data. The peak moves from the RER to the Golgi to the vesicles.
+= Which proteins take this route?
+Insulin, antibodies and digestive enzymes. Proteins used **inside** the cell are made on **free** ribosomes in the cytoplasm.
+* Worked example
+Describe and explain the Golgi curve in the graph. (3)
+1. It rises from 10 % to a peak of 45 % at 10 to 20 minutes, then falls to 8 % at 90 minutes.
+2. It rises as the RER curve falls, because protein moves from the RER to the Golgi.
+3. It falls as protein leaves in secretory vesicles.
+! Skipping the Golgi
+Proteins do not go straight from the ribosome to the membrane. Name each stop: **RER, vesicle, Golgi, vesicle, membrane**.
+? Put the route in order.
+~ Rough ER
+~ Golgi apparatus
+~ Secretory vesicle
+~ Exocytosis at the cell membrane
+:: Between the rough ER and the Golgi the protein also travels in a small transport vesicle.
+? In a pulse-chase experiment, where is most radioactivity right after the pulse?
++ In the rough ER :: That is where new protein is being made.
+- In the secretory vesicles :: These fill last.
+- In the nucleus :: Proteins are not made there.
+? Which cell should have the most rough ER?
+- A red blood cell :: It has lost its nucleus and ER.
++ A plasma cell making antibodies :: It exports huge amounts of protein.
+- A fat-storing cell :: It mainly stores lipid.
+
+## pro-mutations | Mutations
+> A typing error
+THE CAT ATE THE RAT. Change one letter: THE **B**AT ATE THE RAT. One word changes.
+Now delete one letter and keep reading in threes: THE ATA TET HER AT. Everything after the error is nonsense.
+= Swapping one base: substitution
+• **Silent**: the new codon means the same amino acid. No effect.
+• **Missense**: a different amino acid. The effect depends on where it is.
+• **Nonsense**: a stop codon appears. The protein is cut short.
+= Adding or losing bases
+Losing or gaining 1 or 2 bases causes a **frameshift**. Every later codon is read wrongly, and often a stop comes early.
+Losing or gaining 3 bases adds or removes about one amino acid and keeps the frame.
+= From base to function
+1. A base changes in the DNA.
+2. The mRNA codon changes.
+3. A different amino acid is added.
+4. Its side group differs, so the protein folds differently.
+5. The shape of the active or binding site changes.
+6. The function changes.
+= Causes
+Mutations are **random** copying errors. UV light, X-rays and chemicals in tobacco smoke raise the rate.
+Only mutations in cells that make gametes are inherited.
+* Worked example: sickle cell
+In the β-globin gene one codon changes from GAG to GUG in the mRNA.
+1. One base is swapped: a **substitution**.
+2. GAG is Glu and GUG is Val: a **missense** mutation.
+3. Valine makes haemoglobin molecules stick together when O₂ is low.
+4. Red cells become sickle-shaped and block small vessels.
+! Jumping to the end
+“The mutation changes the protein, so it does not work” skips the steps that earn marks. Go through **codon, amino acid, folding, shape, function**.
+? A codon changes from UUA to UUG. Both mean leucine. What kind of mutation is it?
++ Silent :: The code is degenerate, so the protein stays the same.
+- Missense :: The amino acid would have to change.
+- Nonsense :: That needs a stop codon.
+? Which change is likely to do the most damage?
+- Losing three bases in a row :: One amino acid is lost, but the frame is kept.
++ Losing one base near the start of the gene :: A frameshift changes almost every codon after it.
+- Swapping one base in an intron :: Introns are normally removed before translation.
+? The mRNA codon UAC (Tyr) becomes UAA. What is the result?
+- One different amino acid :: UAA does not code for an amino acid.
+- No change :: Tyr is lost, so there is a change.
++ A shortened polypeptide :: UAA is a stop codon, so this is a nonsense mutation.
+? A smoker develops a mutation in a lung cell. Can their child inherit it?
+- Yes, all mutations are inherited :: Only those in the cells that form gametes are.
++ No, it is in a body cell :: Lung cells do not form eggs or sperm.
+- Yes, but only daughters :: The sex of the child makes no difference here.
+
+## pro-control | Switching genes on and off
+> The same piano, different tunes
+Every cell in your body has the same piano with the same keys. A liver cell and a nerve cell simply press different ones.
+Almost all your cells hold the same genes. They differ in which genes are **switched on**.
+= The main switch: the promoter
+A gene is on when RNA polymerase can bind its **promoter**.
+**Transcription factors** are proteins that bind there and help or block it. For example, the protein **PDX-1** helps switch on the insulin gene in the pancreas.
+= Methylation
+Adding **methyl groups** to the promoter usually keeps RNA polymerase away. The gene is **silenced**.
+The base sequence does not change, so this is **not** a mutation. It is an **epigenetic** change and can be reversed.
+= Bacterial switches
+The **lac** genes digest lactose. A repressor protein blocks them. When lactose is present, it pulls the repressor off and the genes turn **on**.
+The **trp** genes make tryptophan. When there is plenty of tryptophan, it activates the repressor and the genes turn **off**.
+* Worked example
+The promoter of a hormone gene is heavily methylated. Explain the effect. (5)
+1. RNA polymerase cannot bind the promoter.
+2. The gene is not transcribed.
+3. No mRNA is made.
+4. So there is no translation and no hormone.
+5. The target cells get no signal.
+! Calling methylation a mutation
+A mutation changes the **base sequence**. Methylation changes only whether the gene is **read**.
+? Why do nerve cells and liver cells differ?
+- They contain different genes :: Nearly all body cells contain the same genes.
++ They express different genes :: Different transcription factors switch different genes on.
+- Liver cells have more DNA :: The amount of DNA does not explain the difference.
+? A promoter loses its methyl groups. What is the likely result?
++ More mRNA is made from the gene :: RNA polymerase can bind again.
+- The amino acid sequence changes :: The base sequence is unchanged.
+- The gene is deleted :: The DNA is still there.
+? Bacteria are moved to a medium with lactose. What happens to the lac genes?
+- Lactose changes their base sequence :: Lactose acts on the repressor, not on the DNA.
++ Lactose removes the repressor, so they turn on :: The cell makes the enzymes only when they are useful.
+- The repressor binds more tightly :: That describes trp genes when tryptophan is plentiful.

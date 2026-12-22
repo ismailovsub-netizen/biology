@@ -1,1 +1,18 @@
-# biology
+# Biology from zero
+
+An offline revision app for seven biology topics: ATP production, protein synthesis and mutations, molecular techniques, the immune system, epidemiology, population genetics, and evolution.
+
+Open it at https://ismailovsub-netizen.github.io/biology/ and add it to the Home Screen. After the first visit it works without internet. Progress stays on the phone.
+
+## Change it
+
+- `content/*.txt` holds the lessons, one file per topic. `>` starts a picture, `=` the real thing, `*` a worked example, `!` a common mistake, `?` a question.
+- `content/*.json` holds the flashcards, the mock paper, the essay part and Look up.
+- `figs.py` and `figures/` hold the diagrams. `app/` holds the page, its style and its code.
+
+Run `python3 build.py`, then `node tools/test.js`. The app is built into `dist/`, and the `gh-pages` branch is a copy of that folder.
+
+Rules:
+
+- Never change an existing id, and add new questions at the end of a lesson. Saved progress depends on both.
+- Everything here is written for this app. Do not add school papers, copied exam questions or personal details.

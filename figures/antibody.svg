@@ -1,0 +1,26 @@
+<svg viewBox="0 0 360 300" role="img" aria-labelledby="abT">
+        <title id="abT">Y-shaped antibody: two heavy chains and two light chains joined by disulphide bridges, with variable regions at the tips forming two antigen-binding sites</title>
+        <g fill="none" stroke-linecap="round">
+          <path d="M170 290V160L80 70" stroke="var(--s1)" stroke-width="16"></path>
+          <path d="M190 290V160L280 70" stroke="var(--s1)" stroke-width="16"></path>
+          <path d="M80 70L62 52" stroke="var(--s2)" stroke-width="16"></path>
+          <path d="M280 70L298 52" stroke="var(--s2)" stroke-width="16"></path>
+          <path d="M140 150L65 75" stroke="var(--s1)" stroke-width="10" opacity=".55"></path>
+          <path d="M220 150L295 75" stroke="var(--s1)" stroke-width="10" opacity=".55"></path>
+          <path d="M65 75L48 58" stroke="var(--s2)" stroke-width="10" opacity=".7"></path>
+          <path d="M295 75L312 58" stroke="var(--s2)" stroke-width="10" opacity=".7"></path>
+          <path d="M170 175H190M170 190H190" stroke="var(--label)" stroke-width="3"></path>
+          <path d="M118 118L128 108M242 118L232 108" stroke="var(--label)" stroke-width="3"></path>
+        </g>
+        <path d="M40 20l16 10-6 14-16-4z" fill="var(--tC)" stroke="var(--label)"></path>
+        <path d="M320 20l-16 10 6 14 16-4z" fill="var(--tC)" stroke="var(--label)"></path>
+        <g font-size="12">
+          <text x="30" y="14">antigen</text>
+          <text x="2" y="100">variable region</text><text x="2" y="114">(binding site)</text>
+          <text x="200" y="230">heavy chain (×2)</text>
+          <text x="232" y="160">light chain (×2)</text>
+          <text x="200" y="196">disulphide bridges</text>
+          <text x="200" y="262">constant region</text>
+          <text x="180" y="112" text-anchor="middle">hinge</text>
+        </g>
+      </svg>

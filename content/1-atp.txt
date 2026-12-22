@@ -1,0 +1,344 @@
+# atp | ATP production | ATP | How light and food become usable energy
+## atp-currency | ATP, the energy currency
+> A rechargeable battery
+A phone battery is charged in one place and used up in another. Your cells do the same with a small molecule called **ATP**.
+Charging it takes energy. Using it releases that energy exactly where the cell needs it, and the flat battery goes back to be charged again.
+= What ATP is made of
+**Adenosine triphosphate** is a nucleotide with three parts:
+• adenine, a base
+• ribose, a sugar
+• a chain of **three phosphate groups**
+Take off one phosphate and you have **ADP** (diphosphate) plus a free phosphate, Pᵢ.
+= Charging and using
+$ "ADP" + "Pᵢ" ⇌ "ATP" + "H₂O"
+**Charging** is condensation, or phosphorylation. The enzyme is **ATP synthase**.
+**Using** is hydrolysis. The enzyme is ATP hydrolase. About 30.5 kJ is released per mole.
+= Why not use glucose directly?
+• ATP releases energy in **small amounts**, so little is wasted as heat.
+• It breaks down in **one step**, so energy is available at once.
+• It can pass its phosphate to another molecule and make it **more reactive**.
+• It is quickly **re-made** from ADP and Pᵢ.
+* Worked example
+Question: a muscle cell uses ATP to move ions across a membrane. Explain why ATP suits this job. (3)
+1. ATP is hydrolysed to ADP and Pᵢ in a single step, so energy is released immediately.
+2. The amount released is small, close to what one transport step needs, so little is lost as heat.
+3. The phosphate can attach to the carrier protein and change its shape, which moves the ion.
+! “Energy is produced”
+Energy is never made or produced. It is **released** or **transferred**.
+Write: “energy is released when ATP is hydrolysed to ADP and Pᵢ.”
+? Which parts make up one molecule of ATP?
++ Adenine, ribose and three phosphates :: Base, sugar, three phosphates: a nucleotide with extra phosphate groups.
+- Adenine, deoxyribose and three phosphates :: Deoxyribose is the sugar in DNA. ATP contains ribose.
+- Adenosine, ribose and two phosphates :: Two phosphates would be ADP, and adenosine already includes the ribose.
+? Which reaction releases energy for the cell?
+- ADP + Pᵢ → ATP + H₂O :: This is the charging step. It needs an energy input.
++ ATP + H₂O → ADP + Pᵢ :: Hydrolysis of ATP releases about 30.5 kJ per mole.
+- ADP → adenine + ribose :: This would destroy the molecule. The cell recycles ADP instead.
+? Why is ATP a better immediate energy source than glucose?
+- One ATP holds more energy than one glucose :: The opposite: one glucose can supply about 32 ATP.
++ It releases a small amount of energy in one step :: Small, instant packets match the needs of single reactions and waste little heat.
+- It can be stored in large amounts for weeks :: Cells hold very little ATP and re-make it constantly. Fat and glycogen are the stores.
+? Which sentence would earn the mark?
+- ATP synthase produces energy :: Energy cannot be produced, and ATP synthase uses energy to build ATP.
+- The phosphate bond is made of energy :: Energy is released by the whole hydrolysis reaction, not kept as a lump in one bond.
++ Hydrolysis of ATP releases energy :: Correct verb, correct reaction.
+
+## atp-leaf | Leaves, pigments and light
+> A solar panel that picks its colours
+A leaf is a flat, thin solar panel. Its pigments catch some colours of sunlight and let others go.
+Leaves look green because green light is the colour they mostly **do not** use: it bounces off or passes through.
+= Built to catch light
+• **Upper epidermis**: transparent, so light passes through.
+• **Palisade cells**: packed at the top with the most chloroplasts.
+• **Spongy layer**: air spaces let CO₂ diffuse to every cell.
+• **Stomata**: pores, mostly underneath, where CO₂ enters and O₂ leaves.
+• **Xylem** brings water. **Phloem** carries sucrose away.
+= Pigments share the work
+**Chlorophyll a** and **chlorophyll b** absorb mostly blue and red. **Carotenoids** absorb blue-violet.
+Several pigments together catch a wider range of colours. The others pass their energy to chlorophyll a.
+@ leafspec | Schematic curves. The dashed action spectrum follows the pigments.
+= Two spectra, two meanings
+**Absorption spectrum**: how much light of each colour a pigment absorbs.
+**Action spectrum**: how fast photosynthesis runs in each colour.
+They have similar shapes. So the light these pigments absorb is the light that drives photosynthesis.
+Engelmann showed this in the 1880s. Bacteria that need O₂ gathered around an alga where red and blue light fell, because most O₂ was released there.
+* Worked example: Rf value
+In chromatography the solvent front moved 8.0 cm and a pigment spot moved 3.2 cm.
+$ R_f = frac{"distance moved by spot"}{"distance moved by solvent front"}
+$ R_f = frac{3.2}{8.0} = 0.40
+R_f has no unit and always lies between 0 and 1.
+! “No photosynthesis in green light”
+The action spectrum is low in green light, but **not zero**. Carotenoids absorb a little of it and pass the energy on.
+? Bacteria that move towards O₂ are placed around an alga lit by a spectrum. Where do most gather?
+- In the green region :: Green light is absorbed least, so least O₂ is released there.
++ In the red and blue regions :: Chlorophyll absorbs these best, so photosynthesis and O₂ release are fastest.
+- Evenly along the alga :: That would mean every colour works equally well.
+? What does an action spectrum show?
+- The light absorbed by an extracted pigment :: That is an absorption spectrum.
++ The rate of photosynthesis at each wavelength :: It is measured on a living plant or alga, for example as O₂ released.
+- The colour of the leaf :: Colour comes from light that is reflected, not used.
+? A spot moved 4.5 cm and the solvent front 9.0 cm. Calculate R_f.
+# 0.5 ±0.005 :: 4.5 divided by 9.0 gives 0.50. No unit.
+? How does the spongy layer help photosynthesis?
++ Its air spaces let CO₂ diffuse quickly to the cells :: Short, open paths keep CO₂ supplied to the palisade cells too.
+- It has more chloroplasts than any other layer :: The palisade layer has the most.
+- It stops water leaving the leaf :: That is the job of the waxy cuticle.
+
+## atp-light | The light-dependent reaction
+> A water mill with two lifts
+Imagine lifting water to the top of a hill, letting it run down through a mill, then lifting it again.
+Light lifts **electrons** to a high energy level. As they run down, their energy does work. A second flash of light lifts them again.
+= Where it happens
+In the **thylakoid membranes** inside the chloroplast. Thylakoids are flat sacs stacked into **grana**.
+The space inside a thylakoid is the **lumen**. The fluid outside is the **stroma**.
+Two pigment-protein complexes catch the light: **photosystem II**, then **photosystem I**.
+= The steps in order
+1. Light excites electrons in photosystem II. They leave the chlorophyll.
+2. **Photolysis**: water is split and replaces those electrons. O₂ is released.
+3. Electrons pass along the **electron transport chain** and lose energy.
+4. That energy pumps **H⁺** from the stroma into the lumen.
+5. Light excites the electrons again in photosystem I.
+6. The electrons reduce **NADP⁺** to **NADPH** in the stroma.
+= Equations to know
+Photolysis:
+$ 2"H₂O" → 4"H⁺" + 4"e⁻" + "O₂"
+Making the hydrogen carrier:
+$ "NADP⁺" + 2"e⁻" + "H⁺" → "NADPH"
+The stage gives **ATP** and **NADPH** for the Calvin cycle, and O₂ as waste.
+= A shortcut: cyclic flow
+Electrons can also loop from photosystem I back to the chain. This makes **ATP only**: no photolysis, no O₂, no NADPH.
+It tops up ATP, because the Calvin cycle needs 3 ATP for every 2 NADPH.
+* Worked example
+Algae are given water containing heavy oxygen, ¹⁸O. Where does the heavy oxygen end up?
+1. Photolysis splits **water**.
+2. The oxygen atoms of water form O₂.
+3. So the released O₂ is labelled. The glucose is not, because its oxygen comes from CO₂.
+! “O₂ comes from CO₂”
+The O₂ comes from **water**, at photosystem II. And photolysis does not supply the energy. Light does. Photolysis only replaces lost electrons.
+? Put the steps in order.
+~ Light excites electrons in photosystem II
+~ Electrons pass along the transport chain
+~ Light excites electrons again in photosystem I
+~ NADP⁺ is reduced to NADPH
+:: Photosystem II comes first even though its number is higher. It was simply discovered second.
+? What is the final electron acceptor of the light-dependent reaction?
+- Oxygen :: Oxygen is the final acceptor in respiration. Here it is a waste product.
++ NADP⁺ :: It takes two electrons and a proton and becomes NADPH.
+- Water :: Water is the electron donor at the start.
+? A poison blocks photolysis. What happens first?
++ Photosystem II cannot replace its lost electrons :: Without electrons from water, the flow through the chain soon stops.
+- The Calvin cycle releases O₂ instead :: The Calvin cycle never releases O₂.
+- More NADPH is made :: Less is made, since fewer electrons reach NADP⁺.
+? What does cyclic flow produce?
+- ATP, NADPH and O₂ :: That is the non-cyclic route.
++ ATP only :: The electrons return to the chain, so nothing is reduced and no water is split.
+- NADPH only :: The electrons never reach NADP⁺ in the cycle.
+
+## atp-chemiosmosis | Chemiosmosis
+> A dam and a turbine
+Pumps push water up behind a dam. The water wants to flow back down. The only way through is a turbine, and the flow makes it spin.
+In a cell the water is **H⁺**, the dam is a **membrane**, and the turbine is **ATP synthase**.
+= The gradient
+Electrons lose energy along the **electron transport chain**. That energy pumps H⁺ across the membrane by **active transport**.
+H⁺ builds up on one side. More H⁺ means a **lower pH**.
+@ chemi | The same machine works in a chloroplast and in a mitochondrion.
+= The flow back
+The membrane does not let H⁺ through, except at **ATP synthase**. H⁺ diffuse back down their gradient through it.
+The flow turns part of the enzyme, and that movement joins ADP and Pᵢ into **ATP**.
+| | Chloroplast | Mitochondrion
+| H⁺ pumped into | Thylakoid lumen | Inter­membrane space
+| ATP made in | Stroma | Matrix
+* Worked example: the full chain
+Explain how electron transport leads to ATP. (6)
+1. Electrons come from excited chlorophyll, or from NADH and FADH₂.
+2. They pass along carriers in the membrane and lose energy.
+3. The energy pumps H⁺ across the membrane.
+4. An H⁺ gradient builds up.
+5. H⁺ diffuse back through ATP synthase.
+6. The flow provides the energy to join ADP + Pᵢ into ATP.
+! “ATP synthase pumps H⁺”
+The **chain** pumps. ATP synthase lets H⁺ flow **back**.
+Say “active transport” for the pumping and “diffusion through ATP synthase” for the return.
+? Put the chain in order.
+~ Electrons lose energy along the transport chain
+~ H⁺ are pumped across the membrane
+~ An H⁺ gradient builds up
+~ H⁺ flow back through ATP synthase
+~ ADP and Pᵢ join to form ATP
+:: Each linked step is usually worth one mark, so learn the order.
+? A leaf is making ATP. The stroma is at pH 8. What can you say about the lumen?
++ Its pH is lower than 8 :: H⁺ are pumped into the lumen. More H⁺ means a lower pH.
+- Its pH is higher than 8 :: That would mean fewer H⁺ in the lumen, so none would flow out to make ATP.
+- Its pH is also 8 :: With no gradient, H⁺ would not flow through ATP synthase.
+? A drug makes the membrane leaky to H⁺. What happens to ATP production?
+- It rises, because H⁺ move faster :: They move, but not through ATP synthase, so no ATP is made from that flow.
++ It falls, because the gradient is lost :: H⁺ bypass ATP synthase. Their energy is released as heat instead.
+- It stays the same, because electrons still flow :: Electron flow alone does not make ATP. The gradient is needed.
+? By what process do H⁺ pass through ATP synthase?
+- Active transport :: That describes the pumping, which uses energy.
++ Diffusion down a gradient :: From high to low concentration, through a channel in the enzyme.
+- Osmosis :: Osmosis is the movement of water only.
+
+## atp-calvin | The Calvin cycle
+> A factory on a round track
+Picture a round conveyor belt. Carbon is loaded at one point, worked on, and a little sugar is taken off. The rest goes round again so the belt never runs out.
+The factory runs on two deliveries from the thylakoids: **ATP** and **NADPH**.
+= Three stages in the stroma
+1. **Fixation**: the enzyme **rubisco** joins CO₂ (1 carbon) to **RuBP** (5 carbons). The result splits into two **GP** (3 carbons each).
+2. **Reduction**: ATP and NADPH turn GP into **triose phosphate**, TP.
+3. **Regeneration**: 5 of every 6 TP are rebuilt into RuBP, using more ATP.
+@ calvin | The numbers needed for one glucose: six turns.
+= What the sugar becomes
+The TP that leaves the cycle is the starting point for nearly everything in the plant:
+• glucose, then sucrose, starch and cellulose
+• fats
+• amino acids, with nitrogen from nitrate
+= If the supply stops
+**In the dark**, ATP and NADPH run out. GP cannot be reduced, so GP **rises**. RuBP is used but not rebuilt, so RuBP **falls**.
+**With little CO₂**, it is the other way round: RuBP rises and GP falls.
+* Worked example
+How many ATP and NADPH are needed to make 2 glucose?
+1. One glucose has 6 carbons, so it needs 6 turns. Two need 12 turns.
+2. Each turn uses 3 ATP and 2 NADPH.
+$ "ATP" = 12 × 3 = 36
+$ "NADPH" = 12 × 2 = 24
+! “The dark reaction happens at night”
+It does not need light **directly**, but it stops soon after dark because ATP and NADPH run out.
+Call it the **light-independent reaction** or the Calvin cycle.
+? Which molecule does CO₂ join?
+- GP :: GP is the product, formed after CO₂ has joined.
++ RuBP :: Rubisco joins CO₂ to this 5-carbon molecule.
+- NADPH :: NADPH supplies hydrogen later, in the reduction stage.
+? How many ATP does the cycle use to make one glucose?
+# 18 ±0 :: Six turns with 3 ATP each: 6 × 3 = 18.
+? The light is switched off. What happens to GP and RuBP at first?
++ GP rises and RuBP falls :: Without ATP and NADPH, GP is not reduced and RuBP is not rebuilt.
+- GP falls and RuBP rises :: This happens when CO₂ is scarce.
+- Both stay constant :: The cycle depends on products of the light-dependent reaction.
+? What is NADPH used for in the cycle?
+- To join CO₂ to RuBP :: Rubisco does this without NADPH.
++ To reduce GP to triose phosphate :: It supplies the hydrogen, and ATP supplies the energy.
+- To release O₂ :: O₂ is released in the thylakoids by photolysis.
+
+## atp-limits | Limiting factors
+> The slowest worker sets the pace
+Three people make sandwiches: one cuts, one fills, one wraps. If the wrapper is slow, giving the cutter a sharper knife changes nothing.
+Photosynthesis works the same way. The factor in **shortest supply** sets the rate.
+= The three main factors
+• **Light intensity** drives the making of ATP and NADPH.
+• **CO₂ concentration** feeds rubisco. Air has only about 0.04 %.
+• **Temperature** affects enzymes. Very high temperatures denature them, and stomata close.
+= Reading a light curve
+@ sunshade | Schematic curves: net CO₂ uptake against light.
+• **Below zero**: respiration is faster than photosynthesis.
+• **At zero**: the **compensation point**, where the two rates are equal.
+• **Rising part**: light is limiting.
+• **Plateau**: something else is limiting.
+= Sun and shade plants
+Shade plants respire more slowly and have a **lower compensation point**. They do better in dim light.
+Sun plants reach a **higher maximum** and level off later. They do better in bright light.
+* Worked example
+Two curves are measured at 25 °C, one with 0.04 % CO₂ and one with 0.4 %. Both level off, but the second levels off higher. What limits the first curve on its plateau?
+1. More light does not help there, so light is not limiting.
+2. Temperature is the same for both, so it does not explain the difference.
+3. More CO₂ raises the rate. So **CO₂ was limiting**.
+! “Photosynthesis stops at the plateau”
+The **rate** has stopped rising. Photosynthesis carries on at its maximum for those conditions.
+Always name the new limiting factor and say how you know.
+? What is true at the compensation point?
+- Photosynthesis has stopped :: It runs at the same rate as respiration.
++ Photosynthesis and respiration are equally fast :: So there is no net gas exchange.
+- Light has become saturating :: Saturation is at the plateau, at much higher light.
+? A greenhouse is bright and warm, yet growth is slow. What should the grower try?
+- Stronger lamps :: Light is already plentiful, so it is not limiting.
++ Adding CO₂ :: With light and warmth supplied, CO₂ is the likely limiting factor.
+- Cooling the greenhouse :: Lower temperature would slow the enzymes.
+? Why can shade plants survive on a dark forest floor?
++ Their compensation point is at a lower light intensity :: They respire slowly, so even dim light gives a net gain.
+- They have a higher maximum rate :: Sun plants have the higher maximum.
+- They do not respire :: All living cells respire all the time.
+? Rate rises in step with light intensity. Which factor is limiting?
++ Light :: If adding light raises the rate, light was in short supply.
+- CO₂ :: If CO₂ were limiting, extra light would not change the rate.
+- Temperature :: Same reasoning: extra light would have no effect.
+
+## atp-respiration | Aerobic respiration
+> Burning sugar in slow motion
+Set fire to sugar and its energy leaves as heat all at once. A cell takes the same sugar apart in many small steps and catches much of the energy in ATP.
+= Four stages
+| Stage | Where | Gain per glucose
+| Glycolysis | Cytoplasm | 2 ATP, 2 NADH
+| Link reaction | Matrix | 2 NADH, CO₂
+| Krebs cycle | Matrix | 2 ATP, 6 NADH, 2 FADH₂, CO₂
+| Oxidative phos­phoryl­ation | Inner membrane | about 28 ATP
+= Carriers bring electrons
+The first three stages make little ATP. Their main job is to load the carriers **NAD** and **FAD** with hydrogen, giving **NADH** and **FADH₂**.
+These carry electrons to the inner membrane. There the chain pumps H⁺ and ATP synthase makes most of the ATP.
+= Why we need O₂
+O₂ is the **final electron acceptor**:
+$ "O₂" + 4"H⁺" + 4"e⁻" → 2"H₂O"
+Without O₂ the chain stops. NAD is not re-made, so the link reaction and Krebs cycle stop too.
+= Without oxygen
+Only glycolysis continues: **2 ATP** per glucose.
+Pyruvate is turned into **lactate** in animals, or **ethanol and CO₂** in yeast and plants. This re-makes NAD, so glycolysis can go on.
+* Worked example: counting ATP
+Each NADH is worth about 2.5 ATP and each FADH₂ about 1.5.
+$ 2 + 2 + (10 × 2.5) + (2 × 1.5) = 32
+Older books give 36 to 38. They use 3 and 2 instead.
+! “Plants photosynthesise instead of respiring”
+Plants respire **all the time**, day and night, in every living cell. Photosynthesis is extra, only in green cells and only in light.
+? Where does the Krebs cycle take place?
+- Cytoplasm :: That is where glycolysis happens.
++ Mitochondrial matrix :: The link reaction happens there too.
+- Inner mitochondrial membrane :: That holds the electron transport chain and ATP synthase.
+? What is the direct role of O₂ in respiration?
+- It reacts with glucose in glycolysis :: Glycolysis needs no O₂.
+- It is turned into CO₂ :: The CO₂ comes from the carbon of glucose, in the link reaction and Krebs cycle.
++ It accepts electrons at the end of the chain :: It then joins H⁺ to form water.
+? Yeast without O₂ gets how many ATP from one glucose?
+# 2 ±0 :: Only glycolysis works, with a net gain of 2 ATP.
+? Why does a muscle cell make lactate when O₂ runs short?
++ To re-make NAD so glycolysis can continue :: Without NAD, even glycolysis would stop.
+- To gain more ATP from lactate :: Making lactate gives no extra ATP.
+- To remove CO₂ from the cell :: Animal cells release no CO₂ in this pathway.
+
+## atp-compare | Comparing the two
+> Same engine, two fuels
+A petrol car and a diesel car have nearly the same engine but take different fuel. Chloroplasts and mitochondria share one engine for making ATP. Only the fuel and the exhaust differ.
+= What is the same
+• An electron transport chain in a **membrane**
+• Energy from electrons pumps **H⁺**
+• H⁺ flow back through **ATP synthase**
+• Both organelles have a double membrane, circular DNA and 70S ribosomes
+= What is different
+| | Photo­phosphorylation | Oxidative phos­phoryl­ation
+| Energy from | Light | Glucose
+| Electron donor | Water | NADH, FADH₂
+| Final acceptor | NADP⁺ | O₂
+| O₂ is | Released | Used
+| H⁺ store | Thylakoid lumen | Inter­membrane space
+= Life without light or food
+Some bacteria at deep-sea vents take electrons from **hydrogen sulphide**, H₂S. They still use a chain, an H⁺ gradient and ATP synthase.
+One mechanism in all these organisms is strong evidence for a **common ancestor**. Mitochondria and chloroplasts were probably once free bacteria: **endosymbiosis**.
+* Worked example
+Compare the final electron acceptors. (2)
+Weak answer: “In photosynthesis it is NADP⁺.” One side only: no full marks.
+Strong answer: “In photosynthesis the final acceptor is NADP⁺, which becomes NADPH, **whereas** in respiration it is O₂, which becomes water.”
+! Mixing up NAD and NADP
+**P** is for **p**hotosynthesis: NADP. Respiration uses NAD and FAD.
+? Which is true for both chloroplasts and mitochondria?
+- They release O₂ :: Only chloroplasts do. Mitochondria use it.
++ They make ATP with ATP synthase :: Both use an H⁺ gradient to drive the same kind of enzyme.
+- They get electrons from water :: Only photosynthesis does. Respiration uses NADH and FADH₂.
+? In mitochondria, where do H⁺ build up?
+- Matrix :: H⁺ are pumped out of the matrix.
++ Intermembrane space :: They then flow back into the matrix through ATP synthase.
+- Cytoplasm :: They stay between the two mitochondrial membranes.
+? Bacteria at a dark vent oxidise H₂S and make ATP. What plays the role that light and water play in a leaf?
++ H₂S supplies the energy-rich electrons :: It is the electron donor, and its oxidation provides the energy.
+- O₂ supplies the electrons :: O₂ accepts electrons at the end.
+- ATP synthase supplies the electrons :: It is an enzyme that uses the H⁺ flow.
+? Which fact supports the idea that mitochondria were once bacteria?
+- They are found in animal cells :: This says nothing about their origin.
+- They have cristae :: Folding gives a large surface but is not special to bacteria.
++ They have circular DNA and 70S ribosomes :: Both are typical of bacteria.

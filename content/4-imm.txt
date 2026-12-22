@@ -1,0 +1,312 @@
+# imm | Immune system | Immunity | How the body recognises and remembers
+## imm-innate | The first defences
+> A castle under attack
+A castle has walls and a moat. If someone still gets in, guards rush over and attack any stranger, without asking who it is.
+Your body has walls too, and guards that treat every invader the same way. This is **innate** immunity.
+= The walls
+• **Skin**: tough, dry and slightly acidic
+• **Mucus and cilia** trap microbes and sweep them out of the airways
+• **Stomach acid** kills most swallowed microbes
+• **Lysozyme** in tears and saliva breaks bacterial walls
+= Inflammation
+1. Damaged cells and mast cells release **histamine**.
+2. Blood vessels widen: redness and heat.
+3. Vessels become leaky: fluid enters and the area swells.
+4. **Phagocytes** squeeze out of the vessels and attack.
+= Phagocytosis
+1. The phagocyte recognises foreign molecules on the pathogen.
+2. It flows around it and encloses it in a **vacuole**.
+3. **Lysosomes** fuse with the vacuole. Their enzymes digest the pathogen.
+4. Some phagocytes then **show pieces of antigen** on their surface.
+= Innate and adaptive
+| | Innate | Adaptive
+| Specific? | No, same for all | Yes, one antigen
+| Speed | Minutes to hours | Days the first time
+| Memory | None | Memory cells
+* Worked example
+Compare innate and adaptive immunity. (4)
+1. Innate immunity is non-specific, whereas adaptive immunity targets one antigen.
+2. Innate acts within hours, whereas adaptive takes days the first time.
+3. Innate has no memory, whereas adaptive leaves memory cells.
+4. Innate uses phagocytes, whereas adaptive uses B- and T-cells.
+! Lysosome or lysozyme?
+A **lysosome** is an organelle, a bag of enzymes. **Lysozyme** is one enzyme that breaks bacterial walls.
+? Put phagocytosis in order.
+~ The phagocyte recognises the pathogen
+~ The pathogen is enclosed in a vacuole
+~ Lysosomes fuse with the vacuole
+~ Antigen pieces are shown on the surface
+:: The last step links innate immunity to the adaptive response.
+? Why does an infected cut turn red and warm?
++ Histamine widens the blood vessels :: More blood flows to the area and brings phagocytes.
+- Antibodies heat the tissue :: Antibodies do not produce heat.
+- Bacteria release a red pigment :: The colour comes from blood.
+? Which feature belongs to innate immunity?
+- It improves after each infection :: That needs memory, which is adaptive.
++ It reacts in the same way to every pathogen :: It is non-specific.
+- It depends on B-cells :: B-cells belong to the adaptive system.
+
+## imm-self | Antigens and self
+> Showing your ID
+At the door of a club every guest shows an ID card. Members walk in. Anyone with a strange card, or none, is stopped.
+Your cells carry ID cards too. Immune cells check them all day.
+= Antigens
+An **antigen** is a molecule that triggers an immune response, usually a protein or glycoprotein. The small part that is recognised is the **epitope**.
+Antigens are found on pathogens, toxins, cancer cells and cells from other people.
+= MHC, the ID card
+**MHC I** is on all body cells with a nucleus. It shows pieces of the proteins made inside, so an infected cell gives itself away.
+**MHC II** is only on **antigen-presenting cells**: macrophages, dendritic cells and B-cells. It shows pieces of what they have engulfed.
+= Who reads what
+| Cell | Reads
+| B-cell | Whole antigen, free or on a pathogen
+| Helper T-cell | Antigen on MHC **II**
+| Cytotoxic T-cell | Antigen on MHC **I**
+A T-cell must recognise both the MHC and the antigen on it.
+* Worked example
+Why is a transplanted kidney often rejected? (3)
+1. Its cells carry MHC proteins that differ from the patient's.
+2. T-cells recognise them as non-self.
+3. Cytotoxic T-cells attack the kidney cells. Drugs that suppress the immune system reduce this.
+! “The same shape”
+An antibody or receptor and its antigen have **complementary** shapes, like a lock and key. Never write “the same shape” or “matching shape”.
+? What is an antigen?
+- A protein made by plasma cells :: That is an antibody.
++ A molecule that triggers an immune response :: Usually a protein or glycoprotein that the body does not recognise as its own.
+- A cell that engulfs bacteria :: That is a phagocyte.
+? A virus is multiplying inside a skin cell. How can the immune system tell?
++ Viral pieces appear on the cell's MHC I :: Cytotoxic T-cells check MHC I on all nucleated cells.
+- Antibodies enter the cell and find it :: Antibodies stay outside cells.
+- The cell loses its nucleus :: This is not how infection is detected.
+? Which cells carry MHC II?
+- All body cells :: They carry MHC I.
+- Red blood cells :: Without a nucleus they carry no MHC of either kind to speak of.
++ Macrophages, dendritic cells and B-cells :: These present antigen to helper T-cells.
+
+## imm-humoral | The humoral response
+> Finding the one key, then copying it
+You have a million different keys and one new lock. First you find the key that fits. Then you make thousands of copies of it.
+Your body holds millions of different B-cells. Only the one that **fits** the antigen is copied.
+= The team
+• **Antigen-presenting cell**: shows the antigen
+• **Helper T-cell**: gives the go-ahead with **interleukins**
+• **B-cell**: carries one kind of antibody on its surface
+• **Plasma cell**: a B-cell turned antibody factory
+• **Memory B-cell**: stays behind for years
+= The chain
+1. A macrophage engulfs the pathogen and presents its antigen on MHC II.
+2. A helper T-cell with the fitting receptor binds and releases interleukins.
+3. The B-cell whose antibody fits the antigen is activated: **clonal selection**.
+4. It divides by mitosis: **clonal expansion**.
+5. Most become **plasma cells**, which secrete antibodies.
+6. Some become **memory B-cells**.
+= Where they grow up
+All lymphocytes come from **bone marrow**. B-cells mature there. **T**-cells mature in the **t**hymus.
+Cells that would attack your own body are normally removed on the way.
+* Worked example
+Explain how one bacterium leads to millions of identical antibodies. (3)
+1. Only the B-cell with the complementary receptor is selected.
+2. It divides by mitosis, so all its descendants are genetically identical.
+3. They become plasma cells that all secrete the same antibody.
+! “B-cells secrete antibodies”
+**Plasma cells** secrete them. Memory cells do not. They first divide into new plasma cells.
+? Put the humoral response in order.
+~ A macrophage presents the antigen
+~ A helper T-cell releases interleukins
+~ The fitting B-cell is selected
+~ It divides by mitosis
+~ Plasma cells secrete antibodies
+:: This chain is often worth six marks: one for each linked step, plus memory cells.
+? What is clonal selection?
+- Many copies of a cell are made :: That is clonal expansion.
++ Only the B-cell that fits the antigen is activated :: The antigen “chooses” the cell with the right receptor.
+- The body picks the strongest pathogen :: The pathogen is not what is selected.
+? What would happen without helper T-cells?
+- B-cells would work faster :: They would lose the signal that activates them.
++ Most B-cells would not be fully activated :: They need interleukins as well as the antigen.
+- Phagocytes would make antibodies :: Only plasma cells do.
+? Why does a plasma cell have so much rough ER?
++ It makes and exports large amounts of protein :: Antibodies are proteins for export.
+- It digests bacteria :: That is the job of phagocytes and their lysosomes.
+- It divides very quickly :: Plasma cells hardly divide. They secrete.
+
+## imm-antibody | Antibodies at work
+> Handcuffs
+Handcuffs do not hurt a thief. They stop him from acting and hold him until the police arrive.
+Antibodies work like this. They grip the pathogen. **Phagocytes** do the destroying.
+= The structure
+@ antibody | Two heavy and two light chains make a Y.
+• **Four polypeptide chains**, held by disulphide bridges
+• **Variable regions** at the tips: two identical binding sites that fit one antigen
+• **Constant region**: the same within a class, recognised by phagocytes
+= Three effects
+• **Neutralisation**: they cover a virus or toxin so it cannot attach to cells.
+• **Agglutination**: with two binding sites they link pathogens into clumps.
+• **Opsonisation**: they mark the pathogen so phagocytes grip it easily.
+= Why so many kinds?
+The amino acids in the variable region differ from one B-cell clone to another. A different sequence folds into a different shape and fits a different antigen.
+* Worked example
+Explain why an antibody against measles does not act on influenza. (3)
+1. Its variable region has a specific amino acid sequence.
+2. So its binding site has a specific shape, complementary to a measles antigen.
+3. Influenza antigens have other shapes, so no complex forms.
+! “Antibodies kill bacteria”
+They do not kill or engulf. They **block, clump or mark**. Phagocytes destroy.
+? How many antigen-binding sites does a Y-shaped antibody have?
+# 2 ±0 :: One at the tip of each arm. This is why it can link two pathogens.
+? An antibody covers the spikes of a virus, so the virus cannot enter cells. What is this called?
++ Neutralisation :: The virus is blocked from attaching to host cells.
+- Clonal expansion :: That is the division of a selected B-cell.
+- Phagocytosis :: That is engulfing by a cell.
+? Which part of an antibody decides what it binds?
+- The constant region :: This is the same within a class and binds phagocytes.
++ The variable region :: Its sequence, and so its shape, is unique to each clone.
+- The disulphide bridges :: They hold the chains together.
+
+## imm-cellular | The cellular response
+> Closing the pirate workshop
+Seizing pirate copies in the street helps, but the workshop keeps making more. At some point you must close the workshop.
+A virus-infected cell is that workshop. **Cytotoxic T-cells** destroy it.
+= The chain
+1. An infected cell shows viral antigen on **MHC I**.
+2. A cytotoxic T-cell with the fitting receptor binds.
+3. Interleukins from **helper T-cells** complete its activation.
+4. It divides by mitosis into many cytotoxic T-cells and some memory T-cells.
+5. They release **perforin**, which makes holes in the target cell. The cell dies.
+= The targets
+• **Virus-infected cells**, before new viruses get out
+• **Cancer cells**, which show abnormal antigens
+• **Transplanted cells**, which carry foreign MHC
+= Humoral or cellular?
+| | Humoral | Cellular
+| Weapon | Antibodies | Cytotoxic T-cells
+| Acts on | Pathogens outside cells | Infected or abnormal cells
+| Needs helper T-cells | Yes | Yes
+* Worked example
+Why are antibodies alone not enough against a virus? (2)
+1. Antibodies stay in blood and tissue fluid and cannot enter cells.
+2. Viruses multiply **inside** cells, so the infected cells must be destroyed by cytotoxic T-cells.
+! Mixing the two answers
+If the question says **humoral**, write about B-cells, plasma cells and antibodies. Perforin and cytotoxic T-cells earn nothing there.
+? What does perforin do?
+- It marks bacteria for phagocytes :: Antibodies do this.
++ It makes holes in the membrane of the target cell :: The cell loses its contents or destroys itself.
+- It carries antigen to the surface :: MHC does this.
+? Which target is attacked by the cellular response?
+- Free bacterial toxin in the blood :: Antibodies neutralise toxins.
++ A liver cell infected by a virus :: It shows viral antigen on MHC I.
+- A bacterium on the skin :: The skin barrier and phagocytes deal with that.
+? What do both responses need?
++ Helper T-cells :: Their interleukins activate B-cells and cytotoxic T-cells.
+- Plasma cells :: Only the humoral response uses them.
+- Perforin :: Only the cellular response uses it.
+
+## imm-memory | Immune memory
+> The second time you meet
+The first time you visit a city you search for every street. The second time you go straight there.
+After an infection, **memory cells** remember the way.
+= Two responses
+@ memory | The same antigen, met twice.
+| | First (primary) | Second (secondary)
+| Delay | About 7 to 10 days | About 1 to 3 days
+| Peak | Low | 10 to 100 times higher
+| Lasts | Short | Longer
+| You feel | Often ill | Usually nothing
+= Why it is faster
+After the first contact there are **many** memory cells with the right receptor. They divide at once into plasma cells.
+Before that, only a few B-cells had the right receptor.
+= When memory fails
+Influenza changes its surface proteins by mutation. The memory cells no longer fit the new antigen, so you get a new **primary** response and fall ill again.
+* Worked example
+Antibodies peak at 12 units after a first infection and 480 after a second. Compare. (2)
+$ frac{480}{12} = 40
+“The second peak is 480 units, 40 times higher than the first (12 units), because memory cells divide quickly into many plasma cells.”
+! Only writing “faster”
+Give all of it: **faster, larger and longer-lasting**, and the reason: **memory cells**. Quote numbers when there is a graph.
+? Why is the secondary response faster?
+- The pathogen is weaker the second time :: It can be exactly the same.
++ Many memory cells with the right receptor already exist :: They only need to divide and become plasma cells.
+- Antibodies from the first infection never disappear :: Their level falls. The cells are what remain.
+? What does being “immune” to a disease mean?
+- The pathogen cannot enter the body :: It can enter.
++ The pathogen is destroyed before you become ill :: The secondary response acts quickly enough.
+- You always have a high antibody level :: Memory cells can restore it when needed.
+? Someone meets a completely new antigen a year after a measles infection. What response follows?
++ A primary response :: Memory is specific. Measles memory cells do not fit the new antigen.
+- A secondary response :: That needs memory cells for this antigen.
+- No response :: The adaptive system can respond, just slowly.
+
+## imm-vaccines | Vaccines and types of immunity
+> A fire drill
+A fire drill teaches everyone what to do without a real fire. A vaccine lets the immune system practise without the disease.
+= How a vaccine works
+1. It brings in an **antigen**, or the instructions for one, that cannot cause the disease.
+2. A primary response follows.
+3. **Memory cells** are made.
+4. If the real pathogen arrives, a fast secondary response destroys it before symptoms.
+= Kinds of vaccine
+• **Weakened** pathogen: measles, mumps, rubella
+• **Killed** pathogen: injected polio
+• **Part of it**, or a harmless toxin: hepatitis B, tetanus
+• **mRNA** for an antigen: some COVID-19 vaccines
+With mRNA, **your** ribosomes make the antigen. This works because the code is universal. The mRNA never enters the nucleus and is soon broken down.
+= Active and passive
+| | Active | Passive
+| Antibodies | Made by you | Received
+| Memory cells | Yes | No
+| Protection | Slow to start, lasts long | At once, lasts weeks
+| Natural | After an infection | Through placenta and breast milk
+| Artificial | Vaccination | Injected antibodies
+* Worked example
+A hiker is bitten by a dog that may have rabies. They get injected antibodies **and** a vaccine. Why both? (3)
+1. The antibodies act at once: passive immunity.
+2. They are broken down within weeks and leave no memory.
+3. The vaccine needs time but gives memory cells and long-term, active immunity.
+! “Vaccines contain antibodies”
+Vaccines contain **antigen**, or mRNA for it. **You** make the antibodies.
+? A baby gets antibodies from its mother's milk. What kind of immunity is this?
+- Natural active :: The baby does not make these antibodies.
++ Natural passive :: Received without medical help, and with no memory cells.
+- Artificial passive :: That would be an injection of antibodies.
+? What does an mRNA vaccine deliver?
+- Antibodies against the virus :: The body makes those itself.
+- A gene that joins your DNA :: The mRNA does not enter the nucleus.
++ Instructions for making one viral protein :: Your ribosomes make the antigen, which triggers the response.
+? Why are booster doses given?
++ They raise the number of memory cells :: Each contact gives a stronger, longer-lasting response.
+- They replace lost white blood cells :: Bone marrow does that.
+- They kill the pathogen directly :: Vaccines train the immune system.
+
+## imm-faults | When it goes wrong
+> Friendly fire
+An army can shoot at its own side, fire at harmless birds, or lose its commander. The immune system can fail in the same three ways.
+= Attacking the self
+In **autoimmune diseases** the immune system attacks the body's own cells.
+• **Type 1 diabetes**: insulin-making cells in the pancreas
+• **Multiple sclerosis**: the sheath around nerve fibres
+• **Rheumatoid arthritis**: the joints
+= Overreacting
+An **allergy** is a strong response to something harmless, such as pollen. Mast cells release histamine, which causes the itching and swelling.
+= Losing the commander: HIV
+HIV infects and destroys **helper T-cells**.
+1. At first the virus multiplies fast, then the immune response reduces it.
+2. For years the number of helper T-cells slowly falls.
+3. Below about 200 per mm³ the condition is called **AIDS**. Rare infections and cancers can take hold.
+* Worked example
+HIV does not attack B-cells directly, yet patients make fewer new antibodies. Explain. (3)
+1. HIV destroys helper T-cells.
+2. So fewer interleukins are released.
+3. B-cells are not fully activated, so few become plasma cells.
+! “People die of HIV itself”
+They usually die of **opportunistic infections** or cancers that a healthy immune system would stop.
+? What happens in an autoimmune disease?
++ The immune system attacks the body's own cells :: Self-antigens are wrongly treated as foreign.
+- The immune system stops working :: That is immunodeficiency, as in AIDS.
+- A pathogen copies the patient's DNA :: This is not what the term means.
+? Why does losing helper T-cells weaken both responses?
+- They make the antibodies and the perforin :: Plasma cells and cytotoxic T-cells do this.
++ They activate both B-cells and cytotoxic T-cells :: Their interleukins are needed in both chains.
+- They are the only phagocytes :: Macrophages and neutrophils are phagocytes.
+? Why is there still no widely effective HIV vaccine?
+- HIV has no antigens :: It has surface proteins that act as antigens.
++ Its surface antigens keep changing by mutation :: Memory cells made against one form do not fit the next.
+- HIV is a bacterium :: It is a virus.

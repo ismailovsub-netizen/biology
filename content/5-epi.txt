@@ -1,0 +1,198 @@
+# epi | Epidemiology | Epidemiology | Disease in whole populations
+## epi-measure | Counting disease
+> A bath with the tap running
+Look at a bath. How fast is water coming **in**, and how much is **in it** now? Two different questions.
+New cases are the tap. All people who are ill now are the water level.
+= Two counts
+**Incidence**: **new** cases in a period.
+$ "incidence" = frac{"new cases in the period"}{"population at risk"} × 100 000
+**Prevalence**: **all** cases at one time.
+$ "prevalence" = frac{"existing cases"}{"total population"} × 100 "%"
+= How deadly?
+$ "CFR" = frac{"deaths from the disease"}{"diagnosed cases"} × 100 "%"
+**Morbidity** is about illness. **Mortality** is about deaths in the whole population.
+= Words for spread
+• **Endemic**: always present at a steady level
+• **Outbreak**: more cases than expected in a small area
+• **Epidemic**: a large outbreak over a region
+• **Pandemic**: spread over several continents
+* Worked example
+A city of 400 000 people has 60 new cases of a disease in one year. Find the incidence per 100 000.
+$ frac{60}{400 000} × 100 000 = 15
+Answer: 15 new cases per 100 000 people per year.
+! Comparing raw numbers
+500 cases in a large country can be a lower rate than 50 in a small town. Always compare **rates**, such as cases per 100 000.
+? 90 people in a town of 3000 have asthma today. What is the prevalence in %?
+# 3 ±0 % :: 90 ÷ 3000 = 0.03, which is 3 %.
+? A disease is always present in a region at about the same level. What is it called?
++ Endemic :: Steady and expected, like malaria in some regions.
+- Epidemic :: That means many more cases than expected.
+- Pandemic :: That means spread over several continents.
+? In a year 250 people are diagnosed and 5 of them die of the disease. What is the case fatality rate in %?
+# 2 ±0 % :: 5 ÷ 250 × 100 = 2 %.
+? A treatment keeps patients alive for longer but does not cure them. New cases stay the same. What happens to prevalence?
++ It rises :: People leave the “ill” group more slowly, so more are ill at any time.
+- It falls :: Fewer deaths means more living cases, not fewer.
+- It equals the incidence :: They measure different things.
+
+## epi-r0 | R₀: how fast it spreads
+> A rumour
+You tell a secret to three friends. Each tells three more. Soon the whole school knows. If each person told fewer than one other, the rumour would die out.
+= The number
+**R₀** is the average number of people infected by **one** case when **everyone** can still catch the disease and nothing is done to stop it.
+• R above 1: cases grow
+• R equal to 1: cases stay steady
+• R below 1: the disease fades out
+= What sets it
+• How often people have **contact**
+• The chance of infection at **each contact**
+• How **long** a person is infectious
+Diseases in the air, like measles, spread more easily than those in body fluids, like Ebola.
+| Disease | R₀, estimated
+| Seasonal flu | 1.3 to 1.8
+| Ebola | 1.5 to 2.5
+| Polio | 5 to 7
+| Measles | 12 to 18
+= Once some people are immune
+$ R_e = R_0 × s
+$s$ is the share of people who can still catch it. **R_e** is the number that decides what happens now.
+* Worked example
+A disease has R₀ = 5. In a town 70 % are immune. Will an outbreak grow?
+1. Share that can catch it: 1 − 0.70 = 0.30.
+$ R_e = 5 × 0.30 = 1.5
+2. R_e is above 1, so yes, cases will **grow**.
+! “High R₀ means deadly”
+R₀ tells how **contagious** a disease is, not how severe. Measles spreads far more easily than Ebola but kills a much smaller share of its patients.
+? A disease has R₀ = 2 and nobody is immune. One person is infected. How many new cases are there in the third generation?
+# 8 ±0 :: 2 × 2 × 2 = 8.
+? R₀ is 4 and 80 % of people are immune. What is R_e?
+# 0.8 ±0.001 :: 4 × 0.20 = 0.8. It is below 1, so the outbreak fades.
+? Which change would lower the spread of a disease?
+- Longer infectious period :: People would infect more others.
++ Fewer contacts between people :: Each case then infects fewer others.
+- Moving into crowded housing :: More contacts raise the spread.
+? What does R₀ = 1 mean?
++ Each case is replaced by one new case :: The number of cases stays steady.
+- One per cent of people are ill :: R₀ is not a percentage.
+- One person in the population is ill :: It is an average number of new infections per case.
+
+## epi-herd | Herd immunity
+> Gaps in a row of dominoes
+Dominoes fall one after another. Take out enough of them and the chain stops, even though some are still standing.
+Immune people are the gaps. They protect the others too.
+= The threshold
+Cases stop growing when R_e is 1 or less. The share that must be immune is the **herd immunity threshold**:
+$ "HIT" = (1 − frac{1}{R_0}) × 100 "%"
+@ hit | The more contagious the disease, the higher the threshold.
+= Who is protected?
+Newborn babies, people with weak immune systems and those with allergies to a vaccine cannot all be vaccinated. Herd immunity protects them, because the pathogen rarely reaches them.
+= When the vaccine is not perfect
+Some vaccinated people do not become immune. So more must be vaccinated:
+$ "coverage" = frac{"HIT"}{"vaccine efficacy"}
+= Why it can fail
+• A new variant with a **higher R₀** raises the threshold
+• Fewer people get vaccinated
+• Immunity **fades** with time
+• The pathogen's antigens **change**
+* Worked example
+R₀ = 6 and the vaccine works in 90 % of people. What coverage is needed?
+$ "HIT" = 1 − frac{1}{6} = 0.833
+$ "coverage" = frac{0.833}{0.90} = 0.926
+Answer: about 93 % must be vaccinated.
+! Losing the working mark
+Write the formula, then the line with numbers, then the answer with **%**. And it is $1 − frac{1}{R_0}$, not $1 − R_0$.
+? R₀ is 5. What is the herd immunity threshold in %?
+# 80 ±0.1 % :: 1 − 0.2 = 0.8, so 80 %.
+? A variant has twice the R₀ of the old one. What happens to the threshold?
+- It doubles :: The formula is not a straight line. From R₀ 5 to 10 it goes from 80 % to 90 %.
++ It rises, but does not double :: It can never pass 100 %.
+- It falls :: More contagious means more people must be immune.
+? Tetanus is caught from soil, not from other people. Does vaccinating others protect you?
++ No, there is no herd effect :: Herd immunity works by breaking chains from person to person.
+- Yes, as with any vaccine :: The disease must pass between people for this to work.
+- Only if coverage is above 95 % :: No coverage helps, since people are not the source.
+? HIT is 76 % and the vaccine works in 95 % of people. What coverage is needed, in %?
+# 80 ±0.1 % :: 76 ÷ 0.95 = 80 %.
+
+## epi-zoonoses | Where new diseases come from
+> A spark that jumps the fence
+A garden fire usually stays in the garden. One dry, windy day a spark jumps the fence into the forest.
+Most animal germs stay in animals. Sometimes one jumps to humans.
+= Words to know
+A **zoonosis** is a disease that passes from animals to humans.
+The animals that normally carry it are the **reservoir**. The jump is called a **spillover**.
+About 60 % of human infectious diseases come from animals. Examples: rabies, Ebola, influenza.
+= Routes
+• **Direct**: a bite, a scratch, body fluids
+• **Indirect**: contaminated soil, water or surfaces
+• **Food**: undercooked meat, raw milk
+• **Vectors**: mosquitoes, ticks and fleas that carry it
+= Why more now?
+• Forests are cut down and people meet wild animals more
+• Many farm animals live close together
+• Cities are crowded and travel is fast
+• Warmer climates let mosquitoes and ticks spread
+= Influenza: two kinds of change
+**Antigenic drift**: small mutations every year. Hence a new vaccine each year.
+**Antigenic shift**: two strains infect one animal and mix their RNA pieces. The new strain meets almost no immunity and can cause a **pandemic**.
+* Worked example
+Suggest why a city market selling live wild animals raises the risk of a new disease. (3)
+1. Many species are kept close together, so viruses can pass between them and mix.
+2. People touch the animals and their fluids, so spillover is more likely.
+3. The city is crowded and connected, so an infection can spread quickly.
+! Vector or reservoir?
+The **reservoir** is where the pathogen normally lives. A **vector** carries it from one host to another, like a mosquito with malaria.
+? What is a spillover?
+- A vaccine that leaves the body :: This is not a meaning of the term.
++ A pathogen passing from an animal to a human :: It is the start of a zoonosis in humans.
+- A disease that disappears by itself :: That is the end of an outbreak.
+? A pig is infected with a bird flu and a human flu at once, and a new strain appears. What is this?
+- Antigenic drift :: Drift is slow change by small mutations.
++ Antigenic shift :: Whole RNA pieces are exchanged and give a very different strain.
+- Herd immunity :: That is protection through many immune people.
+? Why does the flu vaccine need yearly updates?
++ Mutations change the surface antigens :: Old memory cells no longer fit well.
+- The vaccine is broken down in the fridge :: Storage is not the reason.
+- People lose their B-cells each winter :: They do not.
+
+## epi-health | Controlling an outbreak
+> Being a detective
+A detective asks who, where and when, forms a theory, tests it, and acts. Health workers do the same with disease.
+= The investigation
+1. **Define a case**: which symptoms, where and when?
+2. **Collect data**: reports, tests, contacts.
+3. **Describe** by time, place and person.
+4. **Suggest a source** and test the idea.
+5. **Act**: isolate, treat, vaccinate, clean.
+6. **Inform** the public and keep watching.
+= Measures and what they change
+| Measure | Effect
+| Isolation, lockdown | Fewer contacts
+| Masks, hand washing, safe water | Lower chance per contact
+| Early testing and treatment | Shorter infectious time
+| Vaccination | Fewer people who can catch it
+= Models
+The **SIR model** splits people into **S**usceptible, **I**nfected and **R**ecovered.
+It helps to compare plans and prepare hospitals. But it is only as good as its data, and people do not always behave as expected.
+= Who does what
+The **WHO** works worldwide. The **ECDC** works in Europe. Each country has its own health institute.
+* Worked example
+Ice cream sales and stomach infections both rise in summer. Does ice cream cause them? (2)
+1. This is a **correlation**. It does not prove a cause.
+2. A third factor, warm weather, could explain both. To test it, compare people who ate the ice cream with people who did not.
+! Correlation as cause
+Write “is **linked** to” when you only have a graph. Write “**causes**” only when there is a mechanism and a controlled comparison.
+? How do masks slow a disease?
+- They shorten the infectious period :: Treatment can do that.
++ They lower the chance of infection at each contact :: Fewer particles are breathed out and in.
+- They raise herd immunity :: Masks do not make anyone immune.
+? Put an outbreak investigation in order.
+~ Define what counts as a case
+~ Collect data on cases
+~ Suggest and test a source
+~ Act to control the spread
+:: In practice, control measures often start early, while the search goes on.
+? What is a limit of the SIR model?
++ It assumes people mix at random :: Real contacts are uneven: families, schools, jobs.
+- It cannot use R₀ :: R₀ is one of its main inputs.
+- It only works for bacteria :: It works for any disease that passes between people.
