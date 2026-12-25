@@ -11,6 +11,8 @@ Open it at https://ismailovsub-netizen.github.io/biology/ and add it to the Home
 - `content/*.json` holds the flashcards, the mock paper, the essay part and Look up.
 - `figs.py` and `figures/` hold the diagrams. `app/` holds the page, its style and its code.
 
+- `videos/list.txt` lists the lessons that have a video (lesson id, length). The videos are only on `gh-pages`, in `v/<lesson id>.mp4` and `.vtt`: keep that folder when you publish a new build. They play over the internet and are not stored on the phone. Their scripts are in the `videos/` folder.
+
 Run `python3 build.py`, then `node tools/test.js`. The app is built into `dist/`, and the `gh-pages` branch is a copy of that folder.
 
 Rules:

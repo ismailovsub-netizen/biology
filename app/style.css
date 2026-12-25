@@ -153,3 +153,4 @@ html{font-size:118.75%}
 .ans{border:2px solid var(--accent);border-radius:14px;padding:10px 12px;margin:14px 0;font-weight:600}.ans>b{color:var(--accent);margin-right:6px}
 .formula.long{font-size:.875rem;padding:10px 4px}.res .m{font-size:.875rem}
 .scroll td,.scroll th{padding:8px 6px;font-size:.875rem;overflow-wrap:break-word;hyphens:auto}
+.page video{display:block;width:100%;aspect-ratio:9/14;border-radius:18px;background:#100d1c;margin:0 0 16px}#watch{margin:0 0 14px}

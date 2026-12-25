@@ -61,7 +61,7 @@ function learn() {
 
 function unit(u) {
   app.innerHTML = `<a class="back" href="#learn">Learn</a><div class="hero">${gel(u.les.find(l => !S.les[l.id]), u)}</div><h1>${u.name}</h1><p class="note">${u.sub}</p>
-  <ul class="list">${u.les.map((l, i) => { const r = S.les[l.id]; return row('#lesson-' + l.id, `<i class="dot ${r ? 'done' : 'todo'}">${r ? '✓' : i + 1}</i>`, l.name, r ? `${r.ok} of ${r.n} right first time` : `About ${l.min} min${S.at[l.id] ? ', started' : ''}`); }).join('')}</ul>`;
+  <ul class="list">${u.les.map((l, i) => { const r = S.les[l.id]; return row('#lesson-' + l.id, `<i class="dot ${r ? 'done' : 'todo'}">${r ? '✓' : i + 1}</i>`, l.name, (r ? `${r.ok} of ${r.n} right first time` : `About ${l.min} min${S.at[l.id] ? ', started' : ''}`) + (l.v ? ', ▶ video' : '')); }).join('')}</ul>`;
 }
 
 const parse = s => { s = s.replace(/[%\s]/g, '').replace(',', '.').replace('−', '-'); return /^-?(\d+\.?\d*|\.\d+)$/.test(s) ? +s : NaN; };
@@ -97,6 +97,11 @@ function ask(page, z, head, done) {             // three kinds: pick one, type a
 
 const LVL = { pic: 'The idea', real: '', work: '', slip: 'Common mistake' };
 const draw = ([k, t, b]) => `${k === 'slip' ? '<div class="slip">' : ''}${LVL[k] ? `<span class="lvl">${LVL[k]}</span>` : ''}<h3>${t}</h3><div${k === 'pic' ? ' class="pic"' : ''}>${b}</div>${k === 'slip' ? '</div>' : ''}`;
+// the video needs internet; it isn't kept on the phone
+function watch(l) {
+  const b = $('#watch'); b.outerHTML = `<video controls autoplay playsinline src="v/${l.id}.mp4" aria-label="Video: ${l.name}"><track kind="captions" srclang="en" label="English" src="v/${l.id}.vtt"></video>`;
+  $('.page video').onerror = e => { e.target.outerHTML = '<p class="note" role="alert">The video needs internet. Connect and open the lesson again.</p>'; };
+}
 function lesson(l) {
   const n = l.pages.length, steps = [...l.pages.map(p => ({ p })), ...l.qs.map(z => ({ z }))], total = steps.length;
   let i = Math.min(S.at[l.id] || 0, n), ok = 0, right = 0;    // reopening resumes at the page, or at the first question
@@ -109,7 +114,7 @@ function lesson(l) {
     S.at[l.id] = Math.min(i, n); save();
     const s = steps[i];
     go.hidden = !!s.z; go.textContent = i === n - 1 ? 'Quick questions' : 'Continue'; go.onclick = () => { i++; show(); };
-    if (s.p) { page.innerHTML = (i ? '' : `<p class="note">${l.name}</p>`) + draw(s.p); return; }
+    if (s.p) { page.innerHTML = (i ? '' : `<p class="note">${l.name}</p>${l.v ? `<button class="btn soft" id="watch">▶ Watch the video (${l.v})</button>` : ''}`) + draw(s.p); if (!i && l.v) $('#watch').onclick = () => watch(l); return; }
     ask(page, s.z, s.again ? 'One more try' : `Question ${i - n + 1} of ${l.qs.length}`, good => {
       if (good) { right++; if (!s.again) ok++; } else { grade(s.z, 1); steps.push({ z: s.z, again: true }); }
       bar(n + right); go.hidden = false; go.textContent = 'Continue'; go.focus({ preventScroll: true });

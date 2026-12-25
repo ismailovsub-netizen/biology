@@ -118,6 +118,11 @@ for m in mock:
         if 'q' in i: assert len(i['marks']) >= i['max'], i['q']
     m['max'] = sum(i.get('max', 0) for i in m['items'])
 essay['model'] = essay['model'].replace('<div data-fig="memory"></div>', figure('memory', 'Antibody level after vaccination and after a later infection.'))
+videos = dict(l.split() for l in open('videos/list.txt') if l.strip())   # lesson id, length. The files are in v/ on gh-pages
+assert set(videos) <= {l['id'] for u in units for l in u['les']}
+for u in units:
+    for l in u['les']:
+        if l['id'] in videos: l['v'] = videos[l['id']]
 data = {'units': units, 'cards': cards, 'mock': mock, 'essay': essay, 'look': J('lookup'), 'codons': F['codons'], 'aa': AA, 'n3': N3}
 page = open('app/index.html').read()
 for tag, text in {'/*CSS*/': open('app/style.css').read(), '/*DATA*/': json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'), '/*JS*/': open('app/app.js').read()}.items():
