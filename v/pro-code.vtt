@@ -1,0 +1,214 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.119
+The genetic code.
+
+00:00:01.459 --> 00:00:07.850
+You will learn how a sequence of bases gives a sequence of amino acids, and how to use the codon table.
+
+00:00:09.020 --> 00:00:10.931
+This is a short piece of mRNA.
+
+00:00:11.351 --> 00:00:14.232
+The ribosome reads the bases in groups of three.
+
+00:00:14.572 --> 00:00:15.930
+Each group is a codon.
+
+00:00:16.351 --> 00:00:18.799
+Each codon codes for one amino acid.
+
+00:00:19.220 --> 00:00:22.325
+Translation begins at the start codon, AUG.
+
+00:00:22.665 --> 00:00:25.078
+It codes for methionine, written as Met.
+
+00:00:25.498 --> 00:00:27.060
+It ends at a stop codon:
+
+00:00:27.280 --> 00:00:29.337
+UAA, UAG or UGA.
+
+00:00:29.677 --> 00:00:32.354
+A stop codon codes for no amino acid.
+
+00:00:33.524 --> 00:00:36.830
+The reading frame is the grouping of the bases into threes.
+
+00:00:37.170 --> 00:00:38.626
+The start codon sets it.
+
+00:00:39.046 --> 00:00:44.677
+If reading started one base later, every group would be different, and so would every amino acid.
+
+00:00:45.847 --> 00:00:49.094
+There are twenty amino acids but only four bases.
+
+00:00:49.434 --> 00:00:52.441
+With one base per codon, there would be four codons.
+
+00:00:52.781 --> 00:00:53.782
+That is too few.
+
+00:00:54.202 --> 00:00:56.940
+With two bases, four times four gives sixteen.
+
+00:00:57.280 --> 00:00:58.600
+Still fewer than twenty.
+
+00:00:59.020 --> 00:01:01.730
+With three bases, there are sixty-four codons.
+
+00:01:02.070 --> 00:01:04.340
+Three is the smallest number that is enough.
+
+00:01:05.510 --> 00:01:07.016
+The code has four properties.
+
+00:01:07.356 --> 00:01:09.076
+First, it is a triplet code:
+
+00:01:09.296 --> 00:01:11.886
+three bases code for one amino acid.
+
+00:01:12.306 --> 00:01:13.906
+Second, it is degenerate:
+
+00:01:14.126 --> 00:01:16.922
+most amino acids have more than one codon.
+
+00:01:17.262 --> 00:01:20.527
+These three codons, for example, all code for leucine.
+
+00:01:20.867 --> 00:01:22.893
+Leucine has six codons in total.
+
+00:01:23.313 --> 00:01:25.004
+Third, it is non-overlapping:
+
+00:01:25.224 --> 00:01:27.464
+each base belongs to one codon only.
+
+00:01:27.884 --> 00:01:29.450
+Fourth, it is universal:
+
+00:01:29.670 --> 00:01:32.217
+almost all organisms use the same code.
+
+00:01:33.387 --> 00:01:38.122
+The codon table gives the amino acid for each of the sixty-four codons.
+
+00:01:38.542 --> 00:01:40.222
+Take the codon GCU.
+
+00:01:40.562 --> 00:01:42.618
+The first base, G, is on the left.
+
+00:01:42.958 --> 00:01:44.994
+The second base, C, is at the top.
+
+00:01:45.334 --> 00:01:47.814
+The third base, U, is inside the box.
+
+00:01:48.154 --> 00:01:49.884
+GCU codes for alanine.
+
+00:01:50.304 --> 00:01:51.292
+Now UUC.
+
+00:01:51.632 --> 00:01:54.541
+First base U, second base U, third base C:
+
+00:01:54.761 --> 00:01:55.803
+phenylalanine.
+
+00:01:56.223 --> 00:01:58.259
+Always use the mRNA codon.
+
+00:01:58.599 --> 00:02:01.738
+Never use the DNA triplet or the anticodon.
+
+00:02:02.908 --> 00:02:06.294
+Give the amino acids coded by this mRNA.
+
+00:02:06.714 --> 00:02:09.349
+Begin at the start codon and split into threes.
+
+00:02:09.688 --> 00:02:10.836
+AUG is Met.
+
+00:02:11.176 --> 00:02:12.361
+GCU is Ala.
+
+00:02:12.701 --> 00:02:13.753
+UUC is Phe.
+
+00:02:14.173 --> 00:02:15.335
+UAA is stop.
+
+00:02:15.675 --> 00:02:17.262
+It adds no amino acid.
+
+00:02:17.682 --> 00:02:19.459
+The answer is Met, Ala, Phe.
+
+00:02:20.629 --> 00:02:24.725
+Do not write an amino acid for the stop codon, and do not count it.
+
+00:02:25.145 --> 00:02:26.598
+Here is a question on this.
+
+00:02:26.938 --> 00:02:33.638
+An mRNA has one hundred and twenty bases from the start codon to the stop codon, both included.
+
+00:02:33.978 --> 00:02:36.731
+How many amino acids are in the polypeptide?
+
+00:02:37.151 --> 00:02:38.239
+Divide by three:
+
+00:02:38.459 --> 00:02:39.566
+forty codons.
+
+00:02:39.906 --> 00:02:43.406
+The last one is stop, so there are thirty-nine amino acids.
+
+00:02:44.576 --> 00:02:45.627
+Exam question.
+
+00:02:45.967 --> 00:02:49.894
+The measles virus brings its own mRNA into a human cell.
+
+00:02:50.234 --> 00:02:52.553
+Why can the cell make the viral proteins?
+
+00:02:52.973 --> 00:02:56.146
+The viral mRNA reaches a human ribosome.
+
+00:02:56.566 --> 00:02:57.981
+The code is universal:
+
+00:02:58.201 --> 00:03:02.154
+each codon has the same meaning for the virus and for the human cell.
+
+00:03:02.574 --> 00:03:05.681
+So the human ribosome builds the viral proteins.
+
+00:03:06.021 --> 00:03:09.891
+To earn the mark, use the word universal and say what it means here.
+
+00:03:11.061 --> 00:03:11.730
+Remember.
+
+00:03:12.070 --> 00:03:14.354
+A codon is three mRNA bases.
+
+00:03:14.694 --> 00:03:18.594
+AUG starts, and UAA, UAG and UGA stop.
+
+00:03:19.014 --> 00:03:22.981
+The code is triplet, degenerate, non-overlapping and universal.
+
+00:03:23.401 --> 00:03:28.459
+Use the mRNA codon in the table, and leave the stop codon out of the count.

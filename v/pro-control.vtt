@@ -1,0 +1,226 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.628
+Switching genes on and off.
+
+00:00:01.968 --> 00:00:04.932
+You will learn how a cell controls which proteins it makes.
+
+00:00:06.102 --> 00:00:09.217
+Gene expression is using a gene to make its product:
+
+00:00:09.437 --> 00:00:13.145
+the gene is transcribed and the mRNA is translated.
+
+00:00:13.565 --> 00:00:15.911
+All body cells contain the same genes.
+
+00:00:16.251 --> 00:00:18.836
+They differ because they express different genes.
+
+00:00:19.256 --> 00:00:21.103
+Most control is at transcription.
+
+00:00:21.443 --> 00:00:22.833
+The question is always:
+
+00:00:23.053 --> 00:00:25.683
+can RNA polymerase bind to the promoter?
+
+00:00:26.853 --> 00:00:30.978
+A transcription factor is a protein that binds DNA near a gene.
+
+00:00:31.398 --> 00:00:36.372
+Many help RNA polymerase to bind to the promoter, so the gene is transcribed.
+
+00:00:36.807 --> 00:00:38.370
+Others prevent it from binding.
+
+00:00:38.710 --> 00:00:40.102
+One example that helps:
+
+00:00:40.322 --> 00:00:43.285
+PDX-1 switches on the insulin gene.
+
+00:00:44.455 --> 00:00:48.838
+Methyl groups, CH3, can be added to cytosines in the promoter.
+
+00:00:49.258 --> 00:00:52.976
+RNA polymerase cannot bind to a methylated promoter.
+
+00:00:53.316 --> 00:00:54.989
+The gene is not transcribed.
+
+00:00:55.329 --> 00:00:56.348
+It is silenced.
+
+00:00:56.768 --> 00:00:58.566
+This is an epigenetic change:
+
+00:00:58.786 --> 00:01:02.646
+a change in gene expression without a change in the base sequence.
+
+00:01:02.986 --> 00:01:05.642
+It can be reversed, and part of it can be passed on.
+
+00:01:06.812 --> 00:01:09.168
+Bacteria control several genes together.
+
+00:01:09.508 --> 00:01:12.829
+An operon is a group of genes with one shared promoter.
+
+00:01:13.249 --> 00:01:16.141
+Between the promoter and the genes is the operator.
+
+00:01:16.481 --> 00:01:18.378
+A repressor protein can bind there.
+
+00:01:18.798 --> 00:01:25.360
+Without lactose, the repressor is on the operator, so RNA polymerase cannot transcribe the genes.
+
+00:01:25.700 --> 00:01:26.467
+They are off.
+
+00:01:26.887 --> 00:01:30.787
+When there is lactose, it binds to the repressor and changes its shape.
+
+00:01:31.127 --> 00:01:32.967
+The repressor leaves the operator.
+
+00:01:33.387 --> 00:01:35.976
+RNA polymerase transcribes the genes.
+
+00:01:36.316 --> 00:01:39.180
+The cell makes the enzymes that digest lactose.
+
+00:01:39.600 --> 00:01:43.550
+Lactose switches the genes on, so this is an inducible operon.
+
+00:01:44.720 --> 00:01:47.636
+The trp genes make the amino acid tryptophan.
+
+00:01:47.976 --> 00:01:49.181
+They are normally on.
+
+00:01:49.521 --> 00:01:52.267
+The repressor alone cannot bind to the operator.
+
+00:01:52.687 --> 00:01:56.849
+When the cell has a lot of tryptophan, tryptophan binds to the repressor.
+
+00:01:57.269 --> 00:02:01.141
+Now the repressor can bind to the operator, and transcription stops.
+
+00:02:01.561 --> 00:02:05.373
+The product switches the genes off, so this is a repressible operon.
+
+00:02:06.543 --> 00:02:08.591
+Methylation is not a mutation.
+
+00:02:09.011 --> 00:02:11.378
+A mutation changes the base sequence.
+
+00:02:11.718 --> 00:02:15.317
+Methylation changes only whether the gene is transcribed.
+
+00:02:16.487 --> 00:02:17.538
+Exam question.
+
+00:02:17.878 --> 00:02:23.862
+The graph shows promoter methylation and the mRNA level, in healthy people and in patients.
+
+00:02:24.202 --> 00:02:25.343
+Analyse the data.
+
+00:02:25.763 --> 00:02:27.185
+Describe, with numbers.
+
+00:02:27.525 --> 00:02:30.200
+Methylation is three times higher in patients:
+
+00:02:30.420 --> 00:02:32.594
+sixty percent against twenty percent.
+
+00:02:33.014 --> 00:02:35.076
+Calculate the fall in mRNA.
+
+00:02:35.416 --> 00:02:38.565
+Eight minus three, divided by eight, times one hundred:
+
+00:02:38.785 --> 00:02:40.543
+sixty-two point five percent.
+
+00:02:40.963 --> 00:02:41.700
+Explain.
+
+00:02:42.040 --> 00:02:48.686
+Methyl groups prevent RNA polymerase from binding, so there is less transcription and less mRNA.
+
+00:02:49.106 --> 00:02:49.840
+Conclude.
+
+00:02:50.180 --> 00:02:51.450
+Less protein is made.
+
+00:02:51.790 --> 00:02:55.552
+The base sequence has not changed, so the change is epigenetic.
+
+00:02:56.472 --> 00:02:57.549
+A second question.
+
+00:02:57.889 --> 00:03:01.828
+A transcription factor must bind to the promoter of a hormone gene.
+
+00:03:02.168 --> 00:03:04.713
+Suggest two ways to stop the hormone being made.
+
+00:03:05.053 --> 00:03:05.964
+Six marks:
+
+00:03:06.184 --> 00:03:07.361
+three for each way.
+
+00:03:07.781 --> 00:03:08.457
+Way one:
+
+00:03:08.677 --> 00:03:09.591
+methylation.
+
+00:03:09.931 --> 00:03:12.038
+Methyl groups are added to the promoter.
+
+00:03:12.378 --> 00:03:16.256
+RNA polymerase and the transcription factor cannot bind.
+
+00:03:16.596 --> 00:03:19.475
+No mRNA is made, so there is no hormone.
+
+00:03:19.895 --> 00:03:20.613
+Way two:
+
+00:03:20.833 --> 00:03:22.215
+the transcription factor.
+
+00:03:22.555 --> 00:03:25.261
+An inhibitor or a mutation changes its shape.
+
+00:03:25.601 --> 00:03:29.863
+It cannot bind to the promoter, so RNA polymerase does not bind.
+
+00:03:30.203 --> 00:03:32.493
+Again no mRNA, so no hormone.
+
+00:03:33.663 --> 00:03:34.332
+Remember.
+
+00:03:34.672 --> 00:03:38.460
+All body cells have the same genes, but they express different ones.
+
+00:03:38.880 --> 00:03:44.993
+Transcription factors and methylation control whether RNA polymerase binds to the promoter.
+
+00:03:45.413 --> 00:03:47.413
+Lactose switches the lac genes on.
+
+00:03:47.753 --> 00:03:49.879
+Tryptophan switches the trp genes off.
