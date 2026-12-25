@@ -5,3 +5,11 @@ pro-translation 4:14
 pro-export 3:00
 pro-mutations 4:08
 pro-control 3:51
+atp-currency 3:04
+atp-leaf 3:12
+atp-light 3:13
+atp-chemiosmosis 3:57
+atp-calvin 3:11
+atp-limits 2:50
+atp-respiration 3:21
+atp-compare 4:00
