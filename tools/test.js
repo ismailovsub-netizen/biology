@@ -19,7 +19,7 @@ const srv = http.createServer((q, r) => { const f = q.url.replace(/^\/biology\//
 
   // 1. every screen, light and dark, at 360
   const screens = async scheme => { const [c, p] = await make(360, scheme);
-    for (const h of ['learn', ...D.units.map(u => 'unit-' + u.id), 'practise', 'exam', 'words', 'mistakes', 'essay', 'mockessay', ...D.mock.map(m => 'mock-' + m.id), 'lookup']) { await go(p, h);
+    for (const h of ['learn', ...D.units.map(u => 'unit-' + u.id), 'videos', 'practise', 'exam', 'words', 'mistakes', 'essay', 'mockessay', ...D.mock.map(m => 'mock-' + m.id), 'lookup']) { await go(p, h);
       if (h.startsWith('mock-')) for (let i; (i = p.locator('.pt .btn:visible').first(), await i.count());) await i.click();
       await p.evaluate(() => document.querySelectorAll('details').forEach(d => { d.open = true; })); await check(p, h); if (shots) await p.screenshot({ path: `${shots}/${scheme}-${h}.png`, fullPage: true }); }
     await c.close(); };
@@ -65,7 +65,8 @@ const srv = http.createServer((q, r) => { const f = q.url.replace(/^\/biology\//
   await go(p, 'learn'); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForTimeout(300); await p.reload(); await walks; srv.closeAllConnections(); srv.close(); await ctx.setOffline(true);
   await p.reload(); assert.match(await p.textContent('main'), /All 48 lessons done/); await p.goto(URL + 'index.html#lookup'); assert.equal(await p.textContent('h1'), 'Look up');
   const caches_ = await p.evaluate(async () => { const k = await caches.keys(); return [k, (await (await caches.open(k[0])).keys()).length]; }); assert.equal(caches_[0].length, 1);
-  const seen = errors.length, vid = D.units.flatMap(u => u.les).find(l => l.v); await go(p, 'lesson-' + vid.id); await p.click('#watch'); assert.match(await p.textContent('.page [role=alert]'), /needs internet/); errors.length = seen;   // a video that can't load says so
+  const seen = errors.length, vid = D.units.flatMap(u => u.les).find(l => l.v); await go(p, 'lesson-' + vid.id); await p.click('#watch'); assert.match(await p.textContent('.page [role=alert]'), /needs internet/); // a video that can't load says so
+  await go(p, 'videos'); assert.equal(await p.locator('.list a').count(), D.units.flatMap(u => u.les).filter(l => l.v).length); await p.click('.list a'); assert.match(await p.textContent('.page [role=alert]'), /needs internet/); errors.length = seen;
   await br.close();
   console.log([...new Set(bad)].join('\n')); console.log('script errors:', errors); console.log('cache', JSON.stringify(caches_)); assert(!errors.length && !bad.length); console.log('all checks passed');
 })().catch(e => { console.error(e); process.exit(1); });

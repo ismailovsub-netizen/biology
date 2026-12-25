@@ -5,7 +5,7 @@ const D = JSON.parse($('#data').textContent), UNITS = D.units, CARDS = D.cards;
 
 // ---- saved progress (this phone only). Never rename the key or an id: that would lose it.
 const KEY = 'bio-app-v1';
-let S = { les: {}, at: {}, cards: {}, miss: {}, ticks: {}, rub: {} }, canSave = true;
+let S = { les: {}, at: {}, cards: {}, miss: {}, ticks: {}, rub: {}, vid: {} }, canSave = true;
 try { S = { ...S, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { canSave = false; }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { canSave = false; } };
 navigator.storage?.persist?.();
@@ -98,9 +98,22 @@ function ask(page, z, head, done) {             // three kinds: pick one, type a
 const LVL = { pic: 'The idea', real: '', work: '', slip: 'Common mistake' };
 const draw = ([k, t, b]) => `${k === 'slip' ? '<div class="slip">' : ''}${LVL[k] ? `<span class="lvl">${LVL[k]}</span>` : ''}<h3>${t}</h3><div${k === 'pic' ? ' class="pic"' : ''}>${b}</div>${k === 'slip' ? '</div>' : ''}`;
 // the video needs internet; it isn't kept on the phone
-function watch(l) {
-  const b = $('#watch'); b.outerHTML = `<video controls autoplay playsinline src="v/${l.id}.mp4" aria-label="Video: ${l.name}"><track kind="captions" srclang="en" label="English" src="v/${l.id}.vtt"></video>`;
-  $('.page video').onerror = e => { e.target.outerHTML = '<p class="note" role="alert">The video needs internet. Connect and open the lesson again.</p>'; };
+function watch(l, box) {                        // box: the element that the video replaces
+  box.outerHTML = `<video controls autoplay playsinline src="v/${l.id}.mp4" aria-label="Video: ${l.name}"><track kind="captions" srclang="en" label="English" src="v/${l.id}.vtt"></video>`;
+  const v = $('main video');
+  v.onerror = () => { v.outerHTML = '<p class="note" role="alert">The video needs internet. Connect and open it again.</p>'; };
+  v.ontimeupdate = () => { if (!S.vid[l.id] && v.currentTime > v.duration * .9) { S.vid[l.id] = 1; save(); } };
+}
+const withVid = u => u.les.filter(l => l.v);
+function videos() {
+  const all = UNITS.flatMap(withVid);
+  app.innerHTML = `<h1>Video lessons</h1><p class="note">${all.filter(l => S.vid[l.id]).length} of ${all.length} watched. The videos need internet.</p>${UNITS.filter(u => withVid(u).length).map(u => `<h2>${u.name}</h2>
+  <ul class="list">${withVid(u).map(l => row('#video-' + l.id, `<i class="dot ${S.vid[l.id] ? 'done' : 'todo'}">${S.vid[l.id] ? '✓' : '▶'}</i>`, l.name, S.vid[l.id] ? 'Watched' : '', l.v)).join('')}</ul>`).join('')}`;
+}
+function video(l) {
+  const all = UNITS.flatMap(withVid), nx = all[all.indexOf(l) + 1];
+  app.innerHTML = `<a class="back" href="#videos">Videos</a><div class="page"><i></i></div><h2>${l.name}</h2><a class="btn soft" href="#lesson-${l.id}">Open the lesson</a>${nx ? `<a class="btn soft" href="#video-${nx.id}">Next video: ${nx.name}</a>` : ''}`;
+  watch(l, $('.page i'));
 }
 function lesson(l) {
   const n = l.pages.length, steps = [...l.pages.map(p => ({ p })), ...l.qs.map(z => ({ z }))], total = steps.length;
@@ -114,7 +127,7 @@ function lesson(l) {
     S.at[l.id] = Math.min(i, n); save();
     const s = steps[i];
     go.hidden = !!s.z; go.textContent = i === n - 1 ? 'Quick questions' : 'Continue'; go.onclick = () => { i++; show(); };
-    if (s.p) { page.innerHTML = (i ? '' : `<p class="note">${l.name}</p>${l.v ? `<button class="btn soft" id="watch">▶ Watch the video (${l.v})</button>` : ''}`) + draw(s.p); if (!i && l.v) $('#watch').onclick = () => watch(l); return; }
+    if (s.p) { page.innerHTML = (i ? '' : `<p class="note">${l.name}</p>${l.v ? `<button class="btn soft" id="watch">▶ Watch the video (${l.v})</button>` : ''}`) + draw(s.p); if (!i && l.v) $('#watch').onclick = e => watch(l, e.currentTarget); return; }
     ask(page, s.z, s.again ? 'One more try' : `Question ${i - n + 1} of ${l.qs.length}`, good => {
       if (good) { right++; if (!s.again) ok++; } else { grade(s.z, 1); steps.push({ z: s.z, again: true }); }
       bar(n + right); go.hidden = false; go.textContent = 'Continue'; go.focus({ preventScroll: true });
@@ -263,13 +276,13 @@ function lookup() {
 function route() {
   const h = location.hash.slice(1) || 'learn', a = h.split('-')[0], b = h.slice(a.length + 1);
   const u = UNITS.find(x => x.id === b), l = LES.find(x => x.id === b), m = D.mock.find(x => x.id === b);
-  document.body.classList.toggle('player', (a === 'lesson' && !!l) || a === 'study');
-  if (a === 'unit' && u) unit(u); else if (a === 'lesson' && l) lesson(l); else if (a === 'practise') practise(); else if (a === 'study') study(b === 'missed' || u ? b : '');
+  document.body.classList.toggle('player', (a === 'lesson' && !!l) || a === 'study' || a === 'video');
+  if (a === 'unit' && u) unit(u); else if (a === 'videos') videos(); else if (a === 'video' && l?.v) video(l); else if (a === 'lesson' && l) lesson(l); else if (a === 'practise') practise(); else if (a === 'study') study(b === 'missed' || u ? b : '');
   else if (a === 'exam') exam(); else if (a === 'mock' && m) mock(m); else if (a === 'mockessay') mockEssay(); else if (a === 'essay') essay();
   else if (a === 'words') reader('Command words', `<ul class="res">${D.look.words.map(([w, d]) => `<li><b class="h">${w}</b>${d}</li>`).join('')}</ul>`);
   else if (a === 'mistakes') reader('Mistakes that cost marks', D.look.pitfalls.map(([t, p]) => list(t, p)).join(''));
   else if (a === 'lookup') lookup(); else learn();
-  const tab = { practise: 'practise', study: 'practise', exam: 'exam', mock: 'exam', mockessay: 'exam', essay: 'exam', words: 'exam', mistakes: 'exam', lookup: 'lookup' }[a] || 'learn';
+  const tab = { practise: 'practise', study: 'practise', exam: 'exam', mock: 'exam', mockessay: 'exam', essay: 'exam', words: 'exam', mistakes: 'exam', lookup: 'lookup', videos: 'videos', video: 'videos' }[a] || 'learn';
   $$('#tabs a').forEach(x => x.hash === '#' + tab ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current'));
   scrollTo(0, 0); app.focus({ preventScroll: true });
 }

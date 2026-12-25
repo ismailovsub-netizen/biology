@@ -27,3 +27,8 @@ imm-cellular 3:07
 imm-memory 2:44
 imm-vaccines 3:25
 imm-faults 2:47
+epi-measure 3:08
+epi-r0 2:59
+epi-herd 3:18
+epi-zoonoses 3:02
+epi-health 3:24
