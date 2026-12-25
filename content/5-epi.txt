@@ -5,7 +5,7 @@ Look at a bath. How fast is water coming **in**, and how much is **in it** now? 
 New cases are the tap. All people who are ill now are the water level.
 = Two counts
 **Incidence**: **new** cases in a period.
-$ "incidence" = frac{"new cases in the period"}{"population at risk"} × 100 000
+$ "incidence" = frac{"new cases"}{"people at risk"} × 100 000
 **Prevalence**: **all** cases at one time.
 $ "prevalence" = frac{"existing cases"}{"total population"} × 100 "%"
 = How deadly?

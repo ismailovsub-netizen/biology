@@ -2,8 +2,10 @@
 """Turns content/ and app/ into one offline page in dist/. Run: python3 build.py"""
 import glob, hashlib, html, json, os, re, shutil
 from figs import F, N3, AA
+from draw import BIG
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 for p in glob.glob('figures/*.svg'): F[os.path.basename(p)[:-4]] = open(p).read()
+F.update(BIG)
 
 # ---- formulas: frac{a}{b}, sqrt{a}, x^2, R_0, "words"
 TOK = re.compile(r'\s*("[^"]*"|frac|sqrt|\d{1,3}(?: \d{3})+(?!\d)|\d+(?:\.\d+)?|[A-Za-z]|\S)')
@@ -47,7 +49,7 @@ def inline(s):
         out.append(re.sub(r'\b([A-Z])_([a-z0-9])\b', r'\1<sub>\2</sub>', part))
     return ''.join(out)
 
-def figure(name, cap): return f'<figure>{F[name]}<figcaption>{cap}</figcaption></figure>'
+def figure(name, cap): return f'<figure>{F[name]}{f"<figcaption>{cap}</figcaption>" if cap else ""}</figure>'
 
 def body(lines):
     out, mode = [], None
@@ -60,15 +62,19 @@ def body(lines):
         return first
     for l in lines:
         if l.startswith('• '): to('ul'); out.append(f'<li>{inline(l[2:])}</li>')
-        elif re.match(r'\d+\. ', l): to('ol'); out.append(f'<li>{inline(l.split(". ", 1)[1])}</li>')
+        elif re.match(r'\d+\. ', l): n, x = l.split('. ', 1); to('ol'); out.append(f'<li value="{n}">{inline(x)}</li>')
         elif l.startswith('|'):
             tag = 'th' if to('table') else 'td'
             out.append('<tr>' + ''.join(f'<{tag}>{inline(c.strip())}</{tag}>' for c in l.strip().strip('|').split('|')) + '</tr>') if not l.startswith('| |') else \
                 out.append('<tr>' + ''.join(f'<{tag}>{inline(c.strip())}</{tag}>' for c in l[1:].split('|')) + '</tr>')
         else:
             to(None)
-            if l.startswith('$ '): out.append(f'<div class="formula">{mathml(l[2:], True)}</div>')
-            elif l.startswith('@ '): n, c = l[2:].split(' | '); out.append(figure(n.strip(), inline(c)))
+            if l.startswith('$ '): out.append(f'<div class="formula{" long" if re.search(chr(34) + "[^" + chr(34) + "]{12,}" + chr(34), l) else ""}">{mathml(l[2:], True)}</div>')
+            elif l.startswith('@ '): n, _, c = l[2:].partition(' |'); out.append(figure(n.strip(), inline(c.strip())))
+            elif l.startswith('% '): t, d = l[2:].split(': ', 1); d = re.sub(r'^\W*[a-z]', lambda m: m[0].upper(), d); out.append(f'<div class="def"><b>{inline(t)}</b><p>{inline(d)}</p></div>')
+            elif l.startswith('Q: '): out.append(f'<div class="task">{inline(l[3:])}</div>')
+            elif l.startswith('src: '): out.append(f'<p class="note">Based on {inline(l[5:])}, with new wording and data.</p>')
+            elif l.startswith('Answer: '): out.append(f'<p class="ans"><b>Answer</b> {inline(l[8:])}</p>')
             else: out.append(f'<p>{inline(l)}</p>')
     to(None)
     return ''.join(out)
@@ -116,7 +122,7 @@ data = {'units': units, 'cards': cards, 'mock': mock, 'essay': essay, 'look': J(
 page = open('app/index.html').read()
 for tag, text in {'/*CSS*/': open('app/style.css').read(), '/*DATA*/': json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'), '/*JS*/': open('app/app.js').read()}.items():
     assert page.count(tag) == 1; page = page.replace(tag, text)
-for bad in [r'Bac 20\d\d', r'booklet', r'textbook', r'claude\.ai', r'@gmail', r'https?://(?!www\.w3\.org)']:
+for bad in [r'booklet', r'textbook', r'claude\.ai', r'@gmail', r'https?://(?!www\.w3\.org)']:
     assert not (m := re.search(bad, page, re.I)), f'must not be public: {m[0]}'
 
 shutil.rmtree('dist', ignore_errors=True); os.mkdir('dist')

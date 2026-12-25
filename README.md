@@ -6,7 +6,8 @@ Open it at https://ismailovsub-netizen.github.io/biology/ and add it to the Home
 
 ## Change it
 
-- `content/*.txt` holds the lessons, one file per topic. `>` starts a picture, `=` the real thing, `*` a worked example, `!` a common mistake, `?` a question.
+- `content/*.txt` holds the lessons, one file per topic. `>` starts the main idea in direct words (no similes or metaphors), `=` a further idea, `*` a worked example, `!` a common mistake, `?` a question. Inside a page, `% Term: meaning` is a definition, `Q: ` the task, `src: ` the exam question that a worked example follows (new wording and data only), `Answer: ` the result.
+- `draw.py` draws the large diagrams, 360 units wide with text of 14 units or more.
 - `content/*.json` holds the flashcards, the mock paper, the essay part and Look up.
 - `figs.py` and `figures/` hold the diagrams. `app/` holds the page, its style and its code.
 

@@ -53,7 +53,7 @@ function learn() {
   <a class="hero" href="${next ? '#lesson-' + next.id : '#exam'}">${gel(next)}<div><small>${next ? `${u.name}, lesson ${u.les.indexOf(next) + 1} of ${u.les.length}, about ${next.min} min` : `All ${LES.length} lessons done`}</small><b>${next ? next.name : 'Now sit the mock paper'}</b><span class="btn">${!next ? 'Open exam practice' : S.at[next.id] ? 'Continue lesson' : 'Start lesson'}</span></div></a>
   <p class="note">Each band on the gel is a lesson. It lights up when you finish it.</p>
   <h2>Your course</h2><ul class="list">${UNITS.map(u => { const d = doneIn(u); return row('#unit-' + u.id, `<i class="dot ring" data-n="${d}" style="--p:${d / u.les.length * 100}%"></i>`, u.name, u.sub, `${d} of ${u.les.length}`); }).join('')}</ul>
-  <p class="note" id="status"></p>${app1 || self !== top ? '' : `<details open><summary>Put this app on your Home Screen</summary><div class="sol"><p><b>iPhone:</b> open this page in Safari, tap Share, then Add to Home Screen. Leave “Open as Web App” on if you see it.</p><p><b>Android:</b> open this page in Chrome, tap the ⋮ menu, then Add to Home screen or Install app.</p><p>Add it before you start: the Home Screen app can keep its own progress, separate from the browser’s.</p></div></details>`}`;
+  <p class="note" id="status"></p>${app1 || self !== top ? '' : `<details open><summary>Put this app on your Home Screen</summary><div class="sol"><p><b>iPhone:</b> open this page in Chrome or Safari, tap Share, then Add to Home Screen. Leave “Open as Web App” on if you see it.</p><p><b>Android:</b> open this page in Chrome, tap the ⋮ menu, then Add to Home screen or Install app.</p><p>Add it before you start: the Home Screen app can keep its own progress, separate from the browser’s.</p></div></details>`}`;
   const st = $('#status');
   st.textContent = canSave ? 'Your progress is saved on this phone.' : 'This browser is blocking storage, so your progress will be lost when you close the app.';
   sw?.ready.then(() => { if (canSave) st.textContent = 'Ready to use offline. Your progress is saved on this phone.'; });
@@ -95,7 +95,7 @@ function ask(page, z, head, done) {             // three kinds: pick one, type a
   };
 }
 
-const LVL = { pic: 'Picture it', real: '', work: '', slip: 'Common mistake' };
+const LVL = { pic: 'The idea', real: '', work: '', slip: 'Common mistake' };
 const draw = ([k, t, b]) => `${k === 'slip' ? '<div class="slip">' : ''}${LVL[k] ? `<span class="lvl">${LVL[k]}</span>` : ''}<h3>${t}</h3><div${k === 'pic' ? ' class="pic"' : ''}>${b}</div>${k === 'slip' ? '</div>' : ''}`;
 function lesson(l) {
   const n = l.pages.length, steps = [...l.pages.map(p => ({ p })), ...l.qs.map(z => ({ z }))], total = steps.length;

@@ -73,7 +73,7 @@ i.dot.todo{background:var(--fill);color:var(--fg)}.dot.done{background:var(--ok-
 .card,.ex,.flash{background:var(--cell);border-radius:18px;padding:14px 16px;margin:12px 0}.grid .card{margin:0}
 .ex .h{font-weight:600;margin-bottom:6px}
 math{font-family:var(--math);math-style:normal}mtext{font-family:var(--math)}
-.formula{font-size:1.0625rem;line-height:1.9;text-align:center;background:var(--cell);border-radius:18px;padding:12px 8px;margin:12px 0;overflow-x:auto}
+.formula{font-size:1.1875rem;line-height:1.9;text-align:center;background:var(--cell);border-radius:18px;padding:12px 8px;margin:12px 0;overflow-x:auto}
 .card .formula{padding:2px 0;margin:4px 0;border-radius:0}
 .key,.tip,.pit,.slip{border-radius:18px;padding:12px 16px;margin:12px 0;background:var(--fill)}
 .tip{background:var(--ok-bg)}.pit,.slip{background:var(--warn-bg)}
@@ -143,3 +143,13 @@ select{width:100%;min-height:46px;border:0;border-radius:14px;background:var(--f
 input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--btn)}
 main:focus-visible{outline:0}
 .doc ul:is(.ms,.res){padding:0}.doc .ms li,.doc .res li{margin:0}.doc .res ol{padding-left:24px}
+/* large type for a phone, and the colours of the large diagrams */
+html{font-size:118.75%}
+:root{--ink:var(--fg);--v:light-dark(#5b2a86,#cda9f5);--p:light-dark(#c81f60,#ff8fb6);--t:light-dark(#00756a,#5fd6c3);--y:light-dark(#a35f00,#f6c452);--b:light-dark(#1a62b8,#8dbdff);
+--vs:light-dark(#ebdff5,#3a2550);--ps:light-dark(#fde0ea,#50203a);--ts:light-dark(#d3f0eb,#143f3b);--ys:light-dark(#ffeab8,#4c3808);--bs:light-dark(#dbe9fb,#1d3557);--on:light-dark(#fff,#1b1024)}
+.def{margin:12px 0;padding:12px 14px;border-radius:14px;background:var(--accent-fill)}.def b:first-child{color:var(--accent)}.def p{margin:2px 0 0}
+.task{margin:12px 0;padding:12px 14px;border-radius:14px;background:var(--fill);font-weight:600}
+.pic{font:inherit}figure{margin:14px -8px;padding:12px 8px}figcaption{padding:0 6px}
+.ans{border:2px solid var(--accent);border-radius:14px;padding:10px 12px;margin:14px 0;font-weight:600}.ans>b{color:var(--accent);margin-right:6px}
+.formula.long{font-size:.875rem;padding:10px 4px}.res .m{font-size:.875rem}
+.scroll td,.scroll th{padding:8px 6px;font-size:.875rem;overflow-wrap:anywhere;hyphens:auto}
