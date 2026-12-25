@@ -32,3 +32,17 @@ epi-r0 2:59
 epi-herd 3:18
 epi-zoonoses 3:02
 epi-health 3:24
+pop-pool 3:00
+pop-equations 2:51
+pop-solve 2:55
+pop-test 3:19
+pop-drift 2:40
+pop-small 2:52
+evo-variation 2:23
+evo-selection 2:41
+evo-types 3:04
+evo-cases 3:36
+evo-species 2:11
+evo-speciation 2:48
+evo-evidence 3:05
+evo-trees 2:33
