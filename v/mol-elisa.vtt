@@ -129,134 +129,134 @@ In double diffusion, antigen and antibody spread through a gel.
 00:01:43.759 --> 00:01:45.797
 Where they match, a white line forms.
 
-00:01:46.217 --> 00:01:50.932
-Here the serum S has antibodies against a and C, but not against ~b.
+00:01:46.217 --> 00:01:50.648
+Here the serum S has antibodies against a and C, but not against B.
 
-00:01:51.352 --> 00:01:54.696
+00:01:51.068 --> 00:01:54.412
 In agglutination, antibodies join cells into groups.
 
-00:01:55.036 --> 00:01:58.846
+00:01:54.752 --> 00:01:58.562
 This is possible because one antibody has two binding sites.
 
-00:01:59.186 --> 00:02:00.924
+00:01:58.902 --> 00:02:00.640
 It is used to test blood groups.
 
-00:02:02.094 --> 00:02:05.709
+00:02:01.810 --> 00:02:05.425
 PCR detects DNA or RNA of the pathogen.
 
-00:02:06.049 --> 00:02:07.896
+00:02:05.765 --> 00:02:07.612
 Positive means infected now.
 
-00:02:08.316 --> 00:02:11.442
+00:02:08.032 --> 00:02:11.158
 An antigen test detects a protein of the pathogen.
 
-00:02:11.782 --> 00:02:12.466
+00:02:11.498 --> 00:02:12.182
 Again:
 
-00:02:12.686 --> 00:02:13.663
+00:02:12.402 --> 00:02:13.379
 infected now.
 
-00:02:14.083 --> 00:02:17.556
+00:02:13.799 --> 00:02:17.272
 An antibody ELISA detects antibodies of the patient.
 
-00:02:17.896 --> 00:02:21.484
+00:02:17.612 --> 00:02:21.200
 Positive means infected now or before, or vaccinated.
 
-00:02:21.904 --> 00:02:23.513
+00:02:21.620 --> 00:02:23.229
 Every ELISA needs controls.
 
-00:02:23.853 --> 00:02:27.303
+00:02:23.569 --> 00:02:27.019
 A negative control has no target and must stay colourless.
 
-00:02:27.643 --> 00:02:31.006
+00:02:27.359 --> 00:02:30.722
 A positive control has the target and must turn coloured.
 
-00:02:32.176 --> 00:02:33.894
+00:02:31.892 --> 00:02:33.611
 Do not forget the washing steps.
 
-00:02:34.314 --> 00:02:38.146
+00:02:34.030 --> 00:02:37.862
 Washing removes antibodies with an enzyme that have not bound.
 
-00:02:38.486 --> 00:02:40.393
+00:02:38.202 --> 00:02:40.109
 Without it every well turns coloured:
 
-00:02:40.613 --> 00:02:41.782
+00:02:40.329 --> 00:02:41.498
 a false positive.
 
-00:02:42.952 --> 00:02:44.003
+00:02:42.668 --> 00:02:43.719
 Exam question.
 
-00:02:44.343 --> 00:02:48.276
+00:02:44.059 --> 00:02:47.992
 Three standards of known concentration give these absorbances.
 
-00:02:48.616 --> 00:02:50.772
+00:02:48.332 --> 00:02:50.488
 A sample gives zero point six five.
 
-00:02:51.112 --> 00:02:52.566
+00:02:50.828 --> 00:02:52.282
 Find its concentration.
 
-00:02:52.986 --> 00:02:53.569
+00:02:52.702 --> 00:02:53.285
 One:
 
-00:02:53.789 --> 00:02:55.392
+00:02:53.505 --> 00:02:55.108
 find the gradient of the line.
 
-00:02:55.732 --> 00:02:57.400
+00:02:55.448 --> 00:02:57.116
 It is zero point zero two.
 
-00:02:57.820 --> 00:02:58.351
+00:02:57.536 --> 00:02:58.067
 Two:
 
-00:02:58.571 --> 00:03:03.716
+00:02:58.287 --> 00:03:03.432
 subtract the background, zero point zero five, then divide by the gradient.
 
-00:03:04.136 --> 00:03:07.285
+00:03:03.852 --> 00:03:07.001
 The concentration is thirty nanograms per millilitre.
 
-00:03:08.205 --> 00:03:09.282
+00:03:07.921 --> 00:03:08.998
 A second question.
 
-00:03:09.622 --> 00:03:16.165
+00:03:09.338 --> 00:03:15.881
 Patient X, on day three, is RT-PCR positive and negative in the ELISA for antibodies.
 
-00:03:16.505 --> 00:03:19.784
+00:03:16.221 --> 00:03:19.500
 Patient Y, on day fifty, has the opposite results.
 
-00:03:20.124 --> 00:03:20.921
+00:03:19.840 --> 00:03:20.637
 Interpret.
 
-00:03:21.341 --> 00:03:21.924
+00:03:21.057 --> 00:03:21.640
 One:
 
-00:03:22.144 --> 00:03:26.144
+00:03:21.860 --> 00:03:25.860
 in X, viral RNA is present, so X is infected now.
 
-00:03:26.564 --> 00:03:27.095
+00:03:26.280 --> 00:03:26.811
 Two:
 
-00:03:27.315 --> 00:03:28.991
+00:03:27.031 --> 00:03:28.707
 X has no antibodies yet.
 
-00:03:29.331 --> 00:03:32.593
+00:03:29.047 --> 00:03:32.309
 Plasma cells need one to several weeks to make enough of them.
 
-00:03:33.013 --> 00:03:33.606
+00:03:32.729 --> 00:03:33.322
 Three:
 
-00:03:33.826 --> 00:03:39.552
+00:03:33.542 --> 00:03:39.268
 in Y, no RNA is left, but the antibodies remain, so Y was infected before.
 
-00:03:40.722 --> 00:03:41.391
+00:03:40.438 --> 00:03:41.107
 Remember.
 
-00:03:41.731 --> 00:03:44.187
+00:03:41.447 --> 00:03:43.903
 An indirect ELISA detects antibodies.
 
-00:03:44.527 --> 00:03:46.983
+00:03:44.243 --> 00:03:46.699
 A sandwich ELISA detects the antigen.
 
-00:03:47.403 --> 00:03:51.238
+00:03:47.119 --> 00:03:50.954
 The enzyme changes a colourless substrate into a coloured product.
 
-00:03:51.658 --> 00:03:55.331
+00:03:51.374 --> 00:03:55.047
 Wash after each binding step, to prevent a false positive.

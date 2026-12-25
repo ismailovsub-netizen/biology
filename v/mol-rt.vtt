@@ -96,68 +96,68 @@ A low Ct means a high viral load.
 00:01:50.394 --> 00:01:51.445
 Exam question.
 
-00:01:51.785 --> 00:01:57.179
-Sample a has a Ct of nineteen, and sample ~b has a Ct of twenty-five.
+00:01:51.785 --> 00:01:56.651
+Sample a has a Ct of nineteen, and sample B has a Ct of twenty-five.
 
-00:01:57.519 --> 00:02:00.746
+00:01:56.991 --> 00:02:00.218
 Which has the higher viral load, and by how many times?
 
-00:02:01.166 --> 00:02:01.749
+00:02:00.638 --> 00:02:01.221
 One:
 
-00:02:01.969 --> 00:02:04.826
+00:02:01.441 --> 00:02:04.298
 the lower Ct had more RNA at the start.
 
-00:02:05.166 --> 00:02:06.245
+00:02:04.638 --> 00:02:05.717
 That is sample a.
 
-00:02:06.665 --> 00:02:07.196
+00:02:06.137 --> 00:02:06.668
 Two:
 
-00:02:07.416 --> 00:02:09.019
+00:02:06.888 --> 00:02:08.491
 find the difference in Ct.
 
-00:02:09.359 --> 00:02:11.364
+00:02:08.831 --> 00:02:10.836
 Twenty-five minus nineteen is six.
 
-00:02:11.784 --> 00:02:12.377
+00:02:11.256 --> 00:02:11.849
 Three:
 
-00:02:12.597 --> 00:02:14.819
+00:02:12.069 --> 00:02:14.291
 use one factor of two for each cycle.
 
-00:02:15.159 --> 00:02:17.118
+00:02:14.631 --> 00:02:16.590
 Two to the power six is sixty-four.
 
-00:02:17.538 --> 00:02:22.770
-Sample a has about sixty-four times more viral RNA than sample ~b.
+00:02:17.010 --> 00:02:21.746
+Sample a has about sixty-four times more viral RNA than sample B.
 
-00:02:23.690 --> 00:02:24.767
+00:02:22.666 --> 00:02:23.743
 A second question.
 
-00:02:25.107 --> 00:02:29.722
+00:02:24.083 --> 00:02:28.698
 Explain why a test for an RNA virus needs reverse transcriptase.
 
-00:02:30.142 --> 00:02:30.725
+00:02:29.118 --> 00:02:29.701
 One:
 
-00:02:30.945 --> 00:02:36.592
+00:02:29.921 --> 00:02:35.568
 the genetic material of the virus is RNA, but Taq polymerase only copies DNA.
 
-00:02:37.012 --> 00:02:37.543
+00:02:35.988 --> 00:02:36.519
 Two:
 
-00:02:37.763 --> 00:02:43.990
+00:02:36.739 --> 00:02:42.966
 reverse transcriptase makes cDNA from the RNA, and PCR can copy this cDNA.
 
-00:02:45.160 --> 00:02:45.829
+00:02:44.136 --> 00:02:44.805
 Remember.
 
-00:02:46.169 --> 00:02:52.242
+00:02:45.145 --> 00:02:51.218
 RT-PCR is RNA to cDNA with reverse transcriptase, and then PCR.
 
-00:02:52.662 --> 00:02:55.864
+00:02:51.638 --> 00:02:54.840
 A lower Ct value means more template at the start.
 
-00:02:56.284 --> 00:02:59.261
+00:02:55.260 --> 00:02:58.237
 The ratio is two to the power of the difference in Ct.
