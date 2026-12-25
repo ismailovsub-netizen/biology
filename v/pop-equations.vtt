@@ -1,0 +1,169 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.901
+The two Hardy-Weinberg equations.
+
+00:00:02.241 --> 00:00:08.757
+You will learn what p and q are, where the equations come from, and how to calculate every genotype frequency.
+
+00:00:09.927 --> 00:00:12.219
+A gene has two alleles in a population:
+
+00:00:12.440 --> 00:00:16.267
+capital a, which is dominant, and small a, which is recessive.
+
+00:00:16.687 --> 00:00:19.329
+p is the frequency of the dominant allele.
+
+00:00:19.669 --> 00:00:22.344
+q is the frequency of the recessive allele.
+
+00:00:22.764 --> 00:00:26.408
+There are only two alleles, so together they make up all the copies.
+
+00:00:26.748 --> 00:00:28.370
+p plus q equals one.
+
+00:00:28.790 --> 00:00:32.339
+Here p is zero point seven, and q is zero point three.
+
+00:00:33.509 --> 00:00:36.532
+Each individual gets one allele from each parent.
+
+00:00:36.872 --> 00:00:41.475
+The top shows the allele from one parent, and the side shows the allele from the other.
+
+00:00:41.895 --> 00:00:45.019
+With random mating, the probabilities are multiplied.
+
+00:00:45.359 --> 00:00:47.193
+p times p gives p squared:
+
+00:00:47.413 --> 00:00:51.218
+this is the frequency of the genotype with two dominant alleles.
+
+00:00:51.638 --> 00:00:55.723
+q times q gives q squared, the homozygous recessive genotype.
+
+00:00:56.143 --> 00:00:58.053
+There are two ways to be heterozygous:
+
+00:00:58.273 --> 00:01:01.759
+the dominant allele comes from the mother, or it comes from the father.
+
+00:01:02.099 --> 00:01:03.970
+So the frequency is two p q.
+
+00:01:04.390 --> 00:01:08.485
+Together, these genotypes are the whole population, so the sum is one.
+
+00:01:09.655 --> 00:01:14.714
+A carrier is a person with one recessive disease allele, who does not have the disease.
+
+00:01:15.134 --> 00:01:17.510
+The frequency of carriers is two p q.
+
+00:01:18.680 --> 00:01:22.499
+This graph shows the genotype frequencies for each value of p.
+
+00:01:22.919 --> 00:01:26.694
+When p is small, most individuals are homozygous recessive.
+
+00:01:27.034 --> 00:01:30.050
+When p is large, most are homozygous dominant.
+
+00:01:30.470 --> 00:01:34.286
+Heterozygotes are most frequent when p is zero point five.
+
+00:01:34.626 --> 00:01:37.201
+Then two p q is zero point five.
+
+00:01:37.621 --> 00:01:42.888
+If a recessive allele is rare, most copies of it are in carriers, not in affected people.
+
+00:01:44.058 --> 00:01:45.707
+Do not mix alleles and people.
+
+00:01:46.127 --> 00:01:47.944
+q is a frequency of alleles.
+
+00:01:48.284 --> 00:01:52.120
+q squared is the frequency of people with the recessive genotype.
+
+00:01:52.540 --> 00:01:57.288
+Nine percent are affected means that q squared is zero point zero nine.
+
+00:01:57.628 --> 00:01:59.410
+So q is zero point three.
+
+00:02:00.580 --> 00:02:01.631
+Exam question.
+
+00:02:01.971 --> 00:02:05.053
+In a population, p equals zero point seven.
+
+00:02:05.393 --> 00:02:07.344
+Find all genotype frequencies.
+
+00:02:07.764 --> 00:02:08.347
+One:
+
+00:02:08.567 --> 00:02:09.426
+find q.
+
+00:02:09.766 --> 00:02:12.939
+One minus zero point seven is zero point three.
+
+00:02:13.359 --> 00:02:13.890
+Two:
+
+00:02:14.110 --> 00:02:15.482
+homozygous dominant.
+
+00:02:15.822 --> 00:02:17.934
+p squared is zero point four nine.
+
+00:02:18.353 --> 00:02:18.946
+Three:
+
+00:02:19.166 --> 00:02:20.114
+heterozygous.
+
+00:02:20.454 --> 00:02:25.363
+Two times zero point seven times zero point three is zero point four two.
+
+00:02:25.783 --> 00:02:26.335
+Four:
+
+00:02:26.555 --> 00:02:27.989
+homozygous recessive.
+
+00:02:28.329 --> 00:02:30.498
+q squared is zero point zero nine.
+
+00:02:30.918 --> 00:02:31.536
+Five:
+
+00:02:31.756 --> 00:02:32.615
+check the sum.
+
+00:02:32.955 --> 00:02:35.129
+It is one, so the values fit together.
+
+00:02:36.299 --> 00:02:36.968
+Remember.
+
+00:02:37.308 --> 00:02:38.118
+For alleles:
+
+00:02:38.338 --> 00:02:39.960
+p plus q equals one.
+
+00:02:40.380 --> 00:02:41.434
+For genotypes:
+
+00:02:41.654 --> 00:02:45.316
+p squared, plus two p q, plus q squared, equals one.
+
+00:02:45.736 --> 00:02:50.079
+Two p q is the frequency of heterozygotes, also called carriers.

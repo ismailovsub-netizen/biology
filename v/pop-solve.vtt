@@ -1,0 +1,211 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.993
+Solving a Hardy-Weinberg problem.
+
+00:00:02.333 --> 00:00:07.355
+You will learn one method that solves these questions, starting from the recessive phenotype.
+
+00:00:08.525 --> 00:00:13.018
+A phenotype is a feature that you can observe, such as a colour or a disease.
+
+00:00:13.438 --> 00:00:18.493
+An individual with the dominant phenotype can have two dominant alleles, or only one.
+
+00:00:18.833 --> 00:00:20.291
+You cannot see the difference.
+
+00:00:20.711 --> 00:00:25.107
+An individual with the recessive phenotype always has two recessive alleles.
+
+00:00:25.447 --> 00:00:29.251
+So only the recessive phenotype gives you a genotype frequency:
+
+00:00:29.471 --> 00:00:30.256
+q squared.
+
+00:00:31.426 --> 00:00:32.009
+One:
+
+00:00:32.229 --> 00:00:34.884
+write the proportion with the recessive phenotype.
+
+00:00:35.224 --> 00:00:36.343
+This is q squared.
+
+00:00:36.763 --> 00:00:37.294
+Two:
+
+00:00:37.514 --> 00:00:39.114
+take the square root to get q.
+
+00:00:39.534 --> 00:00:40.127
+Three:
+
+00:00:40.347 --> 00:00:41.230
+find p.
+
+00:00:41.570 --> 00:00:42.926
+It is one minus q.
+
+00:00:43.346 --> 00:00:43.898
+Four:
+
+00:00:44.118 --> 00:00:45.544
+calculate what is asked.
+
+00:00:45.884 --> 00:00:48.327
+p squared, two p q, or q squared.
+
+00:00:48.747 --> 00:00:49.365
+Five:
+
+00:00:49.585 --> 00:00:53.354
+give the answer in a sentence, as a percentage or a number of people.
+
+00:00:53.774 --> 00:00:56.374
+Keep three or four figures until the last line.
+
+00:00:57.544 --> 00:00:58.595
+Exam question.
+
+00:00:58.935 --> 00:01:01.959
+Four percent of babies have a recessive blood disease.
+
+00:01:02.299 --> 00:01:04.707
+Calculate the percentage of heterozygotes.
+
+00:01:05.127 --> 00:01:05.710
+One:
+
+00:01:05.930 --> 00:01:08.727
+the affected babies are homozygous recessive.
+
+00:01:09.067 --> 00:01:11.688
+So q squared is zero point zero four.
+
+00:01:12.108 --> 00:01:12.639
+Two:
+
+00:01:12.859 --> 00:01:13.739
+the square root.
+
+00:01:14.079 --> 00:01:15.542
+q is zero point two.
+
+00:01:15.962 --> 00:01:16.555
+Three:
+
+00:01:16.775 --> 00:01:17.931
+the dominant allele.
+
+00:01:18.271 --> 00:01:19.690
+p is zero point eight.
+
+00:01:20.110 --> 00:01:20.662
+Four:
+
+00:01:20.882 --> 00:01:22.060
+the heterozygotes.
+
+00:01:22.400 --> 00:01:27.037
+Two times zero point eight times zero point two is zero point three two.
+
+00:01:27.457 --> 00:01:30.732
+So thirty-two percent of the population are heterozygous.
+
+00:01:31.652 --> 00:01:32.729
+A second question.
+
+00:01:33.069 --> 00:01:36.853
+A recessive condition affects one in sixteen hundred babies.
+
+00:01:37.193 --> 00:01:38.663
+What percentage are carriers?
+
+00:01:39.083 --> 00:01:39.666
+One:
+
+00:01:39.886 --> 00:01:42.827
+q squared is one divided by sixteen hundred.
+
+00:01:43.167 --> 00:01:46.379
+That is zero point zero zero zero six two five.
+
+00:01:46.799 --> 00:01:47.330
+Two:
+
+00:01:47.550 --> 00:01:50.297
+the square root is zero point zero two five.
+
+00:01:50.717 --> 00:01:51.310
+Three:
+
+00:01:51.530 --> 00:01:53.670
+p is zero point nine seven five.
+
+00:01:54.090 --> 00:01:54.642
+Four:
+
+00:01:54.862 --> 00:01:57.869
+two p q is zero point zero four eight eight.
+
+00:01:58.289 --> 00:02:00.600
+So about four point nine percent are carriers.
+
+00:02:01.770 --> 00:02:05.861
+Seventy-five of a hundred mice are brown, the dominant phenotype.
+
+00:02:06.201 --> 00:02:07.059
+Find q.
+
+00:02:07.479 --> 00:02:10.676
+Do not take the square root of zero point seven five.
+
+00:02:11.016 --> 00:02:14.556
+It is p squared plus two p q, not one single term.
+
+00:02:14.976 --> 00:02:16.875
+First find the recessive proportion.
+
+00:02:17.215 --> 00:02:21.159
+One minus zero point seven five is zero point two five.
+
+00:02:21.579 --> 00:02:22.932
+Then take the square root.
+
+00:02:23.272 --> 00:02:24.829
+q is zero point five.
+
+00:02:25.999 --> 00:02:27.477
+Do not forget the square root.
+
+00:02:27.817 --> 00:02:33.912
+Sixteen percent show the recessive phenotype, and the student writes q equals zero point one six.
+
+00:02:34.332 --> 00:02:36.513
+Zero point one six is q squared.
+
+00:02:36.852 --> 00:02:38.555
+So q is zero point four.
+
+00:02:38.896 --> 00:02:41.376
+With the wrong q, every later line is wrong.
+
+00:02:42.546 --> 00:02:43.215
+Remember.
+
+00:02:43.555 --> 00:02:45.347
+Start from the recessive phenotype:
+
+00:02:45.567 --> 00:02:46.610
+it is q squared.
+
+00:02:47.030 --> 00:02:50.283
+Take the square root for q, then p is one minus q.
+
+00:02:50.703 --> 00:02:52.137
+Carriers are two p q.
+
+00:02:52.477 --> 00:02:53.797
+Finish with a sentence.

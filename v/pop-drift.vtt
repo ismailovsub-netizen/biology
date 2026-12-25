@@ -1,0 +1,151 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.036
+Genetic drift.
+
+00:00:01.376 --> 00:00:07.078
+You will learn how chance changes allele frequencies, and what the founder effect and a bottleneck are.
+
+00:00:08.248 --> 00:00:13.924
+Genetic drift is a random change in allele frequencies from one generation to the next.
+
+00:00:14.344 --> 00:00:17.059
+Which alleles are passed on depends partly on chance.
+
+00:00:17.398 --> 00:00:19.945
+Each line shows which copy an allele comes from.
+
+00:00:21.378 --> 00:00:25.125
+By chance, the orange allele is passed on less often each time.
+
+00:00:25.465 --> 00:00:27.615
+After three generations it is lost.
+
+00:00:28.785 --> 00:00:31.573
+This is a computer simulation without selection.
+
+00:00:31.913 --> 00:00:34.599
+Every population starts at zero point five.
+
+00:00:35.019 --> 00:00:38.103
+These four lines are populations of ten animals.
+
+00:00:38.443 --> 00:00:41.273
+A few chance events change the frequency a lot.
+
+00:00:41.693 --> 00:00:45.031
+The white line is a population of two thousand animals.
+
+00:00:45.371 --> 00:00:46.793
+Chance has little effect.
+
+00:00:47.963 --> 00:00:50.356
+A lost allele has a frequency of zero.
+
+00:00:50.776 --> 00:00:53.090
+A fixed allele has a frequency of one.
+
+00:00:53.430 --> 00:00:55.576
+All other alleles of the gene are lost.
+
+00:00:55.996 --> 00:01:00.164
+An allele can be lost or fixed by drift, whether it is useful or not.
+
+00:01:01.334 --> 00:01:02.434
+The founder effect:
+
+00:01:02.654 --> 00:01:05.154
+a few individuals start a new population.
+
+00:01:05.574 --> 00:01:10.265
+By chance, their allele frequencies differ from those of the original population.
+
+00:01:10.605 --> 00:01:14.172
+Here orange is rare on the mainland but common on the island.
+
+00:01:14.592 --> 00:01:15.459
+One example:
+
+00:01:15.679 --> 00:01:20.056
+a rare form of dwarfism is common among the Amish of Pennsylvania.
+
+00:01:20.396 --> 00:01:22.799
+About two hundred people started that community.
+
+00:01:23.969 --> 00:01:24.813
+A bottleneck:
+
+00:01:25.033 --> 00:01:27.806
+an event kills most of a population at random.
+
+00:01:28.226 --> 00:01:30.518
+The survivors have only some of the alleles.
+
+00:01:30.858 --> 00:01:36.400
+Genetic diversity stays low for a long time, even when the number of individuals recovers.
+
+00:01:36.820 --> 00:01:39.120
+Northern elephant seals are an example.
+
+00:01:39.460 --> 00:01:42.104
+They were hunted to about twenty to thirty animals.
+
+00:01:43.274 --> 00:01:45.905
+Do not write that the fittest survived the bottleneck.
+
+00:01:46.325 --> 00:01:48.573
+In a bottleneck, survival is random.
+
+00:01:48.913 --> 00:01:52.993
+If an allele helps its owner to survive, it is selection, not drift.
+
+00:01:54.163 --> 00:01:55.214
+Exam question.
+
+00:01:55.554 --> 00:02:00.634
+On a small island, an allele with no effect on survival disappears in forty years.
+
+00:02:00.974 --> 00:02:03.604
+On the mainland, its frequency stays the same.
+
+00:02:03.944 --> 00:02:04.682
+Explain.
+
+00:02:05.102 --> 00:02:05.685
+One:
+
+00:02:05.905 --> 00:02:09.527
+the allele does not affect survival, so selection is unlikely.
+
+00:02:09.947 --> 00:02:10.478
+Two:
+
+00:02:10.698 --> 00:02:14.430
+the island population is small, so chance has a strong effect.
+
+00:02:14.770 --> 00:02:16.251
+This is genetic drift.
+
+00:02:16.671 --> 00:02:17.264
+Three:
+
+00:02:17.484 --> 00:02:20.726
+the mainland population is large, so drift is weak.
+
+00:02:21.896 --> 00:02:22.565
+Remember.
+
+00:02:22.905 --> 00:02:28.606
+Drift is a random change in allele frequencies, and it is strongest in small populations.
+
+00:02:29.026 --> 00:02:30.009
+Founder effect:
+
+00:02:30.229 --> 00:02:32.730
+a few individuals start a new population.
+
+00:02:33.150 --> 00:02:33.925
+Bottleneck:
+
+00:02:34.145 --> 00:02:38.207
+most of a population dies at random, and diversity stays low.

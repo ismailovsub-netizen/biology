@@ -1,0 +1,181 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.370
+Reading family trees.
+
+00:00:01.710 --> 00:00:07.692
+You will learn what a cladogram shows, how to find the closest relative, and how to build a tree from data.
+
+00:00:08.862 --> 00:00:14.839
+A cladogram is a branching diagram that shows how species are related by common ancestors.
+
+00:00:15.259 --> 00:00:17.386
+A node is a point where a line divides.
+
+00:00:17.726 --> 00:00:19.239
+It is a common ancestor.
+
+00:00:19.659 --> 00:00:21.991
+Each red mark shows where a new feature appeared.
+
+00:00:22.331 --> 00:00:22.985
+Jaws.
+
+00:00:23.325 --> 00:00:24.153
+Four limbs.
+
+00:00:24.493 --> 00:00:27.597
+An egg with an amnion, a membrane around the embryo.
+
+00:00:27.937 --> 00:00:28.607
+And hair.
+
+00:00:29.027 --> 00:00:31.258
+All species above a mark have this feature.
+
+00:00:31.598 --> 00:00:34.351
+So the shark has jaws, and the lamprey does not.
+
+00:00:35.521 --> 00:00:38.373
+A clade is an ancestor and all its descendants.
+
+00:00:38.713 --> 00:00:41.194
+The frog, the lizard and the mouse are a clade.
+
+00:00:41.614 --> 00:00:45.231
+An outgroup is a more distant species, used for comparison.
+
+00:00:45.571 --> 00:00:46.732
+Here it is the lamprey.
+
+00:00:47.902 --> 00:00:51.397
+Is the frog more closely related to the mouse, or to the shark?
+
+00:00:51.817 --> 00:00:52.400
+One:
+
+00:00:52.620 --> 00:00:54.386
+find the two species at the tips.
+
+00:00:54.806 --> 00:00:55.337
+Two:
+
+00:00:55.557 --> 00:00:58.098
+follow both lines back to the node where they meet.
+
+00:00:58.438 --> 00:01:00.541
+This is the node of the frog and the mouse.
+
+00:01:00.961 --> 00:01:03.375
+And this is the node of the frog and the shark.
+
+00:01:03.715 --> 00:01:04.591
+It is older.
+
+00:01:05.011 --> 00:01:05.604
+Three:
+
+00:01:05.824 --> 00:01:08.753
+the more recent the node, the closer the relationship.
+
+00:01:09.093 --> 00:01:11.697
+So the frog is more closely related to the mouse.
+
+00:01:12.867 --> 00:01:14.246
+Do not compare the tips.
+
+00:01:14.586 --> 00:01:17.424
+The frog is next to the shark, but that shows nothing.
+
+00:01:17.844 --> 00:01:21.403
+The branches at a node can be exchanged without changing the tree.
+
+00:01:21.823 --> 00:01:23.088
+Only the nodes count.
+
+00:01:24.258 --> 00:01:24.841
+One:
+
+00:01:25.061 --> 00:01:29.589
+count the differences in DNA or protein between each pair of species.
+
+00:01:30.009 --> 00:01:30.540
+Two:
+
+00:01:30.760 --> 00:01:33.226
+join the pair with the fewest differences first.
+
+00:01:33.646 --> 00:01:34.239
+Three:
+
+00:01:34.459 --> 00:01:36.290
+join the next species further back.
+
+00:01:36.710 --> 00:01:40.906
+If several trees are possible, the one with the fewest changes is preferred.
+
+00:01:42.076 --> 00:01:46.020
+Comparison of ribosomal RNA showed three large groups:
+
+00:01:46.240 --> 00:01:48.170
+Bacteria, Archaea and Eukarya.
+
+00:01:48.590 --> 00:01:54.269
+Archaea look similar to bacteria, but some of their genes are more similar to those of eukaryotes.
+
+00:01:55.439 --> 00:01:56.490
+Exam question.
+
+00:01:56.830 --> 00:01:58.766
+These are the differences in a protein.
+
+00:01:59.106 --> 00:01:59.846
+a and B:
+
+00:02:00.066 --> 00:02:00.660
+three.
+
+00:02:01.000 --> 00:02:01.764
+a and C:
+
+00:02:01.984 --> 00:02:02.524
+ten.
+
+00:02:02.864 --> 00:02:03.675
+B and C:
+
+00:02:03.895 --> 00:02:04.507
+eleven.
+
+00:02:04.847 --> 00:02:05.753
+Build the tree.
+
+00:02:06.173 --> 00:02:06.756
+One:
+
+00:02:06.976 --> 00:02:09.320
+a and B have the fewest differences, three.
+
+00:02:09.660 --> 00:02:11.390
+So they share the most recent node.
+
+00:02:11.810 --> 00:02:12.341
+Two:
+
+00:02:12.561 --> 00:02:16.558
+C has ten and eleven differences, so it joins at an older node.
+
+00:02:17.728 --> 00:02:18.397
+Remember.
+
+00:02:18.737 --> 00:02:20.576
+A node is a common ancestor.
+
+00:02:20.916 --> 00:02:23.768
+A clade is an ancestor and all its descendants.
+
+00:02:24.188 --> 00:02:27.515
+The more recent the common node, the closer the relationship.
+
+00:02:27.934 --> 00:02:31.463
+To build a tree, join the pair with the fewest differences first.
