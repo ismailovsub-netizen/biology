@@ -1,0 +1,163 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.195
+RT-PCR and viral load.
+
+00:00:02.535 --> 00:00:07.636
+You will learn how RNA is detected with PCR, and how to compare two samples.
+
+00:00:08.806 --> 00:00:11.806
+Taq polymerase copies DNA, not RNA.
+
+00:00:12.146 --> 00:00:18.214
+So to detect an RNA virus, or an mRNA, the RNA is first copied into DNA.
+
+00:00:18.634 --> 00:00:21.051
+The enzyme reverse transcriptase does this.
+
+00:00:21.391 --> 00:00:25.098
+It starts at a primer and builds a complementary DNA strand.
+
+00:00:25.930 --> 00:00:29.414
+This DNA is called cDNA, complementary DNA.
+
+00:00:29.834 --> 00:00:32.195
+Then PCR copies the cDNA.
+
+00:00:32.535 --> 00:00:37.067
+Reverse transcription followed by PCR is called RT-PCR.
+
+00:00:38.237 --> 00:00:41.209
+The order of RT-PCR is always the same:
+
+00:00:41.429 --> 00:00:44.870
+RNA, then cDNA, then many copies of DNA.
+
+00:00:45.290 --> 00:00:47.551
+RT-PCR has two main uses.
+
+00:00:47.971 --> 00:00:53.051
+It detects RNA viruses, and it measures how much mRNA a gene makes.
+
+00:00:54.221 --> 00:00:58.228
+In real-time PCR, a dye gives light when DNA forms.
+
+00:00:58.568 --> 00:01:00.406
+This light is called fluorescence.
+
+00:01:00.746 --> 00:01:03.005
+A machine measures it after every cycle.
+
+00:01:04.726 --> 00:01:06.839
+At first there is too little DNA to see.
+
+00:01:07.179 --> 00:01:08.960
+Then the light increases quickly.
+
+00:01:09.300 --> 00:01:12.388
+At the end it levels off, because the reagents run out.
+
+00:01:12.808 --> 00:01:15.035
+The threshold is a fixed level of light.
+
+00:01:15.375 --> 00:01:19.761
+The Ct value is the cycle number at which the curve crosses the threshold.
+
+00:01:20.181 --> 00:01:22.114
+Here the Ct value is nineteen.
+
+00:01:23.284 --> 00:01:24.555
+Compare two samples.
+
+00:01:24.895 --> 00:01:27.051
+Sample a crosses the threshold first.
+
+00:01:27.471 --> 00:01:31.042
+More RNA at the start means that fewer cycles are needed:
+
+00:01:31.262 --> 00:01:32.378
+a lower Ct.
+
+00:01:32.798 --> 00:01:34.570
+The DNA doubles in each cycle.
+
+00:01:34.910 --> 00:01:37.657
+So every cycle of difference is a factor of two.
+
+00:01:38.827 --> 00:01:42.075
+A high Ct value does not mean a lot of virus.
+
+00:01:42.495 --> 00:01:46.397
+A high Ct means little template, because many cycles were needed.
+
+00:01:46.817 --> 00:01:49.224
+A low Ct means a high viral load.
+
+00:01:50.394 --> 00:01:51.445
+Exam question.
+
+00:01:51.785 --> 00:01:57.179
+Sample a has a Ct of nineteen, and sample ~b has a Ct of twenty-five.
+
+00:01:57.519 --> 00:02:00.746
+Which has the higher viral load, and by how many times?
+
+00:02:01.166 --> 00:02:01.749
+One:
+
+00:02:01.969 --> 00:02:04.826
+the lower Ct had more RNA at the start.
+
+00:02:05.166 --> 00:02:06.245
+That is sample a.
+
+00:02:06.665 --> 00:02:07.196
+Two:
+
+00:02:07.416 --> 00:02:09.019
+find the difference in Ct.
+
+00:02:09.359 --> 00:02:11.364
+Twenty-five minus nineteen is six.
+
+00:02:11.784 --> 00:02:12.377
+Three:
+
+00:02:12.597 --> 00:02:14.819
+use one factor of two for each cycle.
+
+00:02:15.159 --> 00:02:17.118
+Two to the power six is sixty-four.
+
+00:02:17.538 --> 00:02:22.770
+Sample a has about sixty-four times more viral RNA than sample ~b.
+
+00:02:23.690 --> 00:02:24.767
+A second question.
+
+00:02:25.107 --> 00:02:29.722
+Explain why a test for an RNA virus needs reverse transcriptase.
+
+00:02:30.142 --> 00:02:30.725
+One:
+
+00:02:30.945 --> 00:02:36.592
+the genetic material of the virus is RNA, but Taq polymerase only copies DNA.
+
+00:02:37.012 --> 00:02:37.543
+Two:
+
+00:02:37.763 --> 00:02:43.990
+reverse transcriptase makes cDNA from the RNA, and PCR can copy this cDNA.
+
+00:02:45.160 --> 00:02:45.829
+Remember.
+
+00:02:46.169 --> 00:02:52.242
+RT-PCR is RNA to cDNA with reverse transcriptase, and then PCR.
+
+00:02:52.662 --> 00:02:55.864
+A lower Ct value means more template at the start.
+
+00:02:56.284 --> 00:02:59.261
+The ratio is two to the power of the difference in Ct.

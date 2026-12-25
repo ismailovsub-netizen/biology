@@ -1,0 +1,223 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.825
+PCR.
+
+00:00:01.165 --> 00:00:07.819
+You will learn how one DNA sequence is copied millions of times, and how to calculate the number of copies.
+
+00:00:08.989 --> 00:00:12.026
+PCR is short for polymerase chain reaction.
+
+00:00:12.366 --> 00:00:17.395
+It makes millions of copies of one chosen DNA sequence, from a very small sample.
+
+00:00:17.815 --> 00:00:19.047
+It works in cycles.
+
+00:00:19.387 --> 00:00:24.334
+In every cycle, each molecule is copied once, so the number of molecules doubles.
+
+00:00:24.754 --> 00:00:28.285
+Every new molecule has one old strand and one new strand.
+
+00:00:29.455 --> 00:00:31.007
+Five things go into the tube.
+
+00:00:31.347 --> 00:00:31.930
+One:
+
+00:00:32.150 --> 00:00:35.357
+the template DNA, which contains the target sequence.
+
+00:00:35.777 --> 00:00:36.308
+Two:
+
+00:00:36.528 --> 00:00:37.428
+two primers.
+
+00:00:37.768 --> 00:00:40.263
+A primer is a short single DNA strand.
+
+00:00:40.602 --> 00:00:42.985
+Each primer pairs with one end of the target.
+
+00:00:43.405 --> 00:00:43.998
+Three:
+
+00:00:44.218 --> 00:00:47.369
+free nucleotides, the building units of the new strands.
+
+00:00:47.789 --> 00:00:48.341
+Four:
+
+00:00:48.561 --> 00:00:51.712
+Taq polymerase, the enzyme that builds the DNA.
+
+00:00:52.052 --> 00:00:57.239
+It comes from a bacterium of hot springs, and it is not denatured at ninety-five degrees.
+
+00:00:57.659 --> 00:00:58.277
+Five:
+
+00:00:58.497 --> 00:01:00.520
+a buffer with magnesium ions.
+
+00:01:00.860 --> 00:01:03.770
+It keeps the pH right and lets the enzyme work.
+
+00:01:04.940 --> 00:01:06.554
+One cycle has three steps.
+
+00:01:06.893 --> 00:01:07.658
+Step one:
+
+00:01:07.878 --> 00:01:10.376
+denaturation, at ninety-five degrees.
+
+00:01:10.796 --> 00:01:14.774
+The hydrogen bonds between the bases break, and the two strands separate.
+
+00:01:15.194 --> 00:01:15.986
+Step two:
+
+00:01:16.206 --> 00:01:18.809
+annealing, at fifty to sixty-five degrees.
+
+00:01:19.149 --> 00:01:23.009
+A primer pairs with the 3 prime end of the target, on each strand.
+
+00:01:23.429 --> 00:01:24.231
+Step three:
+
+00:01:24.451 --> 00:01:26.707
+extension, at seventy-two degrees.
+
+00:01:27.047 --> 00:01:31.546
+Taq polymerase adds nucleotides to the 3 prime end of each primer.
+
+00:01:31.966 --> 00:01:33.774
+One molecule has become two.
+
+00:01:34.114 --> 00:01:35.653
+Then the next cycle starts.
+
+00:01:36.823 --> 00:01:38.696
+A machine changes the temperature.
+
+00:01:39.036 --> 00:01:40.695
+This graph shows three cycles.
+
+00:01:41.923 --> 00:01:50.658
+At ninety-five degrees the strands separate, at about fifty-five the primers bind, and at seventy-two degrees Taq polymerase works fastest.
+
+00:01:51.078 --> 00:01:54.101
+Usually there are twenty-five to thirty-five cycles.
+
+00:01:54.441 --> 00:01:56.474
+One cycle takes only a few minutes.
+
+00:01:57.644 --> 00:02:01.812
+The number of copies is N equals N zero, times two to the power n.
+
+00:02:02.232 --> 00:02:09.030
+N zero is the number of molecules at the start, n is the number of cycles, and N is the number at the end.
+
+00:02:09.449 --> 00:02:13.741
+After thirty cycles, one molecule gives about one billion copies.
+
+00:02:14.160 --> 00:02:18.379
+In practice there are fewer, because the primers and nucleotides run out.
+
+00:02:19.549 --> 00:02:21.862
+Do not write that Taq polymerase likes heat.
+
+00:02:22.282 --> 00:02:22.879
+Write:
+
+00:02:23.099 --> 00:02:28.247
+Taq polymerase is not denatured at ninety-five degrees, so it works in every cycle.
+
+00:02:28.667 --> 00:02:31.562
+And write that hydrogen bonds between the bases break.
+
+00:02:31.902 --> 00:02:34.407
+The covalent bonds in each strand do not break.
+
+00:02:35.577 --> 00:02:36.628
+Exam question.
+
+00:02:36.968 --> 00:02:39.313
+A sample holds five target molecules.
+
+00:02:39.653 --> 00:02:41.759
+How many are there after twenty cycles?
+
+00:02:42.179 --> 00:02:44.040
+Write the formula and substitute.
+
+00:02:44.380 --> 00:02:46.698
+N zero is five, and n is twenty.
+
+00:02:47.118 --> 00:02:52.140
+Two to the power twenty is one million forty-eight thousand five hundred seventy-six.
+
+00:02:52.560 --> 00:02:55.342
+So there are about five point two million molecules.
+
+00:02:56.262 --> 00:02:57.339
+A second question.
+
+00:02:57.679 --> 00:03:04.507
+Explain why human DNA polymerase cannot be used in PCR, and why two different primers are needed.
+
+00:03:04.927 --> 00:03:05.601
+Part a.
+
+00:03:05.941 --> 00:03:08.922
+Each cycle heats the mixture to ninety-five degrees.
+
+00:03:09.342 --> 00:03:12.263
+A human enzyme works at about thirty-seven degrees.
+
+00:03:12.603 --> 00:03:14.427
+At ninety-five it is denatured:
+
+00:03:14.647 --> 00:03:16.372
+its active site changes shape.
+
+00:03:16.792 --> 00:03:17.528
+Part b.
+
+00:03:17.868 --> 00:03:24.933
+DNA polymerase can only add nucleotides to an existing 3 prime end, so every new strand needs a primer.
+
+00:03:25.353 --> 00:03:31.235
+The two strands have different sequences at their 3 prime ends, so each strand needs its own primer.
+
+00:03:32.405 --> 00:03:33.074
+Remember.
+
+00:03:33.414 --> 00:03:34.735
+Ninety-five degrees:
+
+00:03:34.955 --> 00:03:36.097
+the strands separate.
+
+00:03:36.437 --> 00:03:37.837
+Fifty to sixty-five:
+
+00:03:38.057 --> 00:03:39.157
+the primers bind.
+
+00:03:39.497 --> 00:03:40.458
+Seventy-two:
+
+00:03:40.678 --> 00:03:42.166
+Taq polymerase builds.
+
+00:03:42.586 --> 00:03:45.104
+The number of molecules doubles in each cycle.
+
+00:03:45.524 --> 00:03:49.243
+Taq polymerase is not denatured at ninety-five degrees.
