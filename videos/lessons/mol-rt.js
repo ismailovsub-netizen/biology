@@ -37,11 +37,11 @@ say('A high Ct value does not mean a lot of virus.', wrong('\\text{High Ct: high
 say('A high Ct means little template, because many cycles were needed.', text('**High Ct**: little RNA at the start, many cycles needed.'));
 say('A low Ct means a high viral load.', text('**Low Ct**: high viral load.'));
 
-exam('Pre-Bac style', 'Sample A has Ct 19 and sample B has Ct 25. Which has the higher viral load, and by how many times? (3)', 'Exam question. Sample ~a has a Ct of nineteen, and sample ~b has a Ct of twenty-five. Which has the higher viral load, and by how many times?');
+exam('Pre-Bac style', 'Sample A has Ct 19 and sample B has Ct 25. Which has the higher viral load, and by how many times? (3)', 'Exam question. Sample ~a has a Ct of nineteen, and sample B has a Ct of twenty-five. Which has the higher viral load, and by how many times?');
 say('One: the lower Ct had more RNA at the start. That is sample ~a.', li('The lower Ct had more RNA at the start: **sample A**.', 1));
 say('Two: find the difference in Ct. | Twenty-five minus nineteen is six.', li('Difference in Ct:', 2), eq('25 - 19 = 6', { left: 1 }));
 say('Three: use one factor of two for each cycle. | Two to the power six is sixty-four.', li('One factor of 2 for each cycle:', 3), eq('2^6 = 64', { left: 1 }));
-say('Sample ~a has about sixty-four times more viral RNA than sample ~b.', text('**A has about 64 times more viral RNA than B.**'));
+say('Sample ~a has about sixty-four times more viral RNA than sample B.', text('**A has about 64 times more viral RNA than B.**'));
 
 exam('Pre-Bac style', 'Explain why a test for an RNA virus needs reverse transcriptase. (2)', 'A second question. Explain why a test for an RNA virus needs reverse transcriptase.');
 say('One: the genetic material of the virus is RNA, but Taq polymerase only copies DNA.', li('The virus contains RNA, but Taq polymerase only copies DNA.', 1));

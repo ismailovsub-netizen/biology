@@ -19,3 +19,11 @@ mol-gel 2:38
 mol-genotype 3:01
 mol-protein 3:02
 mol-elisa 3:57
+imm-innate 3:40
+imm-self 2:49
+imm-humoral 3:25
+imm-antibody 2:50
+imm-cellular 3:07
+imm-memory 2:44
+imm-vaccines 3:25
+imm-faults 2:47
