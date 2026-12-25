@@ -1,29 +1,40 @@
 # pop | Population genetics | Populations | Hardy–Weinberg, drift and small populations
 ## pop-pool | The gene pool
-> A bag of marbles
-Put all the alleles of a population into one bag: red marbles for one allele, white for the other. Each child draws two.
-As long as nobody adds, removes or prefers marbles, the mix in the bag stays the same.
-= Words to know
-**Population**: members of one species in the same place at the same time that can breed together.
-**Gene pool**: all the alleles in a population.
-**Allele frequency**: the share of one allele among all copies of that gene, for example 0.35.
-**Evolution**: a change in allele frequencies over generations.
-= The Hardy–Weinberg principle
-Allele frequencies stay **constant** from generation to generation if five conditions hold:
-1. The population is **large**
-2. Mating is **random**
-3. No **mutation**
-4. No **migration**
-5. No **natural selection**
-= What it is for
-Real populations rarely meet all five. That is the point: the principle describes a population that is **not** evolving.
-If the frequencies change, at least one condition is broken and something is acting on the population.
-* Worked example
-Over 50 years an allele falls from 0.30 to 0.12 in a large, isolated population. What can you conclude? (2)
-1. The allele frequency changed, so the population is **not** in Hardy–Weinberg equilibrium. It is evolving.
-2. It is large (little chance effect) and isolated (no migration), so **selection** against the allele is likely.
+> Alleles in a population
+% Population: members of one species that live in the same place at the same time and can breed together.
+% Gene pool: all the alleles of all the individuals in a population.
+% Allele frequency: the proportion of one allele among all copies of that gene. It is a number from 0 to 1.
+@ d-pool |
+$ "frequency" = frac{"copies of the allele"}{"all copies of the gene"}
+In the figure there are 12 copies of A among 20.
+$ "frequency of A" = frac{12}{20} = 0.6
+= Evolution
+% Evolution: a change in the allele frequencies of a population over generations.
+% Hardy–Weinberg equilibrium: a state in which the allele frequencies stay **constant** from generation to generation.
+It exists only if five conditions are met:
+1. The population is **large**.
+2. Mating is **random**.
+3. There is no **mutation**.
+4. There is no **migration**.
+5. There is no **natural selection**.
+= What each condition prevents
+| If this fails | Allele frequencies change by
+| Large population | Chance: genetic drift
+| Random mating | Choice of partner
+| No mutation | New alleles
+| No migration | Alleles in or out: gene flow
+| No selection | Better survival of some genotypes
+Real populations rarely meet all five. If the frequencies change, at least one condition is not met.
+* Worked example: give the conditions
+src: Bac 2023, section 1, question f
+Q: Name four conditions for Hardy–Weinberg equilibrium. (4)
+Any four, one mark each: large population, random mating, no mutation, no migration, no natural selection.
+* Worked example: explain a change
+Q: Over 50 years an allele falls from 0.30 to 0.12 in a large, isolated population. What can you conclude? (2)
+1. The frequency changed, so the population is **not** in equilibrium. It is evolving.
+2. The population is large (little drift) and isolated (no migration), so **selection** against the allele is likely.
 ! “Individuals evolve”
-Individuals live and die with the alleles they have. **Populations** evolve.
+The alleles of an individual do not change to fit the environment. **Populations** evolve.
 ? Which is a condition for Hardy–Weinberg equilibrium?
 - A small population :: Chance has strong effects in small populations.
 + Random mating :: Choosing partners by phenotype would change genotype frequencies.
@@ -38,31 +49,39 @@ Individuals live and die with the alleles they have. **Populations** evolve.
 - Large population :: The size is not the main issue here.
 
 ## pop-equations | The two equations
-> Two coins
-Toss two coins that land on heads 80 % of the time. Two heads is common, two tails is rare, and one of each can happen in **two** ways.
-Drawing two alleles from the gene pool works in the same way.
-= Alleles
-$p$ is the frequency of the dominant allele, $q$ of the recessive one. There are only two, so:
+> p and q
+A gene has two alleles in a population: A (dominant) and a (recessive).
+% p: the frequency of the **dominant** allele A.
+% q: the frequency of the **recessive** allele a.
+There are only two alleles, so together they make up all copies:
 $ p + q = 1
-= Genotypes
+= Genotype frequencies
+Each individual gets one allele from each parent. In random mating the probabilities are multiplied:
+@ d-square |
 $ p^2 + 2pq + q^2 = 1
-| Symbol | Means
-| $p^2$ | Homozygous dominant, AA
-| $2pq$ | Heterozygous, Aa: carriers
-| $q^2$ | Homozygous recessive, aa
-The 2 is there because A can come from the mother and a from the father, or the other way round.
-= The picture
-@ hw | Carriers are most common when both alleles are equally common.
-When a recessive allele is rare, almost all its copies are hidden in **carriers**.
-* Worked example
-In a population $p = 0.7$. Find all genotype frequencies.
+| Symbol | Genotype
+| $p^2$ | AA, homozygous dominant
+| $2pq$ | Aa, heterozygous (carriers)
+| $q^2$ | aa, homozygous recessive
+There is a 2 because A can come from the mother and a from the father, or the other way round.
+% Carrier: a person with one recessive disease allele who does not have the disease (Aa).
+= The graph
+@ hw | Heterozygotes are most frequent at p = 0.5.
+If a recessive allele is rare, most copies of it are in carriers, not in affected people.
+* Worked example: all genotypes
+Q: In a population $p = 0.7$. Find all genotype frequencies. (4)
+1. Find $q$.
 $ q = 1 − 0.7 = 0.3
+2. Homozygous dominant:
 $ p^2 = 0.7^2 = 0.49
+3. Heterozygous:
 $ 2pq = 2 × 0.7 × 0.3 = 0.42
+4. Homozygous recessive:
 $ q^2 = 0.3^2 = 0.09
-Check: 0.49 + 0.42 + 0.09 = 1.
+5. Check the sum.
+$ 0.49 + 0.42 + 0.09 = 1
 ! Mixing the two levels
-$q$ is about **alleles**. $q^2$ is about **people** with aa. “9 % are affected” gives $q^2 = 0.09$, not $q$.
+$q$ is a frequency of **alleles**. $q^2$ is the frequency of **people** with aa. “9 % are affected” gives $q^2 = 0.09$, not $q$.
 ? The frequency of the dominant allele is 0.6. What is the frequency of heterozygotes?
 # 0.48 ±0.001 :: q = 0.4, so 2 × 0.6 × 0.4 = 0.48.
 ? What does $p^2 + 2pq$ stand for?
@@ -75,28 +94,50 @@ $q$ is about **alleles**. $q^2$ is about **people** with aa. “9 % are affected
 # 0.5 ±0 :: Then 2pq = 2 × 0.5 × 0.5 = 0.5, its highest value.
 
 ## pop-solve | Solving a problem
-> Start from what you can see
-In a dark room you find the lamp first. In these problems the lamp is the **recessive** phenotype. It is the only one whose genotype you know for certain.
+> Start from the recessive phenotype
+% Phenotype: the feature that you can observe, such as a colour or a disease.
+A person with the **recessive** phenotype is always aa. A person with the dominant phenotype can be AA or Aa. So only the recessive phenotype gives you a genotype frequency: $q^2$.
 = The method
-1. Define $p$ and $q$.
-2. Find $q^2$: the share with the recessive phenotype.
-3. Take the **square root** to get $q$.
-4. $p = 1 − q$.
-5. Work out what is asked: $p^2$, $2pq$ or $q^2$.
+1. Write the proportion with the recessive phenotype: this is $q^2$.
+2. Take the **square root** to get $q$.
+$ q = sqrt{q^2}
+3. Find $p$.
+$ p = 1 − q
+4. Calculate what is asked: $p^2$, $2pq$ or $q^2$.
+5. Give the answer in a sentence, in % or as a number of people.
 Keep three or four figures until the last line.
 = If you are given the dominant phenotype
-“75 of 100 mice are brown (dominant).” Do not take the square root of 0.75.
-First find the recessive share:
+Q: 75 of 100 mice are brown (dominant). Find q.
+Do **not** take the square root of 0.75. It is $p^2 + 2pq$, not one single term.
+1. First find the recessive proportion.
 $ q^2 = 1 − 0.75 = 0.25
-* Worked example: carriers
-A recessive condition affects 1 in 1600 babies. What percentage are carriers?
+2. Then take the square root.
+$ q = sqrt{0.25} = 0.5
+* Worked example: heterozygotes
+src: Bac 2023, section 1, question g
+Q: In a population 4 % of babies have a recessive blood disease. Calculate the percentage of heterozygotes. (4)
+1. The affected babies are homozygous recessive.
+$ q^2 = frac{4}{100} = 0.04
+2. Square root:
+$ q = sqrt{0.04} = 0.2
+3. Dominant allele:
+$ p = 1 − 0.2 = 0.8
+4. Heterozygotes:
+$ 2pq = 2 × 0.8 × 0.2 = 0.32
+Answer: 32 % of the population are heterozygous.
+* Worked example: a rare disease
+Q: A recessive condition affects 1 in 1600 babies. What percentage are carriers? (4)
+1. Affected babies:
 $ q^2 = frac{1}{1600} = 0.000625
+2. Square root:
 $ q = sqrt{0.000625} = 0.025
+3. Dominant allele:
 $ p = 1 − 0.025 = 0.975
+4. Carriers:
 $ 2pq = 2 × 0.975 × 0.025 = 0.0488
-Answer: about 4.9 % are carriers, 78 times more than are affected.
+Answer: about 4.9 % are carriers.
 ! Forgetting the square root
-If 16 % show the recessive phenotype, then $q^2 = 0.16$ and $q = 0.4$. Using $q = 0.16$ spoils every line after it.
+If 16 % show the recessive phenotype, then $q^2 = 0.16$ and $q = 0.4$. With $q = 0.16$ every later line is wrong.
 ? 4 % of a population shows a recessive trait. What is $q$?
 # 0.2 ±0.001 :: The square root of 0.04 is 0.2.
 ? In the same population, what percentage are carriers?
@@ -107,29 +148,42 @@ If 16 % show the recessive phenotype, then $q^2 = 0.16$ and $q = 0.4$. Using $q 
 + Only there is the genotype certain: aa :: The dominant phenotype can be AA or Aa.
 - Recessive alleles are always rarer :: They can be the more common allele.
 - The formula has no symbol for dominant :: p and p² are the dominant symbols.
+? 1 in 2500 people has a recessive disease. What percentage are carriers?
+# 3.92 ±0.03 % :: q = 0.02 and p = 0.98, so 2 × 0.98 × 0.02 = 0.0392, which is 3.92 %.
 
 ## pop-test | Is the population evolving?
-> Expected and real
-A shop expects to sell 100 loaves and sells 40. Something happened. The expected number is useful because it can be **wrong**.
-Hardy–Weinberg gives the expected numbers.
-= Counting alleles
-When all three genotypes can be told apart, count alleles directly:
-$ p = frac{2 × "AA" + "Aa"}{2 × "total individuals"}
-Each person has two alleles, so divide by twice the number of people.
-= The test
-1. Count alleles to get $p$ and $q$.
-2. Expected numbers: $p^2$, $2pq$ and $q^2$, each times the total.
-3. Compare with the real numbers.
-Close: no sign of evolution. Far apart: at least one condition is broken.
-* Worked example
-100 flowers: 50 red (RR), 20 pink (Rr), 30 white (rr).
-$ p = frac{2 × 50 + 20}{200} = 0.6
-$ q = 0.4
-Expected: RR 36, Rr 48, rr 16.
-Real: RR 50, Rr 20, rr 30.
-There are far fewer heterozygotes than expected. The population is **not** in equilibrium. Mating may not be random, or heterozygotes may survive less well.
+> Compare expected with real numbers
+If a population is in equilibrium, the genotype frequencies are $p^2$, $2pq$ and $q^2$. If the real numbers are very different, at least one condition is not met.
+= Step 1: count the alleles
+When all three genotypes can be told apart, count the alleles directly:
+$ p = frac{2 × "AA" + "Aa"}{2 × "N"}
+• AA and Aa are the **numbers** of individuals. N is the total number.
+• An AA individual has 2 copies of A. An Aa individual has 1.
+• Each individual has 2 alleles, so there are 2N in total.
+= Step 2: compare
+1. Calculate $p$ and $q$ from the count.
+2. Calculate the expected numbers: $p^2 × N$, $2pq × N$ and $q^2 × N$.
+3. Compare them with the real numbers.
+**Almost equal**: no sign of evolution for this gene.
+**Very different**: the population is not in equilibrium.
+* Worked example: test a population
+Q: In 100 flowers 50 are red (RR), 20 pink (Rr) and 30 white (rr). Is the population in equilibrium? (5)
+1. Count the alleles.
+$ p = frac{2 × 50 + 20}{2 × 100} = 0.6
+$ q = 1 − 0.6 = 0.4
+2. Expected RR:
+$ 0.6^2 × 100 = 36
+3. Expected Rr:
+$ 2 × 0.6 × 0.4 × 100 = 48
+4. Expected rr:
+$ 0.4^2 × 100 = 16
+5. Compare.
+| | RR | Rr | rr
+| Real | 50 | 20 | 30
+| Expected | 36 | 48 | 16
+Answer: no. There are far fewer heterozygotes than expected. Mating may not be random, or heterozygotes may survive less well.
 ! Using $q^2$ too early
-Do not find $q$ from the square root here. That assumes equilibrium, which is what you want to test. **Count the alleles.**
+Do not find $q$ from a square root here. That method assumes equilibrium, which is what you want to test. **Count the alleles.**
 ? 50 animals: 20 AA, 20 Aa, 10 aa. What is $p$?
 # 0.6 ±0.001 :: (2 × 20 + 20) ÷ 100 = 0.6.
 ? In a sample of 200 with $p = 0.5$, how many heterozygotes are expected?
@@ -140,26 +194,28 @@ Do not find $q$ from the square root here. That assumes equilibrium, which is wh
 - All individuals are identical :: Three genotypes are still present.
 
 ## pop-drift | Genetic drift
-> Ten coin tosses
-Toss a coin 1000 times and you get close to half heads. Toss it 10 times and you may well get 8 heads, by pure luck.
-In a **small** population luck can change allele frequencies a lot. This is **genetic drift**.
-= What drift does
-By chance some individuals leave more offspring than others. Alleles can be **lost** or become the only one left, **fixed**, whether or not they are useful.
-In large populations chance evens out.
-@ drift | Simulated populations, no selection. The small ones wander, the large one hardly moves.
+> What genetic drift is
+% Genetic drift: a **random** change in allele frequencies from one generation to the next.
+Which alleles are passed on depends partly on chance. In a **small** population a few chance events change the frequencies a lot. In a large one they have little effect.
+@ drift | Simulated, without selection. Four populations of 10 animals and one of 2000.
+% Lost allele: its frequency has reached 0.
+% Fixed allele: its frequency has reached 1. All other alleles of the gene are lost.
+An allele can be lost or fixed by drift whether it is useful or not.
 = Founder effect
-A **few** individuals start a new population. By chance their alleles do not represent the old gene pool. A rare allele can become common.
-Example: a rare form of dwarfism among the Amish of Pennsylvania, whose community began with about 200 people.
+% Founder effect: a **few** individuals start a new population. By chance their allele frequencies differ from those of the original population.
+Example: a rare form of dwarfism is common among the Amish of Pennsylvania. About 200 people started that community.
 = Bottleneck
-A disaster kills most of a population **at random**. The survivors carry only some of the alleles, and diversity stays low long after numbers recover.
-Example: northern elephant seals, hunted down to about 20 to 30 animals.
-* Worked example
-On a small island an allele with no effect on survival disappears in 40 years. On the mainland its frequency does not change. Explain. (3)
-1. It does not affect survival, so selection is unlikely.
+% Bottleneck: an event kills most of a population **at random**. The survivors have only some of the alleles.
+@ d-bottle |
+Genetic diversity stays low for a long time, even when the number of individuals recovers.
+Example: northern elephant seals were hunted to about 20 to 30 animals.
+* Worked example: drift or selection?
+Q: On a small island an allele with no effect on survival disappears in 40 years. On the mainland its frequency stays the same. Explain. (3)
+1. The allele does not affect survival, so selection is unlikely.
 2. The island population is small, so chance has a strong effect: **genetic drift**.
-3. The mainland population is large, so chance effects even out.
+3. The mainland population is large, so drift is weak.
 ! “The fittest survived the bottleneck”
-In a bottleneck survival is a matter of **luck**. If an allele helps its owner survive, it is selection, not drift.
+In a bottleneck, survival is **random**. If an allele helps its owner to survive, it is selection, not drift.
 ? In which population is drift strongest?
 + 20 birds on an islet :: Each bird is a large part of the gene pool.
 - 20 000 birds on the mainland :: Chance effects even out.
@@ -174,31 +230,36 @@ In a bottleneck survival is a matter of **luck**. If an allele helps its owner s
 - Drift only happens in plants :: It happens in every finite population.
 
 ## pop-small | Small populations and conservation
-> A shrinking toolbox
-With a full toolbox you can fix almost anything. Lose tools one by one and a day comes when the one you need is gone.
-Alleles are a population's tools for the future.
-= The extinction vortex
-1. The population is small.
-2. Drift removes alleles and relatives mate: **inbreeding**.
-3. More individuals are homozygous for harmful recessive alleles.
-4. Fewer survive and breed.
-5. The population gets smaller still.
+> Why small populations are at risk
+% Genetic diversity: the number of different alleles in a population. With high diversity it is more likely that some individuals survive a change, such as a new disease.
+% Inbreeding: mating between relatives. Their offspring are more often homozygous for harmful recessive alleles.
+@ d-vortex |
+% Extinction vortex: a cycle in which a small population loses diversity, produces fewer surviving offspring and becomes even smaller.
 = What helps
-• **Corridors** between habitats bring back gene flow
-• **New animals** from another population add alleles
-• **Breeding plans** pair unrelated animals
-• **Seed and sperm banks** store alleles
-In 1995 eight pumas from Texas were brought to Florida. The inbred local pumas became healthier and more numerous.
-= Two models worth knowing
-**Sex ratio**: if one sex becomes rare, its members have more offspring on average. Parents who produce that sex do better, so the ratio returns to about 1 : 1.
-**Helping sisters**: male bees have only one set of chromosomes, so sisters share on average $frac{3}{4}$ of their alleles. A worker passes on more of her alleles by raising sisters than daughters.
-* Worked example
-Cheetahs have very low genetic diversity. Why does this make a new disease more dangerous for them? (3)
-1. Most cheetahs have the same alleles, including immune genes.
-2. So there is little chance that some carry an allele for resistance.
+| Measure | Effect
+| Corridors between habitats | Gene flow between populations
+| Animals from another population | New alleles
+| Breeding plans | Unrelated animals are paired
+| Seed and sperm banks | Alleles are stored
+In 1995 eight pumas from Texas were brought to Florida. Diversity rose, and the population became healthier and larger.
+= Sex ratio
+1. One sex becomes rare, for example males.
+2. Each male then has more offspring on average than each female.
+3. Parents with alleles for more sons have more grandchildren.
+4. These alleles spread until the ratio is about 1 : 1.
+= Why worker bees help their sisters
+1. A male bee has one set of chromosomes, so all his sperm are identical.
+2. Sisters share all the alleles from the father and half of those from the mother.
+$ frac{1}{2} × 1 + frac{1}{2} × frac{1}{2} = frac{3}{4}
+3. A worker shares only $frac{1}{2}$ of her alleles with a daughter.
+4. So she passes on more of her alleles by raising sisters.
+* Worked example: low diversity
+Q: Cheetahs have very low genetic diversity. Why does this make a new disease more dangerous for them? (3)
+1. Most cheetahs have the same alleles, including those of immune genes.
+2. So it is unlikely that some have an allele for resistance.
 3. One disease could kill a large part of the population.
 ! Counting animals only
-A population can grow back in number and still have **low diversity**. New alleles come only from mutation, which is slow, or from migration.
+A population can grow in number and still have **low diversity**. New alleles come only from mutation, which is slow, or from migration.
 ? Why is inbreeding harmful?
 - It creates new harmful alleles :: Only mutation creates new alleles.
 + It makes harmful recessive alleles more often homozygous :: Relatives are more likely to carry the same hidden allele.

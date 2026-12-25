@@ -1,30 +1,30 @@
 # evo | Evolution and natural selection | Evolution | How populations change and split
 ## evo-variation | Where variation comes from
-> A pack of cards
-Shuffling gives endless new hands from the same 52 cards. To get a card that was never there, someone must draw a new one.
-Meiosis **shuffles**. **Mutation** draws new cards.
-= Only mutation makes new alleles
-A **mutation** is a random change in the base sequence of DNA. It is the only source of **new alleles**.
-It counts for evolution only if it is in a cell that forms gametes.
-= Shuffling
-• **Crossing over**: chromosomes of a pair swap pieces.
-• **Independent assortment**: each pair lines up at random.
-• **Random fertilisation**: any sperm can meet any egg.
-These give new **combinations** of alleles that already exist.
-= How many combinations?
-$ 2^n
-$n$ is the number of chromosome pairs. Humans have 23:
+> Genetic variation
+% Genetic variation: differences between the alleles of individuals in a population.
+% Mutation: a random change in the base sequence of DNA. It is the only source of **new alleles**.
+A mutation matters for evolution only if it is in a cell that forms **gametes** (eggs or sperm), because only then can it be inherited.
+= New combinations of alleles
+Three processes make new **combinations** of alleles that already exist:
+@ d-meiosis |
+% Crossing over: in meiosis the two chromosomes of a pair exchange segments.
+% Independent assortment: in meiosis each chromosome pair is separated at random, independently of the other pairs.
+% Random fertilisation: any sperm can fertilise any egg.
+= Number of combinations
+$ "combinations" = 2^n
+$n$ is the number of chromosome **pairs**. Humans have 23 pairs:
 $ 2^23 ≈ 8.4 × 10^6
+So one person can make about 8.4 million different gametes, without counting crossing over.
 = Two kinds of traits
-**Continuous**, like height: many genes plus the environment. The graph is a bell curve.
-**Discontinuous**, like blood group: one or a few genes. The graph is a bar chart.
-* Worked example
-Compare sexual and asexual reproduction when a new disease appears. (3)
-1. Asexual offspring are genetically identical, whereas sexual offspring vary.
-2. If the disease can kill one clone, it can kill them all.
-3. In a varied population some may be resistant and survive to breed.
+% Continuous variation: a trait with any value in a range, such as height. It depends on many genes and on the environment.
+% Discontinuous variation: a trait with separate groups, such as blood group. It depends on one or a few genes.
+* Worked example: a new disease
+Q: Compare sexual and asexual reproduction when a new disease appears. (3)
+1. Asexual offspring are genetically identical, **whereas** sexual offspring vary.
+2. If the disease can kill one identical individual, it can kill them all.
+3. In a varied population some may have an allele for resistance. They survive and reproduce.
 ! Variation that does not count
-Differences caused only by the **environment**, such as a suntan or trained muscles, are not inherited. Selection cannot act on them across generations.
+Differences caused only by the **environment**, such as a suntan or trained muscles, are not inherited. Natural selection has no lasting effect on them.
 ? What is the only source of new alleles?
 - Crossing over :: It makes new combinations of existing alleles.
 - Random fertilisation :: This also combines existing alleles.
@@ -37,29 +37,32 @@ Differences caused only by the **environment**, such as a suntan or trained musc
 - Leaf length :: It also varies without steps.
 
 ## evo-selection | Natural selection
-> Beetles on a green leaf
-Green and brown beetles live on green leaves. Birds spot the brown ones first. More green beetles live to have young, and the young are green like their parents.
-Nobody decided this. It simply adds up.
-= The chain
-1. There is **variation**, from random mutation.
-2. A **selection pressure** acts, for example a predator.
-3. Those with a helpful allele are more likely to **survive**.
-4. They are more likely to **reproduce** and pass it on.
-5. The allele becomes **more frequent** over many generations.
+> What natural selection is
+% Natural selection: individuals with alleles that suit the environment survive and reproduce more, so these alleles become more frequent.
+@ d-select |
+= The five steps
+1. **Variation**: random mutations have produced different alleles.
+2. **Selection pressure**: a factor in the environment affects survival, such as a predator, a disease or lack of food.
+3. **Survival**: individuals with a helpful allele are more likely to survive.
+4. **Reproduction**: they have more offspring and pass on the allele.
+5. **Frequency**: over many generations the allele becomes more frequent in the population.
+Write all five steps for any example in an exam.
 = Fitness
-In biology **fitness** means success in leaving fertile offspring. A strong animal with no young has a fitness of zero.
+% Fitness: success in producing **fertile offspring**, compared with other individuals. A strong animal without offspring has a fitness of zero.
 = Adaptations
-• **Anatomical**: thick blubber in whales
-• **Physiological**: very concentrated urine in desert rats
-• **Behavioural**: migration, courtship dances
-* Worked example
-Lizards on a cold mountain are darker than those in the valley. Explain. (4)
-1. By random mutation, skin colour **varied**.
-2. Dark skin takes up more heat, so dark lizards were active longer and more likely to **survive** in the cold.
+% Adaptation: an inherited feature that increases survival or reproduction in a particular environment.
+| Kind | Example
+| Anatomical (structure) | Thick fat layer of whales
+| Physiological (function) | Very concentrated urine of desert rats
+| Behavioural | Migration of birds
+* Worked example: dark lizards
+Q: Lizards on a cold mountain are darker than those in the valley. Explain. (4)
+1. Random mutations gave **variation** in skin colour.
+2. Dark skin absorbs more heat. Dark lizards were active for longer and more likely to **survive** the cold.
 3. They **reproduced** more and passed on the allele.
-4. Over many generations its **frequency increased**.
+4. Over many generations the **frequency** of the allele increased.
 ! “They changed because they needed to”
-Mutation is **random** and comes **first**. The environment does not create the allele. It only selects.
+Mutation is **random** and comes **first**. The environment does not cause the helpful allele.
 Never write “in order to survive” or “adapted itself”.
 ? Put natural selection in order.
 ~ Random mutation creates variation
@@ -80,29 +83,51 @@ Never write “in order to survive” or “adapted itself”.
 - All variation is lost :: Variation is what decides who does better.
 - Populations grow for ever :: Limited resources keep them in check.
 
-## evo-types | Three shapes of selection
-> Shoes in a shop
-A shop may sell only middle sizes. Or trends may push all sizes up. Or it may serve children and basketball players, with nothing between.
-Selection can also favour the **middle**, **one end** or **both ends**.
-= Stabilising
-@ stabilising | Dashed: before. Solid: after.
-The **average** does best. The mean stays, the range narrows. Example: human birth weight.
-= Directional
-@ directional | The whole curve shifts.
-**One extreme** does best. The mean moves. Example: antibiotic resistance.
-= Disruptive
-@ disruptive | One peak becomes two.
-**Both extremes** do better than the middle. Example: finches with only small and large seeds to eat.
-= When heterozygotes win
-In regions with malaria, people with **one** sickle cell allele are protected from severe malaria and usually have no illness from it.
-So selection keeps **both** alleles in the population.
-* Worked example
-Wing length of a bird: generation 1 has mean 82 mm and range 70 to 94 mm. Generation 20 has mean 82 mm and range 76 to 88 mm. Which type is this?
-1. The mean has not changed.
-2. The range fell from 24 mm to 12 mm.
-3. Same mean, narrower range: **stabilising** selection.
+## evo-types | Three types of selection
+> How the graph changes
+The graphs show how many individuals have each value of a trait. The dashed line is the population before selection, the solid line after it. Arrows show which individuals survive less.
+% Mean: the average value of the trait.
+% Range: the largest value minus the smallest value.
+= Stabilising selection
+@ stabilising |
+• Average individuals survive best. Both extremes are selected against.
+• The mean **stays the same**. The range becomes **narrower**.
+• Example: human birth weight.
+= Directional selection
+@ directional |
+• **One** extreme survives best.
+• The mean **moves** in one direction.
+• Example: antibiotic resistance.
+= Disruptive selection
+@ disruptive |
+• **Both** extremes survive better than the average.
+• The graph gets **two peaks**.
+• Example: finches where only small and large seeds are available.
+= Heterozygote advantage
+% Heterozygote advantage: heterozygotes survive better than both homozygotes.
+Example: the sickle cell allele Hbˢ in regions with malaria.
+| Genotype | Effect
+| Hbᴬ Hbᴬ | No protection from severe malaria
+| Hbᴬ Hbˢ | Protected, usually no illness
+| Hbˢ Hbˢ | Sickle cell anaemia
+Heterozygotes survive best and pass on both alleles, so **both** alleles stay in the population.
+* Worked example: name the type
+Q: Wing length of a bird. Generation 1: mean 82 mm, range 70 to 94 mm. Generation 20: mean 82 mm, range 76 to 88 mm. Which type of selection is this? (3)
+1. Compare the means: 82 mm and 82 mm, no change.
+2. Compare the ranges.
+$ 94 − 70 = 24
+$ 88 − 76 = 12
+3. The mean is the same and the range is half as wide.
+Answer: stabilising selection.
+* Worked example: why the allele stays
+src: Bac 2023, section 1 (extension of question g)
+Q: Where malaria is common, 16 % of babies in one population have sickle cell anaemia. The allele has a frequency of 0.4. Why is it not removed? (4)
+1. Malaria is a strong selection pressure in this region.
+2. Hbᴬ Hbᴬ people die more often of malaria. Hbˢ Hbˢ people die more often of sickle cell anaemia.
+3. Heterozygotes are protected from malaria and usually have no symptoms, so they survive and reproduce best.
+4. They pass Hbˢ to half of their gametes, so the allele stays frequent.
 ! Naming without evidence
-Do not just write “directional”. Quote the **mean and range** before and after, with units, and then name the type.
+Do not only write “directional”. Quote the **mean and range** before and after, with units, and then name the type.
 ? The mean beak depth of finches rises from 9.4 to 10.1 mm after a drought. Which type is this?
 - Stabilising :: The mean would stay the same.
 + Directional :: The mean has shifted one way.
@@ -117,29 +142,48 @@ Do not just write “directional”. Quote the **mean and range** before and aft
 - It is dominant :: Being dominant does not make an allele common.
 
 ## evo-cases | Selection you can watch
-> Weeding with a weak spray
-Spray a garden with weak weedkiller. Most weeds die, a few tough ones live. Next year the garden is full of tough weeds.
-= Antibiotic resistance
+> Antibiotic resistance
+% Antibiotic: a substance that kills bacteria or stops their growth.
+% Resistance: the ability of bacteria to survive an antibiotic.
+@ d-resist |
 1. A random mutation makes a few bacteria resistant, **before** the antibiotic is used.
-2. The antibiotic kills the others.
+2. The antibiotic kills the others. It is the **selection pressure**.
 3. Resistant bacteria survive and divide, with less competition.
-4. Soon most of the population is resistant.
-Bacteria can also pass resistance genes to each other on small rings of DNA, **plasmids**.
-= Why finish the course?
-A dose that is too low or too short leaves **partly** resistant bacteria alive. They multiply, and further mutations can make them fully resistant.
+4. They pass on the allele. After some time most bacteria are resistant.
+% Plasmid: a small ring of DNA in bacteria. Bacteria can pass resistance genes to each other on plasmids.
+= Dose and duration
+@ d-dose | Simulated data. The curves cross at 3 units.
+A dose that is too low, or a course that is too short, leaves **partly** resistant bacteria alive. They multiply, and new mutations can make them fully resistant.
 = The peppered moth
-Pale moths were hidden on pale, lichen-covered trees. Soot from factories darkened the trees, and birds then ate more pale moths. By 1895 about 98 % of moths near Manchester were dark.
-When the air became cleaner, pale moths became common again.
+1. Before the factories, tree bark was pale. Birds ate more of the dark moths.
+2. Soot made the bark dark. Now birds ate more of the **pale** moths.
+3. By 1895 about 98 % of the moths near Manchester were dark.
+4. When the air became cleaner, pale moths became common again.
 = Darwin's finches
-One finch species reached the Galápagos islands. On each island other foods favoured other beaks. Many species came from one: **adaptive radiation**.
-* Worked example
-A farm uses the same antibiotic for years and it stops working. Explain. (4)
+1. One finch species reached the Galápagos islands.
+2. Each island had different food, so different beaks were selected.
+3. Over time many species formed from one.
+% Adaptive radiation: many species with different adaptations develop from one ancestor.
+* Worked example: resistant bacteria
+src: Bac 2025, section 1, question f
+Q: A farm uses the same antibiotic for years and it stops working. Explain the role of the antibiotic. (4)
 1. Some bacteria already had a resistance allele from a random mutation.
-2. The antibiotic was a **selection pressure**: it killed the others.
-3. The resistant ones survived, divided and passed on the allele.
-4. Its frequency rose until most bacteria were resistant.
+2. The antibiotic was a **selection pressure**: it killed the non-resistant bacteria.
+3. The resistant bacteria survived, divided and passed on the allele.
+4. The frequency of the allele rose until most bacteria were resistant.
+* Worked example: describe a graph
+src: Bac 2025, section 1, question g
+Q: Describe the dose graph above. (3)
+1. Without antibiotic, non-resistant bacteria grow faster (100 against 80 % of the maximum).
+2. Both growth rates fall as the dose rises. The non-resistant line falls faster, and the lines cross at 3 units.
+3. Non-resistant bacteria stop growing at 5 units, partly resistant bacteria at 9 units.
+* Worked example: the recommended dose
+src: Bac 2025, section 1, question h
+Q: Use the graph to explain why the full dose must be taken. (2)
+1. Between 3 and 9 units, partly resistant bacteria grow faster than the others, so a low dose selects them.
+2. At more than 9 units neither type grows, so no resistant bacteria are left to multiply.
 ! “The bacteria became immune”
-Bacteria become **resistant**. Immunity belongs to organisms with an immune system. And the antibiotic does not **cause** the mutation.
+Bacteria become **resistant**. Immunity belongs to organisms with an immune system. The antibiotic does not **cause** the mutation.
 ? Where does resistance come from?
 - The antibiotic causes a helpful mutation :: Mutations are random. The antibiotic only selects.
 + A random mutation that was already there :: The antibiotic lets those bacteria take over.
@@ -154,25 +198,30 @@ Bacteria become **resistant**. Immunity belongs to organisms with an immune syst
 - They have no DNA repair at all :: They do repair DNA, though not perfectly.
 
 ## evo-species | What is a species?
-> Drawing a line in a rainbow
-Everyone can point to red and orange. Nobody can show the exact line between them. Species are a bit like that: useful, but sometimes blurred.
-= The usual definition
-A **species** is a group of similar organisms that can breed together and have **fertile** offspring.
-A horse and a donkey can have a mule, but the mule is **sterile**. So they are two species.
-= Four ways to decide
-| Based on | Strong because | Weak because
+> The usual definition
+% Species: a group of similar organisms that can breed together and have **fertile** offspring.
+% Fertile: able to have offspring. **Sterile** means not able to have offspring.
+Example: a horse and a donkey can have a mule, but the mule is sterile. So horses and donkeys are two species.
+= Four ways to define a species
+| Based on | Advantage | Limit
 | Breeding | Shows gene flow | Not for bacteria or fossils
-| Appearance | Quick, works for fossils | Unrelated species can look alike
-| DNA | Works for all living things | No agreed cut-off
-| Niche | Links to environment | Niches can overlap
-= Names
-*Homo sapiens*: the genus with a capital letter, the species without. Both in italics, or underlined by hand.
-* Worked example
-Why is the mule sterile? (2)
-1. A horse has 64 chromosomes and a donkey 62, so the mule has 63.
-2. They cannot pair up properly in meiosis, so no working gametes form.
+| Appear­ance | Quick, works for fossils | Unrelated species can look alike
+| DNA | Works for all living things | No agreed limit value
+| Niche | Includes the environ­ment | Niches can overlap
+% Niche: the way in which a species lives, for example its food, place and time of activity.
+= Scientific names
+*Homo sapiens*:
+• *Homo* is the **genus**, with a capital letter.
+• *sapiens* is the **species**, with a small letter.
+• Both are in italics, or underlined by hand.
+* Worked example: the mule
+Q: A horse has 64 chromosomes and a donkey 62. Why is the mule sterile? (3)
+1. The mule gets half of each parent's chromosomes.
+$ frac{64}{2} + frac{62}{2} = 63
+2. With 63 chromosomes from two species, they cannot all form pairs in meiosis.
+3. So no working gametes are formed.
 ! Leaving out one word
-“They cannot breed” is wrong for horses and donkeys. The key word is **fertile** offspring.
+“They cannot breed” is wrong for horses and donkeys. The important word is **fertile** offspring.
 ? Two kinds of bird mate in a zoo and have healthy but sterile chicks. Are they one species?
 - Yes, because they can mate :: Mating is not enough.
 + No, the offspring are not fertile :: Gene flow between the groups stops there.
@@ -187,31 +236,36 @@ Why is the mule sterile? (2)
 + Panthera leo :: Genus with a capital, species without. It should also be in italics.
 
 ## evo-speciation | How new species form
-> Two villages, one valley
-A flood splits a valley. Two villages lose contact. After a thousand years their dialects are so different that they no longer understand each other.
-Swap dialects for alleles and you have **speciation**.
-= Allopatric: different places
-1. A **barrier** splits a population: sea, mountain, river.
-2. There is **no gene flow** between the halves.
-3. Each side has its own mutations, selection pressures and drift.
-4. Allele frequencies move apart.
-5. In the end they cannot have fertile offspring together: **two species**.
-= Sympatric: same place
-No barrier is needed.
-• **Polyploidy** in plants: an error in meiosis doubles the chromosomes. The new plant cannot breed with its parents.
-• **Different habits**: insects of one species start to feed and mate on another plant.
+> What speciation is
+% Speciation: the formation of a new species. It happens when two groups can no longer have fertile offspring together.
+% Gene flow: the exchange of alleles between populations by breeding.
+@ d-allo | Allopatric speciation.
+= Allopatric speciation
+% Allopatric: in different places, separated by a barrier.
+1. A **barrier** divides a population: sea, mountain or river.
+2. There is **no gene flow** between the two groups.
+3. Each group has its own mutations, selection pressures and genetic drift.
+4. The allele frequencies become more and more different.
+5. The groups can no longer have fertile offspring together: **two species**.
+= Sympatric speciation
+% Sympatric: in the same place, without a barrier.
+• **Polyploidy** in plants: an error in meiosis doubles the number of chromosomes. The new plant cannot have fertile offspring with its parent species.
+• **Different behaviour**: some insects start to feed and mate on another kind of plant.
 = What keeps species apart
-**Before fertilisation**: different places, seasons, songs or body shapes, or sperm and egg that do not match.
-**After fertilisation**: the young die early or are sterile.
+| Before fertilisation | After fertilisation
+| Different place | Embryo dies
+| Different breeding season | Offspring die young
+| Different song or behaviour | Offspring are sterile
+| Sperm and egg do not match |
 = Patterns
-**Divergent**: one ancestor, many forms, like the finches.
-**Convergent**: unrelated species grow alike in similar conditions, like sharks and dolphins.
-* Worked example
-A new lake splits a snail population. After 100 000 years the lake dries up and the snails meet but do not produce fertile young. Name and explain. (4)
-1. **Allopatric** speciation, by geographical isolation.
+% Divergent evolution: one ancestor gives several different forms, like the finches.
+% Convergent evolution: unrelated species develop similar features in similar environments, like sharks and dolphins.
+* Worked example: snails and a lake
+Q: A new lake divides a snail population. After 100 000 years the lake dries up. The snails meet but do not produce fertile offspring. Name and explain the process. (4)
+1. It is **allopatric** speciation, by geographical isolation.
 2. The lake stopped gene flow.
 3. Different mutations, selection and drift changed the two gene pools.
-4. The snails became reproductively isolated: two species.
+4. The groups are now reproductively isolated: two species.
 ! Two kinds of isolation
 **Geographical** isolation is a physical barrier. **Reproductive** isolation means no fertile offspring. The first can lead to the second, but it is not the same.
 ? Put allopatric speciation in order.
@@ -230,19 +284,19 @@ A new lake splits a snail population. After 100 000 years the lake dries up and 
 - A mountain :: They live in the same pond.
 
 ## evo-evidence | Evidence for evolution
-> Family likeness
-You can see that two people are related from their faces, old photographs or a DNA test. Each clue is stronger when the others agree.
-= The clues
-• **Fossils**: older layers hold simpler forms. *Archaeopteryx* has both reptile and bird features.
-• **Anatomy**: the same bones in an arm, a wing and a flipper.
-• **DNA and proteins**: fewer differences mean a more recent shared ancestor.
-• **The genetic code**: shared by nearly all life.
-• **Geography**: island species look like those on the nearest mainland.
-• **Direct observation**: antibiotic resistance.
-= Same origin or same job?
-**Homologous** structures share an **origin**: a human arm and a bat's wing.
-**Analogous** structures share a **function** only: a bird's wing and a butterfly's wing.
-= A very long story
+> Six kinds of evidence
+| Evidence | What it shows
+| Fossils | Older layers contain simpler forms. *Archaeo­pteryx* has reptile and bird features.
+| Anatomy | An arm, a wing and a flipper have the same bones
+| DNA and proteins | Fewer differences mean a more recent common ancestor
+| Genetic code | Shared by almost all life
+| Geography | Island species resemble those of the nearest mainland
+| Observation | Antibiotic resistance develops today
+= Homologous and analogous
+@ d-limbs | Same colours show the same bones.
+% Homologous structures: they have the same **origin** in a common ancestor, but can have different functions. Example: human arm and bat wing.
+% Analogous structures: they have the same **function** but a different origin. Example: bird wing and butterfly wing.
+= Dates
 | When | What
 | 4.6 billion years ago | Earth forms
 | about 3.5 to 3.8 billion | First bacteria
@@ -250,12 +304,19 @@ You can see that two people are related from their faces, old photographs or a D
 | 540 million | Most animal groups appear
 | 66 million | Dinosaurs die out, except birds
 | 0.3 million | *Homo sapiens*
-* Worked example
-A protein differs by 1 amino acid between species A and B, and by 12 between A and C. What does this show? (2)
-1. A and B have fewer differences, so they share a more **recent** common ancestor.
-2. C split off earlier, so more mutations have built up.
+* Worked example: protein differences
+Q: A protein differs by 1 amino acid between species A and B, and by 12 between A and C. What does this show? (2)
+1. A and B have fewer differences, so they have a more **recent** common ancestor.
+2. C separated earlier, so more mutations have accumulated.
+* Worked example: warmer lakes
+src: Bac 2026, section 2, question d
+Q: An alga grows best at 18 °C and stops at 27 °C. A cyanobacterium grows best at 29 °C. Predict what happens as a lake warms from 18 to 26 °C. (4)
+1. Both live in the lake and compete for light and nutrients.
+2. At 26 °C the alga hardly grows, while the cyanobacterium is close to its optimum.
+3. The cyanobacterium has a selective advantage and becomes more common.
+4. The alga becomes rarer or disappears, unless some individuals have alleles for heat tolerance and are selected. Diversity falls.
 ! “Humans evolved from chimpanzees”
-Humans and chimpanzees share a **common ancestor** that lived about 6 to 7 million years ago. Neither is the ancestor of the other.
+Humans and chimpanzees have a **common ancestor** that lived about 6 to 7 million years ago. Neither is the ancestor of the other.
 ? The wing of a bat and the arm of a human are what?
 + Homologous :: The same bones, inherited from a shared ancestor, with different jobs.
 - Analogous :: That needs a different origin.
@@ -270,29 +331,32 @@ Humans and chimpanzees share a **common ancestor** that lived about 6 to 7 milli
 - All species have the same DNA :: Then nothing could be compared.
 
 ## evo-trees | Reading family trees
-> A family tree on its side
-You and your sister share parents. You and your cousin share grandparents, one step further back. Species trees work the same way.
-= Parts of a tree
-@ cladogram | Each mark shows where a new feature appeared.
-• **Node**: a shared ancestor
-• **Clade**: an ancestor and **all** its descendants
-• **Outgroup**: a more distant relative used for comparison
-= How to read closeness
-Find the **most recent shared node**. The later it is, the closer the two species.
-How near the names stand on the page means nothing. Branches can turn around a node.
+> What a cladogram is
+% Cladogram: a branching diagram that shows how species are related by common ancestors.
+@ cladogram | Each red mark shows where a new feature appeared.
+% Node: a point where a line divides. It is a common ancestor.
+% Clade: an ancestor and **all** its descendants.
+% Outgroup: a more distant species, used for comparison. Here it is the lamprey.
+= Who is more closely related?
+1. Find the two species at the tips.
+2. Follow both lines back to the node where they meet.
+3. The more **recent** this node, the closer the relationship.
+The order of the names on the page does not matter. The branches at a node can be exchanged without changing the tree.
 = How to build one
-Count which features the species **share**, or how many differences there are in their DNA. The pair with the fewest differences is joined first.
-The simplest tree, with the fewest changes, is preferred.
+1. Count the differences in DNA or protein between each pair of species.
+2. Join the pair with the **fewest** differences first.
+3. Join the next species further back.
+If several trees are possible, the one with the fewest changes is preferred.
 = Three domains
-Comparing ribosomal RNA showed three great groups: **Bacteria**, **Archaea** and **Eukarya**.
-Archaea look like bacteria, but some of their genes are closer to ours.
-* Worked example
-Differences in a protein: A–B 3, A–C 10, B–C 11. Build the tree.
-1. A and B differ least, so they are sisters.
-2. C joins further back.
-Tree: ((A, B), C).
+Comparison of ribosomal RNA showed three large groups: **Bacteria**, **Archaea** and **Eukarya**.
+Archaea look similar to bacteria, but some of their genes are more similar to those of eukaryotes.
+* Worked example: build a tree
+Q: Differences in a protein: A–B 3, A–C 10, B–C 11. Build the tree. (2)
+@ d-tree |
+1. A and B have the fewest differences (3), so they share the most recent node.
+2. C has 10 and 11 differences, so it joins at an older node.
 ! Reading the tips
-In the figure, the frog's name stands next to the shark's. But the frog is closer to the **mouse**, because their shared node is more recent.
+In the figure of five animals, the frog is next to the shark. But the frog is more closely related to the **mouse**, because their common node is more recent.
 ? In the figure, which animal is the closest relative of the mouse?
 - Lamprey :: It split off first.
 - Frog :: Its shared node with the mouse is older than the lizard's.

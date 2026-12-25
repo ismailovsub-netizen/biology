@@ -43,7 +43,7 @@ def inline(s):
     out = []
     for k, part in enumerate(re.split(r'\$([^$]+)\$', s)):
         if k % 2: out.append(mathml(part)); continue
-        part = html.escape(part, quote=False)
+        part = re.sub(r'\b([BT])-(?=cells?\b|\s)', '\\1\u2011', html.escape(part, quote=False))   # no line break inside T-cell
         part = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', part)
         part = re.sub(r'\*(.+?)\*', r'<i>\1</i>', part)
         out.append(re.sub(r'\b([A-Z])_([a-z0-9])\b', r'\1<sub>\2</sub>', part))
@@ -69,12 +69,12 @@ def body(lines):
                 out.append('<tr>' + ''.join(f'<{tag}>{inline(c.strip())}</{tag}>' for c in l[1:].split('|')) + '</tr>')
         else:
             to(None)
-            if l.startswith('$ '): out.append(f'<div class="formula{" long" if re.search(chr(34) + "[^" + chr(34) + "]{12,}" + chr(34), l) else ""}">{mathml(l[2:], True)}</div>')
+            if l.startswith('$ '): out.append(f'<div class="formula{" long" if "frac" in l and re.search(chr(34) + "[^" + chr(34) + "]{12,}" + chr(34), l) else ""}">{mathml(l[2:], True)}</div>')
             elif l.startswith('@ '): n, _, c = l[2:].partition(' |'); out.append(figure(n.strip(), inline(c.strip())))
             elif l.startswith('% '): t, d = l[2:].split(': ', 1); d = re.sub(r'^\W*[a-z]', lambda m: m[0].upper(), d); out.append(f'<div class="def"><b>{inline(t)}</b><p>{inline(d)}</p></div>')
             elif l.startswith('Q: '): out.append(f'<div class="task">{inline(l[3:])}</div>')
             elif l.startswith('src: '): out.append(f'<p class="note">Based on {inline(l[5:])}, with new wording and data.</p>')
-            elif l.startswith('Answer: '): out.append(f'<p class="ans"><b>Answer</b> {inline(l[8:])}</p>')
+            elif l.startswith('Answer: '): out.append(f'<p class="ans"><b>Answer</b> {inline(l[8:9].upper() + l[9:])}</p>')
             else: out.append(f'<p>{inline(l)}</p>')
     to(None)
     return ''.join(out)

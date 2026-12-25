@@ -2,7 +2,7 @@
 import math, random
 
 def t(x, y, s, size=12, a='start', w=400, c='--label'):
-    return f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" text-anchor="{a}" font-weight="{w}" style="fill:var({c})">{s}</text>'
+    return f'<text x="{x:.1f}" y="{y:.1f}" font-size="{round(size * 1.2, 1)}" text-anchor="{a}" font-weight="{w}" style="fill:var({c})">{s}</text>'
 def ln(x1, y1, x2, y2, c='--label-2', w=1.5, d='', arrow=False):
     head = ''
     if arrow:
@@ -19,7 +19,7 @@ def svg(h, body, label): return f'<svg viewBox="0 0 340 {h}" role="img" aria-lab
 
 def chart(label, x, y, xl, yl, series, h=235, extra=None, pre=None, log=False, xt=None, yt=None, fy=str):
     """x, y: (min, max, step). series: (name, colour, dash, points, label position in data units, anchor)."""
-    L, R, T, B = 40, 324, 26, h - 40
+    L, R, T, B = 42, 324, 28, h - 46
     X = lambda v: L + (v - x[0]) / (x[1] - x[0]) * (R - L)
     ly = math.log10 if log else (lambda v: v)
     Y = lambda v: B - (ly(v) - ly(y[0])) / (ly(y[1]) - ly(y[0])) * (B - T)
@@ -27,7 +27,7 @@ def chart(label, x, y, xl, yl, series, h=235, extra=None, pre=None, log=False, x
     g = ''
     for v in yt or rng(y):
         g += ln(L, Y(v), R, Y(v), '--label-2' if v == 0 or v == y[0] else '--sep', 1) + t(L - 6, Y(v) + 4, fy(round(v, 2)).replace('-', '−'), 12, 'end', c='--label-2')
-    for v in xt or rng(x): g += t(X(v), B + 16, str(round(v, 2)), 12, 'middle', c='--label-2')
+    for v in rng(x) if xt is None else xt: g += t(X(v), B + 18, str(round(v, 2)), 12, 'middle', c='--label-2')
     g += t(4, 13, yl, 12, w=600) + t(R, h - 5, xl, 12, 'end', 600)
     if pre: g += pre(X, Y)
     for name, c, dash, pts, pos, a in series:
@@ -57,9 +57,9 @@ F['pulse'] = chart('Labelled protein in the RER, Golgi and vesicles over 90 minu
     ('Vesicles', '--s3', '2 5', list(zip(ts, [5, 10, 20, 40, 67, 83, 88])), (88, 92), 'end')])
 prof = []
 for i in range(3): prof += [(i * 3, 95), (i * 3 + 1, 95), (i * 3 + 1, 55), (i * 3 + 2, 55), (i * 3 + 2, 72), (i * 3 + 3, 72)]
-F['pcrtemp'] = chart('Temperature during three PCR cycles: 95, 55 and 72 degrees', (0, 9, 3), (40, 100, 20), 'time', 'temperature (°C)', [('', '--s2', '', prof, None, '')], h=205, xt=[-99],
+F['pcrtemp'] = chart('Temperature during three PCR cycles: 95, 55 and 72 degrees', (0, 9, 3), (40, 100, 20), 'time', 'temperature (°C)', [('', '--s2', '', prof, None, '')], h=205, xt=[],
     extra=lambda X, Y: ''.join(t(X(i * 3 + 1.5), 200 - 24, f'cycle {i + 1}', 12, 'middle', c='--label-2') + (ln(X(i * 3 + 3), 26, X(i * 3 + 3), 165, '--sep', 1, '3 3') if i < 2 else '') for i in range(3))
-    + t(X(.5), Y(95) - 6, '95', 12, 'middle', 700) + t(X(1.5), Y(55) + 15, '55', 12, 'middle', 700) + t(X(2.5), Y(72) - 6, '72', 12, 'middle', 700)).replace('<text x="-9620.0"', '<text x="-999"')
+    + t(X(.5), Y(95) - 6, '95', 12, 'middle', 700) + t(X(1.5), Y(55) + 15, '55', 12, 'middle', 700) + t(X(2.5), Y(72) - 6, '72', 12, 'middle', 700))
 lg = lambda m: lambda c: 100 / (1 + math.exp(-(c - m) / 1.5))
 F['ct'] = chart('Real-time PCR curves of samples A and B crossing a threshold at cycles 19 and 25', (0, 40, 5), (0, 100, 25), 'PCR cycle', 'fluorescence (% of maximum)', [('A', '--s1', '', span(lg(22), 0, 40), (19.5, 65), 'end'), ('B', '--s2', '7 5', span(lg(28), 0, 40), (30.5, 60), 'start')],
     extra=lambda X, Y: ln(X(0), Y(10), X(40), Y(10), '--label', 1.2, '3 4') + t(X(1), Y(13), 'threshold', c='--label') + dot(X(18.7), Y(10)) + dot(X(24.7), Y(10), '--s2') + t(X(17.8), Y(24), 'Ct 19', 12.5, 'end', 700, '--s1') + t(X(27), Y(15), 'Ct 25', 12.5, 'start', 700, '--s2'))
@@ -79,7 +79,7 @@ def drift(n):
     for g in range(1, 41):
         p = sum(random.random() < p for _ in range(2 * n)) / (2 * n); out.append((g, p))
     return out
-F['drift'] = chart('Allele frequency over 40 generations in small and large simulated populations', (0, 40, 10), (0, 1, .25), 'generations', 'frequency of one allele', [('', '--s2', '', drift(10), None, '') for _ in range(4)] + [('', '--s1', '', drift(2000), None, '')],
+F['drift'] = chart('Allele frequency over 40 generations in small and large simulated populations', (0, 40, 10), (0, 1, .25), 'generations', 'allele frequency', [('', '--s2', '', drift(10), None, '') for _ in range(4)] + [('', '--s1', '', drift(2000), None, '')],
     extra=lambda X, Y: ln(150, 9, 168, 9, '--s2', 3) + t(172, 13, '10 animals', 12) + ln(244, 9, 262, 9, '--s1', 3) + t(266, 13, '2000', 12))
 
 # the Calvin cycle as three boxes
@@ -161,7 +161,7 @@ def codons():
             g += box(x + 1, y + 1, 78, 74, '--fill', r=6)
             for k, c in enumerate(B3):
                 n = N3[AA[i * 16 + j * 4 + k]]; hot = n in ('Stop', 'Met')
-                g += t(x + 7, y + 18 + k * 17, a + b + c, 12.5, w=600, c='--label-2') + t(x + 73, y + 18 + k * 17, n, 12.5, 'end', 700, '--bad' if n == 'Stop' else '--ok' if hot else '--label')
+                g += t(x + 7, y + 18 + k * 17, a + b + c, 10.8, w=600, c='--label-2') + t(x + 73, y + 18 + k * 17, n, 11.8, 'end', 700, '--bad' if n == 'Stop' else '--ok' if hot else '--label')
     return svg(326, g, 'Table of the genetic code: mRNA codons and their amino acids')
 F['codons'] = codons()
 
@@ -173,7 +173,7 @@ xs = [0, 2.5, 5, 7.5, 10, 12.5, 15, 17.5, 20]
 F['m-dcpip'] = chart('Absorbance of DCPIP over 20 minutes in light', (0, 20, 5), (0, 1, .25), 'time in light (min)', 'absorbance of DCPIP', [
     ('S + atrazine', '--s2', '', list(zip(xs, [1, .99, .99, .98, .98, .97, .97, .97, .96])), (20, .88), 'end'),
     ('', '--s1', '7 5', list(zip(xs, [1, .81, .66, .54, .45, .38, .33, .29, .27])), None, ''),
-    ('R, with (dashed) or without', '--s1', '', list(zip(xs, [1, .80, .64, .52, .43, .36, .31, .27, .25])), (20, .57), 'end'),
+    ('R, with or without', '--s1', '', list(zip(xs, [1, .80, .64, .52, .43, .36, .31, .27, .25])), (20, .62), 'end'),
     ('S, no atrazine', '--s3', '', list(zip(xs, [1, .74, .55, .41, .31, .24, .19, .16, .14])), (8, .12), 'end')], h=250)
 F['m-resist'] = chart('Percentage of resistant plants over 16 years', (0, 16, 2), (0, 100, 25), 'years since atrazine was first used', 'resistant plants (%)', [('', '--s2', '', [(0, .01), (2, .05), (4, .6), (6, 7), (8, 42), (10, 90), (12, 74), (14, 52), (16, 35)], None, '')],
     pre=lambda X, Y: box(X(0), 26, round(X(10) - X(0), 1), 169, '--fill', r=0, o=.6) + t(X(5), 42, 'sprayed every year', 12, 'middle', 600))
@@ -194,8 +194,8 @@ def thyl():
     g += f'<circle cx="104" cy="127" r="14" fill="var(--cell)" stroke="var(--label-2)" stroke-width="2"/>' + t(104, 131, 'PQ', 12, 'middle', 700)
     g += ln(74, 127, 88, 127, '--s2', 3, arrow=True) + ln(118, 127, 132, 127, '--s2', 3, arrow=True) + ln(192, 127, 212, 127, '--s2', 3, arrow=True)
     g += f'<circle cx="80" cy="100" r="9" fill="var(--bad)"/>' + ln(80, 90, 92, 46, '--bad', 1.5) + t(60, 40, 'atrazine blocks here', 12.5, w=700, c='--bad')
-    g += t(41, 66, 'light ↓', 12, 'middle') + t(205, 80, 'light ↓', 12, 'middle')
+    g += t(41, 66, 'light ↓', 12, 'middle') + t(238, 80, 'light', 11, 'end')
     g += t(158, 80, 'H⁺ ↓', 12.5, 'middle', 700, '--s1') + t(163, 182, '↓ many H⁺', 12.5, 'middle', 700, '--s1') + t(311, 182, 'H⁺ ↑', 12.5, 'middle', 700, '--s1')
-    g += t(4, 186, 'H₂O → O₂ + H⁺', 12) + t(336, 60, 'ADP + Pᵢ → ATP', 12, 'end') + ln(240, 86, 240, 32, '--s2', 2, arrow=True) + t(336, 24, 'NADP⁺ → NADPH', 12, 'end')
+    g += t(4, 186, 'H₂O → O₂ + H⁺', 12) + t(338, 60, 'makes ATP', 12, 'end') + ln(240, 86, 240, 32, '--s2', 2, arrow=True) + t(336, 24, 'NADP⁺ → NADPH', 12, 'end')
     return svg(246, g + t(336, 214, 'orange arrows: path of the electrons', 12, 'end', c='--label-2'), 'Thylakoid membrane: atrazine blocks electron flow from photosystem II to plastoquinone')
 F['m-thylakoid'] = thyl()

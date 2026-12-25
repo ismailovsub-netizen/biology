@@ -1,30 +1,44 @@
 # mol | Molecular techniques | Techniques | PCR, electrophoresis and ELISA
 ## mol-pcr | PCR: copying DNA
-> A photocopier for one page
-You have one tiny scrap of a huge book and need a million copies of a single page. PCR is the photocopier. Two bookmarks tell it which page.
+> What PCR does
+% PCR (polymerase chain reaction): a method that makes millions of copies of one chosen DNA sequence from a very small sample.
+@ d-pcr | One cycle. The number of molecules doubles.
 = What goes in
-• **Template DNA** with the target sequence
-• **Two primers**: short DNA strands that mark both ends of the target
-• **Free nucleotides**
-• **Taq polymerase**, from a bacterium of hot springs
-• **Buffer** with Mg²⁺
+• **Template DNA** with the target sequence.
+• **Two primers**: short single DNA strands. Each pairs with one end of the target.
+• **Free nucleotides**: the building units of the new strands.
+• **Taq polymerase**: the enzyme that builds DNA.
+• **Buffer** with Mg²⁺: keeps the pH right and lets the enzyme work.
+% Taq polymerase: a DNA polymerase from a bacterium of hot springs. It is not denatured at 95 °C.
 = One cycle, three temperatures
-1. **95 °C, denaturation**: hydrogen bonds break and the strands separate.
-2. **50 to 65 °C, annealing**: primers bind the 3' end of each strand.
-3. **72 °C, extension**: Taq polymerase adds nucleotides and builds new strands 5' to 3'.
-@ pcrtemp | Three cycles. Each one doubles the DNA.
-= Doubling
+1. **Denaturation, 95 °C**: the hydrogen bonds between the bases break. The strands separate.
+2. **Annealing, 50 to 65 °C**: a primer pairs with the 3' end of the target on each strand.
+3. **Extension, 72 °C**: Taq polymerase adds nucleotides to each primer, 5' to 3'.
+@ pcrtemp | Three cycles.
+= Number of copies
 $ N = N_0 × 2^n
-$N_0$ is the starting number of molecules and $n$ the number of cycles.
-After 30 cycles, one molecule gives about a billion. In practice copying then slows, because primers and nucleotides run out.
-* Worked example
-A sample holds 5 target molecules. How many are there after 20 cycles?
+• $N_0$ is the number of molecules at the start.
+• $n$ is the number of cycles.
+• $N$ is the number of molecules at the end.
+After 30 cycles, 1 molecule gives about $10^9$. In practice there are fewer, because primers and nucleotides run out.
+* Worked example: number of copies
+Q: A sample holds 5 target molecules. How many are there after 20 cycles? (2)
+1. Write the formula and substitute.
 $ N = 5 × 2^20
+2. Calculate.
 $ N = 5 × 1 048 576 ≈ 5.2 × 10^6
-Answer: about 5.2 million copies.
+Answer: about 5.2 million molecules.
+* Worked example: the parts of PCR
+Q: Explain why (a) human DNA polymerase cannot be used in PCR and (b) two different primers are needed. (4)
+**(a)**
+1. Each cycle heats the mixture to 95 °C.
+2. A human enzyme works at about 37 °C. At 95 °C it is denatured and its active site changes shape.
+**(b)**
+1. DNA polymerase can only add nucleotides to an existing 3' end, so each new strand needs a primer.
+2. The two strands are antiparallel and have different sequences, so each needs its own primer.
 ! “Taq likes heat”
-Say why it matters: Taq polymerase is **not denatured at 95 °C**, so it survives every cycle.
-And write “**hydrogen bonds** between the bases break”, not just “the bonds break”.
+Write that Taq polymerase is **not denatured at 95 °C**, so it works in every cycle.
+Write “**hydrogen bonds** between the bases break”, not just “the bonds break”.
 ? Put one PCR cycle in order.
 ~ The strands separate at 95 °C
 ~ Primers bind as the mixture cools
@@ -40,26 +54,35 @@ And write “**hydrogen bonds** between the bases break”, not just “the bond
 + To show that the reagents are not contaminated :: Any product in that tube means stray DNA was copied.
 - To make the reaction faster :: It has no effect on the other tubes.
 - To provide extra primers :: Every tube already has its own.
+? A sample has 3 DNA molecules. How many are there after 8 cycles?
+# 768 ±0 :: 3 × 2 to the power 8 = 3 × 256 = 768.
 
 ## mol-rt | RT-PCR and viral load
-> Translating before copying
-A photocopier for English books cannot copy one in Greek. So you translate it first, then copy.
-PCR copies DNA. Many viruses have **RNA**, so the RNA is first turned into DNA.
-= Reverse transcription
-The enzyme **reverse transcriptase** builds complementary DNA, or **cDNA**, from RNA. The cDNA is then copied by normal PCR.
-Uses: finding RNA viruses such as SARS-CoV-2, and measuring how much mRNA a gene makes.
-= Watching it happen
-In **real-time PCR** a dye glows as DNA builds up. The machine measures it every cycle.
-The **Ct value** is the cycle at which the glow crosses a set threshold. More template at the start means an earlier crossing: a **lower Ct**.
-@ ct | Simulated curves. Sample A crosses first, so it started with more template.
-* Worked example
-Sample A has Ct 19 and sample B has Ct 25. How much more template did A have?
-1. The difference is 6 cycles.
-2. Each cycle doubles the DNA.
+> Why RNA needs an extra step
+Taq polymerase copies DNA, not RNA. To detect an **RNA** virus or an mRNA, the RNA is first copied into DNA.
+@ d-rt |
+% Reverse transcriptase: an enzyme that builds DNA from an RNA template.
+% cDNA (complementary DNA): the DNA that reverse transcriptase makes.
+% RT-PCR: reverse transcription followed by PCR.
+RT-PCR detects RNA viruses such as SARS-CoV-2. It also measures how much mRNA a gene makes.
+= Real-time PCR
+% Real-time PCR: a dye gives light (fluorescence) when DNA forms. A machine measures the light after every cycle.
+% Ct value: the cycle number at which the fluorescence crosses a fixed threshold.
+@ ct | Simulated curves for two samples.
+More template at the start means that fewer cycles are needed: a **lower Ct**.
+= Comparing two samples
+$ "ratio" = 2^{"difference in Ct"}
+The DNA doubles in each cycle, so every cycle of difference is a factor of 2.
+* Worked example: compare viral loads
+Q: Sample A has Ct 19 and sample B has Ct 25. Which has the higher viral load, and by how many times? (3)
+1. The lower Ct had more template: sample A.
+2. Find the difference in Ct.
+$ 25 − 19 = 6
+3. Use one factor of 2 for each cycle.
 $ 2^6 = 64
-Answer: about 64 times more.
+Answer: A has about 64 times more viral RNA.
 ! High Ct, high virus?
-It is the reverse. A **high** Ct means **little** template, because many cycles were needed.
+A **high** Ct means **little** template, because many cycles were needed.
 ? Why does a test for an RNA virus need reverse transcriptase?
 - To destroy human DNA :: It does not break down DNA.
 + To make DNA from the viral RNA :: Taq polymerase copies DNA, so cDNA must be made first.
@@ -72,31 +95,41 @@ It is the reverse. A **high** Ct means **little** template, because many cycles 
 # 8 ±0 :: 2 to the power 3 is 8.
 
 ## mol-gel | Gel electrophoresis
-> A race through a hedge
-Send a cat and a cow through a thick hedge. The cat gets much further in the same time.
-A gel is the hedge. Small pieces of DNA slip through its pores quickly. Large ones are held back.
-= Why DNA moves
-DNA is **negatively charged** because of its phosphate groups. In an electric field it moves towards the **positive** electrode.
-All DNA has the same charge per length, so pieces separate by **size**.
-@ gel | Wells at the top. Lane L is a ladder of known sizes in base pairs.
+> What it does
+% Gel electrophoresis: a method that separates DNA fragments by size, with an electric field in a gel.
+@ gel | Lane L is the ladder. Sizes in base pairs (bp).
+% Well: a small hole in the gel where a sample is loaded.
+% Ladder: a mixture of fragments of known size, for comparison.
+= Why DNA moves and separates
+1. DNA is **negatively charged**, because of its phosphate groups.
+2. In an electric field it moves to the **positive** electrode.
+3. The gel is a network with very small pores.
+4. **Small** fragments pass through the pores more easily, so they move **further** in the same time.
 = The method
-1. Pour a gel with wells and cover it with buffer.
+1. Put the gel in buffer.
 2. Mix the DNA with a dense, coloured loading dye and load the wells.
-3. Load a **ladder** of known fragments beside it.
+3. Load the ladder in another well.
 4. Switch on the current, with the wells at the negative end.
-5. Stain the DNA to see the bands.
+5. Stain the DNA to make the bands visible.
 = Reading bands
-• **Position** shows size: further from the well means smaller.
-• **Thickness** shows amount: a stronger band means more DNA.
-• **Same position** means same length, not always the same sequence.
-* Worked example
-A band lies at 35 mm. How big is it?
-@ stdcurve | Size is on a log scale, so the ladder gives a straight line.
-1. Plot the ladder: size (log scale) against distance.
+• **Position** shows size. Further from the well means smaller.
+• **Thickness** shows amount. A stronger band means more DNA.
+• **Same position** means the same length, not always the same sequence.
+* Worked example: find a size
+Q: A band lies 35 mm from the well. Use the ladder to find its size. (3)
+@ stdcurve | The size axis is a log scale: equal steps mean equal ratios.
+1. Plot the ladder: size (log scale) against distance. Draw the straight line.
 2. Go up from 35 mm to the line, then across to the size axis.
-3. Read off about **320 bp**.
+3. Read the size: about 320 bp.
+Answer: about 320 bp.
+* Worked example: bands on an mRNA gel
+src: Bac 2025, section 2, question b
+Q: Cells are grown with 0, 30 and 50 units of a chemical. The mRNA band of gene X is strong at 0, weak at 30 and absent at 50. Analyse. (3)
+1. **Describe**: the band gets weaker as the dose rises, and there is no band at 50.
+2. **Interpret**: a weaker band means less mRNA of gene X.
+3. **Conclude**: the chemical reduces the transcription of gene X, so less of its protein is made.
 ! “Heavy pieces sink”
-The gel lies flat, so nothing sinks. Write: “smaller fragments move **further** because they pass through the pores of the gel more easily.”
+Nothing sinks. Write: “smaller fragments move **further** because they pass through the pores of the gel more easily.”
 ? Towards which electrode does DNA move, and why?
 - Negative, because DNA is positive :: DNA is negative.
 + Positive, because its phosphate groups are negative :: Always give the reason. It is usually a separate mark.
@@ -111,27 +144,41 @@ The gel lies flat, so nothing sinks. Write: “smaller fragments move **further*
 - To make the DNA visible :: The stain does this.
 
 ## mol-genotype | Genotypes and DNA profiles
-> Reading a barcode
-A barcode is a pattern of lines that identifies a product. The bands on a gel can do the same for a person, or show which alleles they carry.
-= Molecular scissors
-**Restriction enzymes** cut DNA at one specific short sequence. If a mutation changes that sequence, the enzyme no longer cuts there.
-So two alleles can give **different fragment sizes**.
+> Finding a genotype from bands
+% Genotype: the two alleles that a person has for a gene.
+% Restriction enzyme: an enzyme that cuts DNA at one specific short sequence, its recognition site.
+1. A mutation can change a recognition site.
+2. The enzyme then does not cut there.
+3. So two alleles give **fragments of different sizes**.
 = Sickle cell on a gel
-The normal allele is cut into two pieces. The sickle allele loses the cutting site and stays whole.
-@ sickle | Sizes chosen to show the pattern.
-• One allele's bands only: **homozygous**
-• Bands of both alleles: **heterozygous**
+The normal allele is cut into two fragments. The sickle allele has lost the site, so it stays whole.
+@ sickle | Simulated gel. Hᴬ is the normal allele and Hˢ the sickle allele.
+• Bands of one allele only: **homozygous**.
+• Bands of both alleles: **heterozygous**.
 = DNA profiles
-Some non-coding DNA is made of short repeats. The **number of repeats** differs between people, so the PCR products differ in length.
-Testing many such places gives a pattern almost nobody shares, except identical twins.
+% Short tandem repeats: a short sequence repeated many times, one after another, in non-coding DNA.
+1. The **number of repeats** at each locus differs between people.
+2. PCR copies several of these loci.
+3. The products have different lengths, so they separate on a gel.
+4. The pattern of bands is the DNA profile. Only identical twins share the same one.
+* Worked example: genotypes in a family
+Q: The allele Hᴬ gives bands at 300 and 200 bp, and Hˢ gives one at 500 bp. Both parents show 500, 300 and 200 bp. Find their genotype and the probability that a child has HˢHˢ. (4)
+1. The parents have the bands of both alleles, so both are heterozygous, HᴬHˢ.
+2. Cross them.
+| | Hᴬ | Hˢ
+| **Hᴬ** | HᴬHᴬ | HᴬHˢ
+| **Hˢ** | HᴬHˢ | HˢHˢ
+3. One of the four boxes is HˢHˢ.
+Answer: $frac{1}{4}$ or 25 % for each child.
 * Worked example: who is the father?
-@ paternity | M is the mother.
-1. Mark the child's bands that match the mother.
-2. All the others must come from the father.
-3. Man 2 has every one of them. Man 1 lacks one.
-4. So man 1 is **excluded** and man 2 is very probably the father.
+Q: Use the DNA profiles to decide which man can be the father. (3)
+@ paternity | M is the mother. Simulated gel.
+1. Find the child's bands that match the mother: 820, 410 and 150 bp.
+2. The other bands, 640, 330 and 120 bp, must come from the father.
+3. Man 1 has 640 and 120 but no band at 330. Man 2 has all three.
+Answer: man 1 is excluded. Man 2 is very probably the father.
 ! “A match proves it”
-One mismatch can **exclude** a person. A match makes it **very likely**, never certain.
+A missing band can **exclude** a person. A match makes it **very likely**, never certain.
 ? A person's gel shows 500, 300 and 200 bp bands in the sickle cell test above. What is their genotype?
 - Homozygous normal :: Then only 300 and 200 bp would appear.
 + Heterozygous :: They have the bands of both alleles: a carrier.
@@ -150,26 +197,34 @@ One mismatch can **exclude** a person. A match makes it **very likely**, never c
 - The gel must be wrong :: Possible, but the direct conclusion is exclusion.
 
 ## mol-protein | Protein gels and blots
-> Dressing everyone the same
-To race people fairly by height, give them all the same shoes. To sort proteins by size, give them all the same charge.
-= Sorting proteins by size
-Proteins have different charges and shapes. The detergent **SDS** unfolds them and coats them with negative charge in proportion to their length.
-On a gel they then separate by **size**, like DNA.
-A nonsense mutation gives a shorter protein, so its band lies **further** from the well.
-= Sorting by charge
-Without SDS, charge matters. Sickle haemoglobin (HbS) is less negative than normal haemoglobin (HbA), so it moves less far.
-@ hbgel | A carrier has both forms.
+> Separating proteins by size
+Proteins have different charges and shapes. To separate them by size only, a detergent called SDS is added.
+% SDS: a detergent that unfolds proteins and gives them a negative charge in proportion to their length.
+1. SDS unfolds the proteins and makes them all negative.
+2. They move to the positive electrode.
+3. Smaller proteins move further. Size is given in kDa (kilodaltons).
+A nonsense mutation gives a shorter protein, so its band is **further** from the well.
+= Separating by charge
+Without SDS, the charge of the protein matters. Sickle haemoglobin (HbS) is less negative than normal haemoglobin (HbA), so it moves less far.
+@ hbgel | A carrier (HbAS) has both forms.
 = Finding one molecule
-**Western blot**: proteins from a gel are moved to a membrane. A labelled **antibody** marks the one you are looking for.
-**RNA gels** show how much mRNA a gene makes. A stronger band means more transcription.
-In a **gel shift**, DNA with a protein bound to it moves more slowly than bare DNA.
-* Worked example
-A Western blot for an enzyme shows a band in liver but none in muscle. What can you conclude?
-1. **Describe**: a band in the liver lane, none in the muscle lane.
-2. **Interpret**: the enzyme is present in liver only.
-3. **Conclude**: the gene is expressed in liver and not, or barely, in muscle.
-! “The gene is missing in muscle”
-No band means no **protein** was detected. The gene is still there. It is just not expressed.
+% Western blot: proteins from a gel are moved to a membrane, and a labelled antibody shows where one specific protein is.
+% RNA gel: shows how much mRNA of a gene there is. A stronger band means more transcription.
+% Gel shift: tests whether a protein binds to DNA. DNA with a protein bound to it moves less far than DNA alone.
+* Worked example: read a blot
+src: the syllabus specimen paper, section 2, question b
+Q: A Western blot for a heat-producing protein shows a strong band in fat, a weak band in muscle and none in skin. Fat is the warmest tissue. What does this show? (3)
+1. **Describe**: the band is strong in fat, weak in muscle and absent in skin.
+2. **Interpret**: fat contains the most protein. In skin none is detected.
+3. **Conclude**: the tissue with the most protein is the warmest. This supports the idea that the protein produces heat.
+* Worked example: read a gel shift
+src: Bac 2025, section 2, question b
+Q: A transcription factor is mixed with promoter DNA. Cells without stress give a strong band of DNA with protein. Stressed cells give no such band. Explain the result. (3)
+1. **Describe**: the DNA and protein complex is present without stress and absent with stress.
+2. **Interpret**: under stress the transcription factor does not bind to the promoter.
+3. **Conclude**: RNA polymerase is not helped to bind, so the gene is transcribed less.
+! “The gene is missing in skin”
+No band means that no **protein** was detected. The gene is still there. It is not expressed.
 ? Why is SDS added to proteins before electrophoresis?
 + So they separate by size only :: It unfolds them and gives an even negative charge.
 - So they become visible :: A stain or antibody does this.
@@ -184,39 +239,53 @@ No band means no **protein** was detected. The gene is still there. It is just n
 - The mRNA has become shorter :: Then the band would move, not fade.
 
 ## mol-elisa | ELISA and other antibody tests
-> A key with a light on it
-Drop a key with a tiny lamp into a room full of locks. If it fits one, it stays when you sweep the floor, and you see the light.
-The key is an **antibody**. The lamp is an **enzyme** that makes a colour.
+> What an ELISA does
+% ELISA: a test that uses antibodies and an enzyme to detect one specific antigen or antibody. A colour shows a positive result.
+% Antigen: a molecule that an antibody binds to.
+% Antibody: a protein that binds to one specific antigen.
+% Substrate: the colourless substance that the enzyme changes into a coloured product.
 = Testing for antibodies: indirect ELISA
-1. A known **antigen** is fixed to the well.
-2. The patient's serum is added. Matching antibodies bind.
-3. **Wash** away what has not bound.
-4. Add a second antibody that carries an enzyme. It binds the first.
-5. **Wash** again, then add a colourless **substrate**.
-6. Colour means the patient has the antibody.
-@ elisa | Four stages of an indirect ELISA.
-= Testing for the antigen
-In a **sandwich ELISA** an antibody is fixed to the well instead. It catches the antigen, and an enzyme-linked antibody binds on top.
-Used for hormones such as hCG in pregnancy tests, and for proteins of a virus.
+@ elisa |
+1. The **antigen** is fixed to the well.
+2. The patient's serum is added. Specific antibodies bind to the antigen.
+3. **Wash**: unbound antibodies are removed.
+4. A **second antibody** with an enzyme is added. It binds to the patient's antibodies.
+5. **Wash** again.
+6. The **substrate** is added. The enzyme makes a coloured product.
+Colour means that the patient **has** the antibody.
+= Testing for the antigen: sandwich ELISA
+1. An **antibody** is fixed to the well.
+2. The sample is added. The antigen binds.
+3. **Wash**.
+4. A second antibody with an enzyme binds to the antigen.
+5. **Wash**, then add the substrate.
+More colour means **more antigen**. It is used for hormones such as hCG (pregnancy tests) and for viral proteins.
 = Two simple tests
-**Double diffusion**: antigen and antibody spread through a gel. Where they match, a white line forms.
+% Double diffusion: antigen and antibody spread through a gel. Where they match, a white line forms.
 @ ouch | The serum has antibodies against A and C, not B.
-**Agglutination**: antibodies have two binding sites, so they link cells into clumps. This is how blood groups are tested.
+% Agglutination: an antibody has two binding sites, so it can join cells into groups. It is used to test blood groups.
 = Which test when?
-| | Shows
-| PCR | The pathogen's DNA or RNA: infected now
-| Antigen test | The pathogen's protein: infected now
-| Antibody ELISA | The patient's antibodies: infected now or before, or vaccinated
+| Test | Detects | Positive means
+| PCR | DNA or RNA of the pathogen | Infected now
+| Antigen test | Protein of the pathogen | Infected now
+| Antibody ELISA | Antibodies of the patient | Infected now or before, or vaccinated
+= Controls
+% Negative control: a well without the target. It must stay colourless.
+% Positive control: a well that contains the target. It must turn coloured, which shows that the test works.
 * Worked example: a standard curve
-Standards of 0, 20 and 40 ng/mL give absorbances 0.05, 0.45 and 0.85. A sample gives 0.65. Find its concentration.
-1. The line rises 0.80 over 40 ng/mL.
-$ "gradient" = frac{0.80}{40} = 0.02
-2. Subtract the background, then divide.
+Q: Standards of 0, 20 and 40 ng/mL give absorbances 0.05, 0.45 and 0.85. A sample gives 0.65. Find its concentration. (3)
+1. Find the gradient of the line.
+$ "gradient" = frac{0.85 − 0.05}{40} = 0.02
+2. Subtract the background, then divide by the gradient.
 $ c = frac{0.65 − 0.05}{0.02} = 30
 Answer: 30 ng/mL.
+* Worked example: two patients
+Q: Patient X (day 3 of an infection) is RT-PCR positive and IgG ELISA negative. Patient Y (day 50) is RT-PCR negative and IgG ELISA positive. Interpret. (3)
+1. X: viral RNA is present, so X is infected **now**.
+2. X has no antibodies yet. Plasma cells need one to several weeks to make enough IgG.
+3. Y: no RNA is left, but IgG remains, so Y was infected **before**.
 ! Forgetting to wash
 Washing removes enzyme-linked antibodies that have not bound. Without it every well turns coloured: a **false positive**.
-Name a **negative control** too. It shows that colour appears only when the target is there.
 ? Put an indirect ELISA in order.
 ~ Antigen is fixed to the well
 ~ Patient serum is added
@@ -235,3 +304,7 @@ Name a **negative control** too. It shows that colour appears only when the targ
 - Babies cannot carry HIV :: They can be infected.
 + The antibodies may come from the mother :: They cross the placenta. PCR is used instead.
 - The test only works on adults :: The test works, but its result can be misleading here.
+? A well with salt solution instead of serum turns coloured. What does this show?
++ The result cannot be trusted :: The negative control must stay colourless. Enzyme is present without the target.
+- The patient has the antibody :: This well contains no serum.
+- The substrate is missing :: Without substrate there is no colour at all.

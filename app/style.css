@@ -152,4 +152,4 @@ html{font-size:118.75%}
 .pic{font:inherit}figure{margin:14px -8px;padding:12px 8px}figcaption{padding:0 6px}
 .ans{border:2px solid var(--accent);border-radius:14px;padding:10px 12px;margin:14px 0;font-weight:600}.ans>b{color:var(--accent);margin-right:6px}
 .formula.long{font-size:.875rem;padding:10px 4px}.res .m{font-size:.875rem}
-.scroll td,.scroll th{padding:8px 6px;font-size:.875rem;overflow-wrap:anywhere;hyphens:auto}
+.scroll td,.scroll th{padding:8px 6px;font-size:.875rem;overflow-wrap:break-word;hyphens:auto}
