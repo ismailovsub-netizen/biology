@@ -13,3 +13,9 @@ atp-calvin 3:11
 atp-limits 2:50
 atp-respiration 3:21
 atp-compare 4:00
+mol-pcr 3:51
+mol-rt 3:01
+mol-gel 2:38
+mol-genotype 3:01
+mol-protein 3:02
+mol-elisa 3:57
