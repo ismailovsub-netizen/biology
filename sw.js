@@ -1,5 +1,5 @@
 // Keeps the whole app on the phone. build.py writes the version, so each new build replaces the old copy.
-const CACHE = 'bio-app-bea50c068c';
+const CACHE = 'bio-app-1322644fb4';
 const FILES = ["./", "index.html", "icon-180.png", "icon-192.png", "icon-512.png", "icon-maskable.png", "manifest.webmanifest"];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE)
   .then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
