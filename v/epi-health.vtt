@@ -1,0 +1,235 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.357
+Controlling an outbreak.
+
+00:00:01.697 --> 00:00:07.198
+You will learn how an outbreak is investigated, which measures work, and how to read the SIR model.
+
+00:00:08.368 --> 00:00:08.951
+One:
+
+00:00:09.171 --> 00:00:10.146
+define a case.
+
+00:00:10.486 --> 00:00:12.081
+Which symptoms, where, and when?
+
+00:00:12.501 --> 00:00:13.032
+Two:
+
+00:00:13.251 --> 00:00:18.100
+collect data, from case reports, interviews, laboratory tests and contacts.
+
+00:00:18.520 --> 00:00:19.113
+Three:
+
+00:00:19.333 --> 00:00:22.267
+describe the cases by time, place and person.
+
+00:00:22.607 --> 00:00:24.259
+A map shows where the cases are.
+
+00:00:24.679 --> 00:00:25.231
+Four:
+
+00:00:25.451 --> 00:00:30.671
+suggest a source and test the idea, for example by comparing ill and healthy people.
+
+00:00:31.091 --> 00:00:31.709
+Five:
+
+00:00:31.929 --> 00:00:32.486
+act.
+
+00:00:32.826 --> 00:00:35.742
+Isolate, treat, vaccinate, or remove the source.
+
+00:00:36.162 --> 00:00:36.779
+Six:
+
+00:00:36.999 --> 00:00:40.392
+inform health authorities and the public, and keep monitoring.
+
+00:00:41.562 --> 00:00:44.542
+Each measure lowers the reproduction number in one way.
+
+00:00:44.882 --> 00:00:46.472
+Isolation and lockdown:
+
+00:00:46.692 --> 00:00:47.776
+fewer contacts.
+
+00:00:48.196 --> 00:00:50.449
+Masks, hand washing and safe water:
+
+00:00:50.669 --> 00:00:53.358
+a lower probability of infection per contact.
+
+00:00:53.778 --> 00:00:55.231
+Early tests and treatment:
+
+00:00:55.451 --> 00:00:56.927
+a shorter infectious time.
+
+00:00:57.347 --> 00:00:58.318
+Vaccination:
+
+00:00:58.538 --> 00:01:00.101
+fewer susceptible people.
+
+00:01:01.271 --> 00:01:04.141
+The SIR model is a calculation of an epidemic.
+
+00:01:04.481 --> 00:01:09.070
+It divides the population into susceptible, infected and recovered people.
+
+00:01:09.490 --> 00:01:12.156
+This one is calculated for an R nought of three.
+
+00:01:12.576 --> 00:01:15.487
+S falls, because susceptible people are infected.
+
+00:01:15.907 --> 00:01:18.429
+I rises while R e is greater than one.
+
+00:01:18.769 --> 00:01:21.647
+It peaks when R e equals one, and then it falls.
+
+00:01:22.067 --> 00:01:24.091
+R rises as people recover.
+
+00:01:24.667 --> 00:01:25.903
+The model has limits.
+
+00:01:26.243 --> 00:01:30.766
+It assumes that people mix at random, and behave in the same way all the time.
+
+00:01:31.936 --> 00:01:34.845
+A correlation means that two quantities change together.
+
+00:01:35.185 --> 00:01:37.985
+This alone does not prove that one causes the other.
+
+00:01:38.405 --> 00:01:40.210
+A third factor can change both.
+
+00:01:40.550 --> 00:01:41.909
+Here it could be warm weather.
+
+00:01:42.329 --> 00:01:46.206
+Proof of a cause needs a mechanism and a controlled comparison.
+
+00:01:47.376 --> 00:01:49.908
+Do not write causes when you only have a graph.
+
+00:01:50.328 --> 00:01:50.925
+Write:
+
+00:01:51.145 --> 00:01:52.253
+A is linked to B.
+
+00:01:52.673 --> 00:01:56.876
+Write causes only when there is a mechanism and a controlled comparison.
+
+00:01:58.046 --> 00:01:59.097
+Exam question.
+
+00:01:59.437 --> 00:02:01.788
+Many people in one town have diarrhoea.
+
+00:02:02.128 --> 00:02:06.035
+Describe the investigation, and how its results help public health.
+
+00:02:06.455 --> 00:02:07.038
+One:
+
+00:02:07.258 --> 00:02:08.233
+define a case.
+
+00:02:08.573 --> 00:02:10.864
+Diarrhoea in this town since a given date.
+
+00:02:11.284 --> 00:02:11.815
+Two:
+
+00:02:12.035 --> 00:02:12.968
+collect data.
+
+00:02:13.308 --> 00:02:17.066
+Interviews about food and water, and laboratory tests of samples.
+
+00:02:17.486 --> 00:02:18.079
+Three:
+
+00:02:18.299 --> 00:02:22.459
+look for a pattern in time, place and person, for example with a map.
+
+00:02:22.879 --> 00:02:23.431
+Four:
+
+00:02:23.651 --> 00:02:26.281
+suggest a source, such as one water supply.
+
+00:02:26.621 --> 00:02:29.477
+Compare people who used it with people who did not.
+
+00:02:29.897 --> 00:02:30.515
+Five:
+
+00:02:30.735 --> 00:02:31.292
+act.
+
+00:02:31.632 --> 00:02:33.793
+Close the supply and treat the patients.
+
+00:02:34.213 --> 00:02:34.829
+Six:
+
+00:02:35.049 --> 00:02:39.630
+inform the public, and check the water regularly to prevent another outbreak.
+
+00:02:40.549 --> 00:02:41.626
+A second question.
+
+00:02:41.966 --> 00:02:46.929
+Describe three concrete actions against antibiotic resistance in a region.
+
+00:02:47.349 --> 00:02:47.932
+One:
+
+00:02:48.152 --> 00:02:48.810
+monitor.
+
+00:02:49.150 --> 00:02:52.527
+Test samples from patients, and map the resistant strains.
+
+00:02:52.947 --> 00:02:53.478
+Two:
+
+00:02:53.698 --> 00:02:54.609
+reduce use.
+
+00:02:54.949 --> 00:02:59.832
+Prescribe antibiotics only after a test shows bacteria, and with the full dose.
+
+00:03:00.252 --> 00:03:00.845
+Three:
+
+00:03:01.065 --> 00:03:02.016
+prevent spread.
+
+00:03:02.356 --> 00:03:07.510
+Isolate patients with resistant bacteria, and improve hand hygiene in hospitals.
+
+00:03:08.680 --> 00:03:09.750
+Remember the order:
+
+00:03:09.970 --> 00:03:13.534
+define, collect, describe, suggest a source, act, inform.
+
+00:03:13.954 --> 00:03:19.889
+Every measure lowers contacts, probability, infectious time, or the number of susceptible people.
+
+00:03:20.309 --> 00:03:22.370
+A correlation does not prove a cause.

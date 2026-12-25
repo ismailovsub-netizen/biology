@@ -1,0 +1,193 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.927
+Herd immunity.
+
+00:00:01.267 --> 00:00:07.375
+You will learn how immune people protect others, and how to calculate the threshold and the vaccine coverage.
+
+00:00:08.545 --> 00:00:10.464
+Here, almost nobody is immune.
+
+00:00:10.804 --> 00:00:15.665
+One case on the left infects its neighbours, and the disease reaches nearly everyone.
+
+00:00:16.784 --> 00:00:18.313
+Now many people are immune.
+
+00:00:18.653 --> 00:00:19.520
+They are green.
+
+00:00:19.860 --> 00:00:24.702
+The infected person rarely meets a susceptible one, so the disease stops spreading.
+
+00:00:25.122 --> 00:00:26.371
+This is herd immunity.
+
+00:00:26.711 --> 00:00:29.070
+People who are not immune are protected too.
+
+00:00:29.491 --> 00:00:34.747
+It protects newborn babies and people with a weak immune system, who cannot all be vaccinated.
+
+00:00:35.917 --> 00:00:43.249
+The herd immunity threshold, HIT, is the percentage of the population that must be immune, so that R e falls to one.
+
+00:00:43.669 --> 00:00:44.945
+This is the formula.
+
+00:00:45.285 --> 00:00:48.681
+One minus one over R nought, times one hundred percent.
+
+00:00:49.101 --> 00:00:50.528
+It comes from three steps.
+
+00:00:50.868 --> 00:00:51.451
+One:
+
+00:00:51.671 --> 00:00:54.566
+at the threshold, R nought times s equals one.
+
+00:00:54.986 --> 00:00:55.517
+Two:
+
+00:00:55.737 --> 00:00:58.790
+so the susceptible fraction is one over R nought.
+
+00:00:59.210 --> 00:00:59.803
+Three:
+
+00:01:00.023 --> 00:01:01.313
+the rest must be immune.
+
+00:01:01.653 --> 00:01:03.922
+That is one minus one over R nought.
+
+00:01:05.092 --> 00:01:07.707
+This graph shows the threshold against R nought.
+
+00:01:08.192 --> 00:01:13.800
+For seasonal flu, with an R nought of one point five, it is only about thirty-three percent.
+
+00:01:14.220 --> 00:01:18.502
+For measles, with an R nought of fifteen, it is about ninety-three percent.
+
+00:01:18.922 --> 00:01:22.262
+The threshold rises steeply at first and then more slowly.
+
+00:01:22.602 --> 00:01:24.556
+It never reaches one hundred percent.
+
+00:01:25.726 --> 00:01:28.808
+Coverage is the percentage of people who are vaccinated.
+
+00:01:29.228 --> 00:01:33.938
+Vaccine efficacy is the fraction of vaccinated people who become immune.
+
+00:01:34.358 --> 00:01:39.613
+Some vaccinated people do not become immune, so the coverage must be higher than the threshold:
+
+00:01:39.833 --> 00:01:41.302
+divide by the efficacy.
+
+00:01:42.472 --> 00:01:44.597
+Do not forget the fraction in the formula.
+
+00:01:45.017 --> 00:01:47.309
+It is one minus one over R nought.
+
+00:01:47.649 --> 00:01:52.131
+Write the formula, then the line with numbers, then the answer with the percent sign.
+
+00:01:53.301 --> 00:01:54.352
+Exam question.
+
+00:01:54.692 --> 00:01:59.228
+Variant a has an R nought of four, and variant B has an R nought of ten.
+
+00:01:59.568 --> 00:02:02.512
+Calculate both thresholds and explain the difference.
+
+00:02:02.932 --> 00:02:03.786
+Variant a:
+
+00:02:04.006 --> 00:02:06.992
+one minus one quarter is seventy-five percent.
+
+00:02:07.412 --> 00:02:08.336
+Variant B:
+
+00:02:08.556 --> 00:02:10.949
+one minus one tenth is ninety percent.
+
+00:02:11.369 --> 00:02:12.106
+Explain.
+
+00:02:12.446 --> 00:02:16.388
+A person with B infects more people, so B spreads more easily.
+
+00:02:16.808 --> 00:02:19.774
+So more people must be immune to bring R e to one.
+
+00:02:20.694 --> 00:02:21.771
+A second question.
+
+00:02:22.111 --> 00:02:26.117
+R nought is six, and the vaccine makes ninety percent of people immune.
+
+00:02:26.457 --> 00:02:27.801
+What coverage is needed?
+
+00:02:28.220 --> 00:02:28.803
+One:
+
+00:02:29.023 --> 00:02:30.152
+find the threshold.
+
+00:02:30.492 --> 00:02:32.344
+It is zero point eight three three.
+
+00:02:32.764 --> 00:02:33.295
+Two:
+
+00:02:33.515 --> 00:02:34.985
+divide by the efficacy.
+
+00:02:35.325 --> 00:02:37.696
+The coverage is zero point nine two six.
+
+00:02:38.116 --> 00:02:40.800
+About ninety-three percent must be vaccinated.
+
+00:02:41.720 --> 00:02:42.802
+A third question.
+
+00:02:43.142 --> 00:02:46.634
+Give two reasons why a population can lose herd immunity.
+
+00:02:47.054 --> 00:02:50.821
+A new variant can have a higher R nought, so the threshold rises.
+
+00:02:51.241 --> 00:02:52.924
+Fewer people are vaccinated.
+
+00:02:53.344 --> 00:02:54.998
+Immunity decreases with time.
+
+00:02:55.338 --> 00:03:00.564
+Or the antigens of the pathogen change, so memory cells no longer recognise them.
+
+00:03:00.984 --> 00:03:02.743
+Any two of these give full marks.
+
+00:03:03.913 --> 00:03:04.582
+Remember.
+
+00:03:04.922 --> 00:03:09.665
+With enough immune people, the disease stops spreading, and others are protected too.
+
+00:03:10.085 --> 00:03:12.969
+The threshold is one minus one over R nought.
+
+00:03:13.389 --> 00:03:16.683
+Coverage is the threshold divided by the efficacy.
