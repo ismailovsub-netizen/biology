@@ -1,3 +1,4 @@
+importScripts('offline-videos-sw.js');   // plays the downloaded videos
 // Keeps the whole app on the phone. build.py writes the version, so each new build replaces the old copy.
 const CACHE = 'bio-app-VERSION';
 const FILES = FILES_HERE;

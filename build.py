@@ -118,14 +118,14 @@ for m in mock:
         if 'q' in i: assert len(i['marks']) >= i['max'], i['q']
     m['max'] = sum(i.get('max', 0) for i in m['items'])
 essay['model'] = essay['model'].replace('<div data-fig="memory"></div>', figure('memory', 'Antibody level after vaccination and after a later infection.'))
-videos = dict(l.split() for l in open('videos/list.txt') if l.strip())   # lesson id, length. The files are in v/ on gh-pages
+films = {i: r for i, *r in (l.split() for l in open('videos/list.txt') if l.strip())}; videos = {i: r[0] for i, r in films.items()}   # lesson id, length, bytes, version. The files are in v/ on gh-pages
 assert set(videos) <= {l['id'] for u in units for l in u['les']}
 for u in units:
     for l in u['les']:
         if l['id'] in videos: l['v'] = videos[l['id']]
 data = {'units': units, 'cards': cards, 'mock': mock, 'essay': essay, 'look': J('lookup'), 'codons': F['codons'], 'aa': AA, 'n3': N3}
 page = open('app/index.html').read()
-for tag, text in {'/*CSS*/': open('app/style.css').read(), '/*DATA*/': json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'), '/*JS*/': open('app/app.js').read()}.items():
+for tag, text in {'/*CSS*/': open('app/style.css').read(), '/*DATA*/': json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'), '/*JS*/': f"const FILMS = {json.dumps({i: [int(r[1]), r[2]] for i, r in films.items()})};\n" + open('app/offline-videos.js').read() + open('app/app.js').read()}.items():
     assert page.count(tag) == 1; page = page.replace(tag, text)
 for bad in [r'booklet', r'textbook', r'claude\.ai', r'@gmail', r'https?://(?!www\.w3\.org)']:
     assert not (m := re.search(bad, page, re.I)), f'must not be public: {m[0]}'
@@ -135,6 +135,7 @@ files = {'index.html': page.encode()}
 for f in sorted(glob.glob('icons/*.png')) + ['app/manifest.webmanifest']: files[os.path.basename(f)] = open(f, 'rb').read()
 version = hashlib.sha256(b''.join(files[k] for k in sorted(files))).hexdigest()[:10]
 files['sw.js'] = open('app/sw.js').read().replace('VERSION', version).replace('FILES_HERE', json.dumps(['./', *files])).encode()
+files['offline-videos-sw.js'] = open('app/offline-videos-sw.js', 'rb').read()
 files['.nojekyll'] = b''
 for n, b in files.items(): open('dist/' + n, 'wb').write(b)
 print(f'{len(units)} topics, {sum(len(u["les"]) for u in units)} lessons, {sum(len(l["qs"]) for u in units for l in u["les"])} questions, {len(cards)} cards, {len(page.encode()) // 1024} KB, version {version}')

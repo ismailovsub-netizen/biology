@@ -1,48 +1,48 @@
-pro-dna 4:15
-pro-code 3:30
-pro-transcription 4:13
-pro-translation 4:14
-pro-export 3:00
-pro-mutations 4:08
-pro-control 3:51
-atp-currency 3:04
-atp-leaf 3:12
-atp-light 3:13
-atp-chemiosmosis 3:57
-atp-calvin 3:11
-atp-limits 2:50
-atp-respiration 3:21
-atp-compare 4:00
-mol-pcr 3:51
-mol-gel 2:38
-mol-genotype 3:01
-mol-protein 3:02
-imm-innate 3:40
-imm-self 2:49
-imm-humoral 3:25
-imm-antibody 2:50
-imm-cellular 3:07
-imm-memory 2:44
-imm-vaccines 3:25
-imm-faults 2:47
-epi-measure 3:08
-epi-r0 2:59
-epi-herd 3:18
-epi-zoonoses 3:02
-epi-health 3:24
-pop-pool 3:00
-pop-equations 2:51
-pop-solve 2:55
-pop-test 3:19
-pop-drift 2:40
-pop-small 2:52
-evo-variation 2:23
-evo-selection 2:41
-evo-types 3:04
-evo-cases 3:36
-evo-species 2:11
-evo-speciation 2:48
-evo-evidence 3:05
-evo-trees 2:33
-mol-rt 3:00
-mol-elisa 3:56
+pro-dna 4:15 6833022 f35cba2c
+pro-code 3:30 5805212 006db0c5
+pro-transcription 4:13 6866856 4f616e1b
+pro-translation 4:14 7272640 a4a211cc
+pro-export 3:00 5090092 4217d11b
+pro-mutations 4:08 6974881 6bb0941e
+pro-control 3:51 6583220 b4c79275
+atp-currency 3:04 4720317 51c96d8c
+atp-leaf 3:12 5864313 1718ef4f
+atp-light 3:13 6028138 5ebb9af7
+atp-chemiosmosis 3:57 7501968 9a2a54a1
+atp-calvin 3:11 4560656 340360b7
+atp-limits 2:50 4218502 4c89a85a
+atp-respiration 3:21 5514276 ac479982
+atp-compare 4:00 6792713 4502755d
+mol-pcr 3:51 6198783 2f6f1010
+mol-gel 2:38 4519519 a48fb60e
+mol-genotype 3:01 4751017 16e582b4
+mol-protein 3:02 5107767 f254c2b5
+imm-innate 3:40 6490129 e6b9ee29
+imm-self 2:49 4798747 292164f5
+imm-humoral 3:25 5942470 db7389a4
+imm-antibody 2:50 4895244 cec9028f
+imm-cellular 3:07 5498838 5f7bdc74
+imm-memory 2:44 4634097 ffd6bf38
+imm-vaccines 3:25 5868875 bb428aee
+imm-faults 2:47 4712057 1876c72a
+epi-measure 3:08 5060467 76eaa184
+epi-r0 2:59 4315665 9c564b49
+epi-herd 3:18 5228692 eb13606e
+epi-zoonoses 3:02 5238400 06bf45d3
+epi-health 3:24 5791681 39eb649a
+pop-pool 3:00 4961267 2d572a21
+pop-equations 2:51 3952233 4d6a9043
+pop-solve 2:55 4250697 1c0bbb61
+pop-test 3:19 4889694 d850e5f3
+pop-drift 2:40 4504605 cefbef2e
+pop-small 2:52 4957736 834cf08e
+evo-variation 2:23 4058934 2e9e6f50
+evo-selection 2:41 4793023 85b9c165
+evo-types 3:04 4967544 5b74d2ed
+evo-cases 3:36 6807640 728a6f3d
+evo-species 2:11 3611959 9b16697b
+evo-speciation 2:48 4993312 0ec461f8
+evo-evidence 3:05 5226465 c8105165
+evo-trees 2:33 4140232 aca03669
+mol-rt 3:00 4462500 7bff82f8
+mol-elisa 3:56 6890990 6664acdb

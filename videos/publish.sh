@@ -3,7 +3,7 @@
 set -e
 M=$1; shift; R=/home/user/biology; K=~/kit
 cd $R; [ -n "$RESET" ] && : > videos/list.txt
-for i in "$@"; do s=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $K/out/$i.mp4); t=$(python3 -c "s=round($s);print(f'{s//60}:{s%60:02d}')"); sed -i "/^$i /d" videos/list.txt; echo "$i $t" >> videos/list.txt; done
+for i in "$@"; do s=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $K/out/$i.mp4); t=$(python3 -c "s=round($s);print(f'{s//60}:{s%60:02d}')"); sed -i "/^$i /d" videos/list.txt; echo "$i $t $(stat -c%s $K/out/$i.mp4) $(git hash-object $K/out/$i.mp4 | cut -c1-8)" >> videos/list.txt; done
 mkdir -p videos/lessons; cp $K/video-kit/{bio.js,bio2.js,tts.py} videos/; for i in $(cut -d' ' -f1 videos/list.txt); do cp $K/video-kit/lessons/$i.js videos/lessons/; done
 mkdir -p /mnt/project-files/video-kit/biology/lessons; cp videos/*.js videos/tts.py videos/README.md /mnt/project-files/video-kit/biology/; cp videos/lessons/*.js /mnt/project-files/video-kit/biology/lessons/
 python3 build.py; node tools/test.js

@@ -97,17 +97,16 @@ function ask(page, z, head, done) {             // three kinds: pick one, type a
 
 const LVL = { pic: 'The idea', real: '', work: '', slip: 'Common mistake' };
 const draw = ([k, t, b]) => `${k === 'slip' ? '<div class="slip">' : ''}${LVL[k] ? `<span class="lvl">${LVL[k]}</span>` : ''}<h3>${t}</h3><div${k === 'pic' ? ' class="pic"' : ''}>${b}</div>${k === 'slip' ? '</div>' : ''}`;
-// the video needs internet; it isn't kept on the phone
+// offline-videos.js sets the address: the download on this phone, or the site
 function watch(l, box) {                        // box: the element that the video replaces
-  box.outerHTML = `<video controls autoplay playsinline src="v/${l.id}.mp4" aria-label="Video: ${l.name}"><track kind="captions" srclang="en" label="English" src="v/${l.id}.vtt"></video>`;
+  box.outerHTML = `<video data-film="${l.id}" controls autoplay playsinline aria-label="Video: ${l.name}"><track kind="captions" srclang="en" label="English" src="v/${l.id}.vtt"></video>`;
   const v = $('main video');
-  v.onerror = () => { v.outerHTML = '<p class="note" role="alert">The video needs internet. Connect and open it again.</p>'; };
   v.ontimeupdate = () => { if (!S.vid[l.id] && v.currentTime > v.duration * .9) { S.vid[l.id] = 1; save(); } };
 }
 const withVid = u => u.les.filter(l => l.v);
 function videos() {
   const all = UNITS.flatMap(withVid);
-  app.innerHTML = `<h1>Video lessons</h1><p class="note">${all.filter(l => S.vid[l.id]).length} of ${all.length} watched. The videos need internet.</p>${UNITS.filter(u => withVid(u).length).map(u => `<h2>${u.name}</h2>
+  app.innerHTML = `<h1>Video lessons</h1><p class="note">${all.filter(l => S.vid[l.id]).length} of ${all.length} watched.</p><div data-offline></div>${UNITS.filter(u => withVid(u).length).map(u => `<h2>${u.name}</h2>
   <ul class="list">${withVid(u).map(l => row('#video-' + l.id, `<i class="dot ${S.vid[l.id] ? 'done' : 'todo'}">${S.vid[l.id] ? '✓' : '▶'}</i>`, l.name, S.vid[l.id] ? 'Watched' : '', l.v)).join('')}</ul>`).join('')}`;
 }
 function video(l) {
@@ -288,4 +287,5 @@ function route() {
 }
 addEventListener('hashchange', route);
 route();
+offlineVideos('biology', FILMS);
 sw?.register('sw.js').catch(() => {});
