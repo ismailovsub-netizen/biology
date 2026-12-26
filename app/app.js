@@ -99,7 +99,7 @@ const LVL = { pic: 'The idea', real: '', work: '', slip: 'Common mistake' };
 const draw = ([k, t, b]) => `${k === 'slip' ? '<div class="slip">' : ''}${LVL[k] ? `<span class="lvl">${LVL[k]}</span>` : ''}<h3>${t}</h3><div${k === 'pic' ? ' class="pic"' : ''}>${b}</div>${k === 'slip' ? '</div>' : ''}`;
 // offline-videos.js sets the address: the download on this phone, or the site
 function watch(l, box) {                        // box: the element that the video replaces
-  box.outerHTML = `<video data-film="${l.id}" controls autoplay playsinline aria-label="Video: ${l.name}"><track kind="captions" srclang="en" label="English" src="v/${l.id}.vtt"></video>`;
+  box.outerHTML = `<video data-film="${l.id}" controls autoplay playsinline aria-label="Video: ${l.name}"></video>`;
   const v = $('main video');
   v.ontimeupdate = () => { if (!S.vid[l.id] && v.currentTime > v.duration * .9) { S.vid[l.id] = 1; save(); } };
 }
